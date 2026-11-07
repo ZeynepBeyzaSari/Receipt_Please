@@ -14,8 +14,17 @@ public class MenuController : MonoBehaviour
     {
         if(Input.GetKeyDown(KeyCode.Tab))
         {
-            menuCanvas.SetActive(!menuCanvas.activeSelf);
+            //menuCanvas.SetActive(!menuCanvas.activeSelf);
+            ToggleMenu();
         }
         
+    }
+
+    public void ToggleMenu()
+    {
+        if (menuCanvas != null)
+        {
+            menuCanvas.SetActive(!menuCanvas.activeSelf);
+        }
     }
 }
