@@ -1,26 +1,20 @@
 using UnityEngine;
-using UnityEngine.UI;
 
 public class TabController : MonoBehaviour
 {
-    public Image[] tabImages;
-    public GameObject[] pages;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public GameObject computerPage; // Hierarchy'deki ComputerPage objesini buraya baðla
+
     void Start()
     {
-        ActivateTab(0);
-        
+        // Oyun baþladýðýnda doðrudan ComputerPage aktif olsun
+        ShowComputerPage();
     }
 
-    public void ActivateTab(int tabNo)
+    public void ShowComputerPage()
     {
-        for (int i = 0; i < pages.Length; i++)
+        if (computerPage != null)
         {
-            pages[i].SetActive(false);
-            tabImages[i].color = Color.grey;
+            computerPage.SetActive(true);
         }
-        pages[tabNo].SetActive(true);
-        tabImages[tabNo].color = Color.white;
     }
-
 }

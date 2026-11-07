@@ -2,25 +2,42 @@ using UnityEngine;
 
 public class InventoryController : MonoBehaviour
 {
-    public GameObject inventoryPanel;
+    public GameObject inventoryPanel; // Inspector'da 'Slots' objesini baðla!
     public GameObject slotPrefab;
-    public int slotCount;
+    public int slotCount = 24; // 3x8 = 24 slot
     public GameObject[] itemPrefabs;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        for(int i= 0; i < slotCount; i++)
+        CreateSlots();
+    }
+
+    void CreateSlots()
+    {
+        if (inventoryPanel == null || slotPrefab == null) return;
+
+        for (int i = 0; i < slotCount; i++)
         {
-            Slot  slot = Instantiate(slotPrefab, inventoryPanel.transform).GetComponent<Slot>();
-            if(i < itemPrefabs.Length)
+            // 'false' ekleyerek dünya koordinatý kaymasýný engelliyoruz
+            GameObject slotObj = Instantiate(slotPrefab, inventoryPanel.transform, false);
+            Slot slot = slotObj.GetComponent<Slot>();
+
+            // Eþyalarý slotlarýn içine yerleþtirme
+            if (itemPrefabs != null && i < itemPrefabs.Length && itemPrefabs[i] != null)
             {
-                GameObject item = Instantiate(itemPrefabs[i], slot.transform);
-                item.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-                slot.currentItem = item;
+                GameObject item = Instantiate(itemPrefabs[i], slot.transform, false);
+                RectTransform itemRect = item.GetComponent<RectTransform>();
+
+                if (itemRect != null)
+                {
+                    itemRect.anchoredPosition = Vector2.zero;
+                }
+
+                if (slot != null)
+                {
+                    slot.currentItem = item;
+                }
             }
         }
     }
-
-   
 }

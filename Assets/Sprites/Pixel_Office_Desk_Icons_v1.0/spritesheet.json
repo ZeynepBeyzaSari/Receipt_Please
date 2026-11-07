@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "name": "Pixel Office & Desk Icons",
+  "tile_size": 32,
+  "columns": 10,
+  "rows": 6,
+  "image": "spritesheet.png",
+  "count": 53
+ },
+ "frames": {
+  "desk": {
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 0
+  },
+  "office_chair": {
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 1
+  },
+  "monitor": {
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 2
+  },
+  "laptop": {
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 3
+  },
+  "keyboard": {
+   "x": 128,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 4
+  },
+  "mouse": {
+   "x": 160,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 5
+  },
+  "mousepad": {
+   "x": 192,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 6
+  },
+  "desk_lamp": {
+   "x": 224,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 7
+  },
+  "phone_desk": {
+   "x": 256,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 8
+  },
+  "headset": {
+   "x": 288,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 9
+  },
+  "calculator": {
+   "x": 0,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 10
+  },
+  "desk_calendar": {
+   "x": 32,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 11
+  },
+  "clock_wall": {
+   "x": 64,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 12
+  },
+  "plant_pot": {
+   "x": 96,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 13
+  },
+  "coffee_mug": {
+   "x": 128,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 14
+  },
+  "tablet": {
+   "x": 160,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "desk",
+   "index": 15
+  },
+  "pen": {
+   "x": 192,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 16
+  },
+  "pencil": {
+   "x": 224,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 17
+  },
+  "marker": {
+   "x": 256,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 18
+  },
+  "eraser": {
+   "x": 288,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 19
+  },
+  "ruler": {
+   "x": 0,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 20
+  },
+  "scissors": {
+   "x": 32,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 21
+  },
+  "stapler": {
+   "x": 64,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 22
+  },
+  "tape": {
+   "x": 96,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 23
+  },
+  "paper_clip": {
+   "x": 128,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 24
+  },
+  "push_pin": {
+   "x": 160,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 25
+  },
+  "binder_clip": {
+   "x": 192,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 26
+  },
+  "sticky_note": {
+   "x": 224,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 27
+  },
+  "notebook": {
+   "x": 256,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 28
+  },
+  "notepad": {
+   "x": 288,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 29
+  },
+  "highlighter": {
+   "x": 0,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 30
+  },
+  "envelope": {
+   "x": 32,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 31
+  },
+  "id_badge": {
+   "x": 64,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 32
+  },
+  "rubber_stamp": {
+   "x": 96,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 33
+  },
+  "hole_punch": {
+   "x": 128,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "stat",
+   "index": 34
+  },
+  "folder": {
+   "x": 160,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 35
+  },
+  "folder_open": {
+   "x": 192,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 36
+  },
+  "file_cabinet": {
+   "x": 224,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 37
+  },
+  "document": {
+   "x": 256,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 38
+  },
+  "clipboard": {
+   "x": 288,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 39
+  },
+  "chart_bar": {
+   "x": 0,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 40
+  },
+  "chart_pie": {
+   "x": 32,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 41
+  },
+  "chart_line": {
+   "x": 64,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 42
+  },
+  "presentation": {
+   "x": 96,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 43
+  },
+  "safe": {
+   "x": 128,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 44
+  },
+  "trash_bin": {
+   "x": 160,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 45
+  },
+  "shredder": {
+   "x": 192,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 46
+  },
+  "printer": {
+   "x": 224,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 47
+  },
+  "briefcase": {
+   "x": 256,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 48
+  },
+  "coffee_machine": {
+   "x": 288,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 49
+  },
+  "water_cooler": {
+   "x": 0,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 50
+  },
+  "vending_machine": {
+   "x": 32,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 51
+  },
+  "id_card_work": {
+   "x": 64,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "category": "file",
+   "index": 52
+  }
+ }
+}
