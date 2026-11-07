@@ -1,0 +1,1943 @@
+{
+  "type": "regular-grid-tilesheet",
+  "image": "topdown_modern_apartment_core_clean_tilesheet.png",
+  "count": 84,
+  "columns": 8,
+  "rows": 11,
+  "cell_width": 384,
+  "cell_height": 320,
+  "tiles": [
+    {
+      "name": "sofa_three_seat",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_sofa_three_seat_01.png",
+      "row": 0,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1,
+        "y": 47,
+        "width": 381,
+        "height": 273
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "sofa_loveseat",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_sofa_loveseat_01.png",
+      "row": 0,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 420,
+        "y": 58,
+        "width": 312,
+        "height": 262
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "armchair",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_armchair_01.png",
+      "row": 0,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 849,
+        "y": 82,
+        "width": 222,
+        "height": 238
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "coffee_table",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_coffee_table_01.png",
+      "row": 0,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1195,
+        "y": 111,
+        "width": 298,
+        "height": 209
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "tv_stand",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_tv_stand_01.png",
+      "row": 0,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1562,
+        "y": 105,
+        "width": 331,
+        "height": 215
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "dining_table",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_dining_table_01.png",
+      "row": 0,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1946,
+        "y": 27,
+        "width": 332,
+        "height": 293
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "dining_chair",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_dining_chair_01.png",
+      "row": 0,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2412,
+        "y": 83,
+        "width": 167,
+        "height": 237
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "bed_double",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_bed_double_01.png",
+      "row": 0,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 0,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2725,
+        "y": 6,
+        "width": 310,
+        "height": 314
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "bed_single",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_bed_single_01.png",
+      "row": 1,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 70,
+        "y": 380,
+        "width": 244,
+        "height": 260
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "nightstand",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_nightstand_01.png",
+      "row": 1,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 484,
+        "y": 429,
+        "width": 184,
+        "height": 211
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "wardrobe",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_wardrobe_01.png",
+      "row": 1,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 865,
+        "y": 330,
+        "width": 190,
+        "height": 310
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "dresser_drawers",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_dresser_drawers_01.png",
+      "row": 1,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1205,
+        "y": 397,
+        "width": 277,
+        "height": 243
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "bookshelf_short",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_bookshelf_short_01.png",
+      "row": 1,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1617,
+        "y": 398,
+        "width": 221,
+        "height": 242
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "desk_small",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_desk_small_01.png",
+      "row": 1,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1976,
+        "y": 394,
+        "width": 271,
+        "height": 246
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "vanity_table",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_vanity_table_01.png",
+      "row": 1,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2386,
+        "y": 355,
+        "width": 219,
+        "height": 285
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "shoe_cabinet",
+      "category": "furniture",
+      "file": "Tiles/Furniture/apartment_furniture_shoe_cabinet_01.png",
+      "row": 1,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 320,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2737,
+        "y": 411,
+        "width": 286,
+        "height": 229
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "refrigerator",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_refrigerator_01.png",
+      "row": 2,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 96,
+        "y": 657,
+        "width": 191,
+        "height": 303
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "stove_range",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_stove_range_01.png",
+      "row": 2,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 455,
+        "y": 678,
+        "width": 241,
+        "height": 282
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "range_hood",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_range_hood_01.png",
+      "row": 2,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 837,
+        "y": 715,
+        "width": 245,
+        "height": 245
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "microwave",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_microwave_01.png",
+      "row": 2,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1217,
+        "y": 740,
+        "width": 254,
+        "height": 220
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "washing_machine",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_washing_machine_01.png",
+      "row": 2,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1624,
+        "y": 686,
+        "width": 208,
+        "height": 274
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "sink_cabinet",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_sink_cabinet_01.png",
+      "row": 2,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1978,
+        "y": 686,
+        "width": 268,
+        "height": 274
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "cabinet_kitchen_lower",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_cabinet_kitchen_lower_01.png",
+      "row": 2,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2363,
+        "y": 709,
+        "width": 265,
+        "height": 251
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "television_flat",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_television_flat_01.png",
+      "row": 2,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 640,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2758,
+        "y": 723,
+        "width": 244,
+        "height": 237
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "air_conditioner_wall",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_air_conditioner_wall_01.png",
+      "row": 3,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 51,
+        "y": 1090,
+        "width": 281,
+        "height": 190
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "fan_standing",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_fan_standing_01.png",
+      "row": 3,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 503,
+        "y": 1040,
+        "width": 146,
+        "height": 240
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "kettle_electric",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_kettle_electric_01.png",
+      "row": 3,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 865,
+        "y": 1055,
+        "width": 190,
+        "height": 225
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "toaster",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_toaster_01.png",
+      "row": 3,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1230,
+        "y": 1048,
+        "width": 228,
+        "height": 232
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "vacuum_cleaner",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_vacuum_cleaner_01.png",
+      "row": 3,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1654,
+        "y": 984,
+        "width": 147,
+        "height": 296
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "lamp_floor",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_lamp_floor_01.png",
+      "row": 3,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2055,
+        "y": 1000,
+        "width": 114,
+        "height": 280
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "lamp_table",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_lamp_table_01.png",
+      "row": 3,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2417,
+        "y": 1042,
+        "width": 157,
+        "height": 238
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "clock_wall",
+      "category": "kitchen_appliances",
+      "file": "Tiles/Kitchen/apartment_kitchen_appliances_clock_wall_01.png",
+      "row": 3,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 960,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2777,
+        "y": 1067,
+        "width": 205,
+        "height": 213
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "toilet",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_toilet_01.png",
+      "row": 4,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 98,
+        "y": 1324,
+        "width": 187,
+        "height": 276
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "sink_vanity",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_sink_vanity_01.png",
+      "row": 4,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 444,
+        "y": 1325,
+        "width": 263,
+        "height": 275
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "bathtub",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_bathtub_01.png",
+      "row": 4,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 820,
+        "y": 1356,
+        "width": 279,
+        "height": 244
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "shower_stall",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_shower_stall_01.png",
+      "row": 4,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1234,
+        "y": 1292,
+        "width": 219,
+        "height": 308
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "mirror_cabinet",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_mirror_cabinet_01.png",
+      "row": 4,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1635,
+        "y": 1355,
+        "width": 185,
+        "height": 245
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "towel_rack",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_towel_rack_01.png",
+      "row": 4,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1992,
+        "y": 1364,
+        "width": 240,
+        "height": 236
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "laundry_basket",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_laundry_basket_01.png",
+      "row": 4,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2404,
+        "y": 1370,
+        "width": 184,
+        "height": 230
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "bath_mat",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_bath_mat_01.png",
+      "row": 4,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 1280,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2734,
+        "y": 1427,
+        "width": 292,
+        "height": 173
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "water_heater",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_water_heater_01.png",
+      "row": 5,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 112,
+        "y": 1675,
+        "width": 159,
+        "height": 245
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "mop_bucket",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_mop_bucket_01.png",
+      "row": 5,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 497,
+        "y": 1650,
+        "width": 157,
+        "height": 270
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "drying_rack",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_drying_rack_01.png",
+      "row": 5,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 829,
+        "y": 1676,
+        "width": 261,
+        "height": 244
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "scale_bathroom",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_scale_bathroom_01.png",
+      "row": 5,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1221,
+        "y": 1744,
+        "width": 246,
+        "height": 176
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "trash_bin_pedal",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_trash_bin_pedal_01.png",
+      "row": 5,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1652,
+        "y": 1706,
+        "width": 152,
+        "height": 214
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "toilet_paper_holder",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_toilet_paper_holder_01.png",
+      "row": 5,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2023,
+        "y": 1715,
+        "width": 178,
+        "height": 205
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "shelf_bathroom",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_shelf_bathroom_01.png",
+      "row": 5,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2396,
+        "y": 1656,
+        "width": 200,
+        "height": 264
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "stool_bath",
+      "category": "bathroom",
+      "file": "Tiles/Bathroom/apartment_bathroom_stool_bath_01.png",
+      "row": 5,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 1600,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2772,
+        "y": 1734,
+        "width": 215,
+        "height": 186
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "cushion_square",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_cushion_square_01.png",
+      "row": 6,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 83,
+        "y": 2034,
+        "width": 217,
+        "height": 206
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "books_stack",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_books_stack_01.png",
+      "row": 6,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 466,
+        "y": 2002,
+        "width": 219,
+        "height": 238
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "mug_coffee",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_mug_coffee_01.png",
+      "row": 6,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 866,
+        "y": 2054,
+        "width": 188,
+        "height": 186
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "plates_stack",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_plates_stack_01.png",
+      "row": 6,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1233,
+        "y": 2044,
+        "width": 222,
+        "height": 196
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "pot_cooking",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_pot_cooking_01.png",
+      "row": 6,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1609,
+        "y": 2035,
+        "width": 237,
+        "height": 205
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "pan_frying",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_pan_frying_01.png",
+      "row": 6,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1989,
+        "y": 2035,
+        "width": 245,
+        "height": 205
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "cutting_board",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_cutting_board_01.png",
+      "row": 6,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2369,
+        "y": 2052,
+        "width": 253,
+        "height": 188
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "bowl_fruit",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_bowl_fruit_01.png",
+      "row": 6,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 1920,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2761,
+        "y": 2032,
+        "width": 237,
+        "height": 208
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "frame_photo",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_frame_photo_01.png",
+      "row": 7,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 100,
+        "y": 2346,
+        "width": 184,
+        "height": 214
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "candle_jar",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_candle_jar_01.png",
+      "row": 7,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 497,
+        "y": 2369,
+        "width": 157,
+        "height": 191
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "remote_control",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_remote_control_01.png",
+      "row": 7,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 871,
+        "y": 2366,
+        "width": 178,
+        "height": 194
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "slippers_pair",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_slippers_pair_01.png",
+      "row": 7,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1226,
+        "y": 2366,
+        "width": 235,
+        "height": 194
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "toy_blocks",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_toy_blocks_01.png",
+      "row": 7,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1626,
+        "y": 2347,
+        "width": 204,
+        "height": 213
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "umbrella_folded",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_umbrella_folded_01.png",
+      "row": 7,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2007,
+        "y": 2334,
+        "width": 209,
+        "height": 226
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "basket_storage",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_basket_storage_01.png",
+      "row": 7,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2385,
+        "y": 2345,
+        "width": 222,
+        "height": 215
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "vase_flowers",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_vase_flowers_01.png",
+      "row": 7,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 2240,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2793,
+        "y": 2309,
+        "width": 174,
+        "height": 251
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "teapot",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_teapot_01.png",
+      "row": 8,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 80,
+        "y": 2686,
+        "width": 223,
+        "height": 194
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "laundry_detergent",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_laundry_detergent_01.png",
+      "row": 8,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 496,
+        "y": 2647,
+        "width": 159,
+        "height": 233
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "watering_can",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_watering_can_01.png",
+      "row": 8,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 851,
+        "y": 2685,
+        "width": 218,
+        "height": 195
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "wastebasket_small",
+      "category": "props",
+      "file": "Tiles/Props/apartment_props_wastebasket_small_01.png",
+      "row": 8,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1266,
+        "y": 2691,
+        "width": 156,
+        "height": 189
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "plant_monstera",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_plant_monstera_01.png",
+      "row": 8,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1612,
+        "y": 2603,
+        "width": 232,
+        "height": 277
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "plant_ficus",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_plant_ficus_01.png",
+      "row": 8,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2009,
+        "y": 2597,
+        "width": 206,
+        "height": 283
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "plant_succulent_large",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_plant_succulent_large_01.png",
+      "row": 8,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2390,
+        "y": 2625,
+        "width": 212,
+        "height": 255
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "plant_hanging",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_plant_hanging_01.png",
+      "row": 8,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 2560,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2777,
+        "y": 2598,
+        "width": 206,
+        "height": 282
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "rug_round",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_rug_round_01.png",
+      "row": 9,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 47,
+        "y": 3002,
+        "width": 289,
+        "height": 198
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "rug_rectangular",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_rug_rectangular_01.png",
+      "row": 9,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 403,
+        "y": 2998,
+        "width": 346,
+        "height": 202
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "mirror_standing",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_mirror_standing_01.png",
+      "row": 9,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 883,
+        "y": 2936,
+        "width": 154,
+        "height": 264
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "artwork_landscape",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_artwork_landscape_01.png",
+      "row": 9,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1201,
+        "y": 2993,
+        "width": 286,
+        "height": 207
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "artwork_abstract",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_artwork_abstract_01.png",
+      "row": 9,
+      "column": 4,
+      "cell": {
+        "x": 1536,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1638,
+        "y": 2970,
+        "width": 179,
+        "height": 230
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "curtain_window",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_curtain_window_01.png",
+      "row": 9,
+      "column": 5,
+      "cell": {
+        "x": 1920,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1971,
+        "y": 2953,
+        "width": 281,
+        "height": 247
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "shelf_wall",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_shelf_wall_01.png",
+      "row": 9,
+      "column": 6,
+      "cell": {
+        "x": 2304,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2360,
+        "y": 2992,
+        "width": 272,
+        "height": 208
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "floor_cushion",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_floor_cushion_01.png",
+      "row": 9,
+      "column": 7,
+      "cell": {
+        "x": 2688,
+        "y": 2880,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 2734,
+        "y": 2981,
+        "width": 292,
+        "height": 219
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "pet_bed_cat",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_pet_bed_cat_01.png",
+      "row": 10,
+      "column": 0,
+      "cell": {
+        "x": 0,
+        "y": 3200,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 72,
+        "y": 3317,
+        "width": 239,
+        "height": 203
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "pet_bed_dog",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_pet_bed_dog_01.png",
+      "row": 10,
+      "column": 1,
+      "cell": {
+        "x": 384,
+        "y": 3200,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 432,
+        "y": 3313,
+        "width": 288,
+        "height": 207
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    },
+    {
+      "name": "room_divider",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_room_divider_01.png",
+      "row": 10,
+      "column": 2,
+      "cell": {
+        "x": 768,
+        "y": 3200,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 835,
+        "y": 3260,
+        "width": 249,
+        "height": 260
+      },
+      "anchor_in_cell": {
+        "x": 191,
+        "y": 304
+      }
+    },
+    {
+      "name": "coat_stand",
+      "category": "decor",
+      "file": "Tiles/Decor/apartment_decor_coat_stand_01.png",
+      "row": 10,
+      "column": 3,
+      "cell": {
+        "x": 1152,
+        "y": 3200,
+        "width": 384,
+        "height": 320
+      },
+      "sprite": {
+        "x": 1283,
+        "y": 3238,
+        "width": 122,
+        "height": 282
+      },
+      "anchor_in_cell": {
+        "x": 192,
+        "y": 304
+      }
+    }
+  ]
+}

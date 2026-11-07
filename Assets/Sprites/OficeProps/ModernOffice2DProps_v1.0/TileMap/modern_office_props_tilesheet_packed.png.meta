@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 448d0cc63a2e9441eb291dcac188f2ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4814511131084727780
+    second: modern_office_props_tilesheet_packed_0
+  - first:
+      213: -6088815534633207369
+    second: modern_office_props_tilesheet_packed_1
+  - first:
+      213: -2154157173828509843
+    second: modern_office_props_tilesheet_packed_2
+  - first:
+      213: 3367919137092168952
+    second: modern_office_props_tilesheet_packed_3
+  - first:
+      213: -490241294475798781
+    second: modern_office_props_tilesheet_packed_4
+  - first:
+      213: 992054717117435692
+    second: modern_office_props_tilesheet_packed_5
+  - first:
+      213: 8744751749234977440
+    second: modern_office_props_tilesheet_packed_6
+  - first:
+      213: -5674246011598736143
+    second: modern_office_props_tilesheet_packed_7
+  - first:
+      213: 3419442299003070832
+    second: modern_office_props_tilesheet_packed_8
+  - first:
+      213: 3863089512546721444
+    second: modern_office_props_tilesheet_packed_9
+  - first:
+      213: -7302524302189505069
+    second: modern_office_props_tilesheet_packed_10
+  - first:
+      213: 4057252623281491198
+    second: modern_office_props_tilesheet_packed_11
+  - first:
+      213: 4521468786949758016
+    second: modern_office_props_tilesheet_packed_12
+  - first:
+      213: 1377296987556419493
+    second: modern_office_props_tilesheet_packed_13
+  - first:
+      213: 3602844852024360746
+    second: modern_office_props_tilesheet_packed_14
+  - first:
+      213: -1107932543276660848
+    second: modern_office_props_tilesheet_packed_15
+  - first:
+      213: 6068985928836904843
+    second: modern_office_props_tilesheet_packed_16
+  - first:
+      213: 6574133797556528181
+    second: modern_office_props_tilesheet_packed_17
+  - first:
+      213: -1797143417082747019
+    second: modern_office_props_tilesheet_packed_18
+  - first:
+      213: -7524745675106460302
+    second: modern_office_props_tilesheet_packed_19
+  - first:
+      213: -7350916429499801986
+    second: modern_office_props_tilesheet_packed_20
+  - first:
+      213: -6624341206081349578
+    second: modern_office_props_tilesheet_packed_21
+  - first:
+      213: 6726939453209399289
+    second: modern_office_props_tilesheet_packed_22
+  - first:
+      213: -2977246811940465612
+    second: modern_office_props_tilesheet_packed_23
+  - first:
+      213: 993180183401030945
+    second: modern_office_props_tilesheet_packed_24
+  - first:
+      213: -6759442545347354642
+    second: modern_office_props_tilesheet_packed_25
+  - first:
+      213: -2952202930933922718
+    second: modern_office_props_tilesheet_packed_26
+  - first:
+      213: -3909889360183504802
+    second: modern_office_props_tilesheet_packed_27
+  - first:
+      213: 7742962736656542430
+    second: modern_office_props_tilesheet_packed_28
+  - first:
+      213: -5876657116173636335
+    second: modern_office_props_tilesheet_packed_29
+  - first:
+      213: -969552401354638691
+    second: modern_office_props_tilesheet_packed_30
+  - first:
+      213: -7990419909562455340
+    second: modern_office_props_tilesheet_packed_31
+  - first:
+      213: -7039383807354960614
+    second: modern_office_props_tilesheet_packed_32
+  - first:
+      213: 2754520170279665103
+    second: modern_office_props_tilesheet_packed_33
+  - first:
+      213: -8643239688843330008
+    second: modern_office_props_tilesheet_packed_34
+  - first:
+      213: 8460385137573992586
+    second: modern_office_props_tilesheet_packed_35
+  - first:
+      213: -3270485243675082237
+    second: modern_office_props_tilesheet_packed_36
+  - first:
+      213: -5362614778997487938
+    second: modern_office_props_tilesheet_packed_37
+  - first:
+      213: -6339354949563269406
+    second: modern_office_props_tilesheet_packed_38
+  - first:
+      213: -4656734198845793779
+    second: modern_office_props_tilesheet_packed_39
+  - first:
+      213: 354835685749795753
+    second: modern_office_props_tilesheet_packed_40
+  - first:
+      213: -6115893549768516777
+    second: modern_office_props_tilesheet_packed_41
+  - first:
+      213: -5309469336060875858
+    second: modern_office_props_tilesheet_packed_42
+  - first:
+      213: -6244604346546163494
+    second: modern_office_props_tilesheet_packed_43
+  - first:
+      213: 4345638347384932465
+    second: modern_office_props_tilesheet_packed_44
+  - first:
+      213: 8633316726365577299
+    second: modern_office_props_tilesheet_packed_45
+  - first:
+      213: 6284642917727677704
+    second: modern_office_props_tilesheet_packed_46
+  - first:
+      213: -8339567151971198139
+    second: modern_office_props_tilesheet_packed_47
+  - first:
+      213: -246568117098113857
+    second: modern_office_props_tilesheet_packed_48
+  - first:
+      213: 876634078214125632
+    second: modern_office_props_tilesheet_packed_49
+  - first:
+      213: -6462817977560109831
+    second: modern_office_props_tilesheet_packed_50
+  - first:
+      213: 4922858064976910405
+    second: modern_office_props_tilesheet_packed_51
+  - first:
+      213: 2573231225511535128
+    second: modern_office_props_tilesheet_packed_52
+  - first:
+      213: 1125219206425671686
+    second: modern_office_props_tilesheet_packed_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1443
+        width: 189
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e528778d5490d240800000000000000
+      internalID: 4814511131084727780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1444
+        width: 202
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9be4bf78e208ba0800000000000000
+      internalID: -6088815534633207369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_2
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1444
+        width: 175
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f979fa675ea12e0800000000000000
+      internalID: -2154157173828509843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_3
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1450
+        width: 208
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc6e967c904dbe20800000000000000
+      internalID: 3367919137092168952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_4
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1456
+        width: 146
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307da8cd3205239f0800000000000000
+      internalID: -490241294475798781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_5
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1457
+        width: 213
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f0983528c74cd00800000000000000
+      internalID: 992054717117435692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_6
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1469
+        width: 154
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa602e52699b5970800000000000000
+      internalID: 8744751749234977440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_7
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1470
+        width: 217
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4fa7ed0570141b0800000000000000
+      internalID: -5674246011598736143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_8
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1471
+        width: 200
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079e50a67ac447f20800000000000000
+      internalID: 3419442299003070832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1157
+        width: 132
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae52e2b1737c9530800000000000000
+      internalID: 3863089512546721444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_10
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1159
+        width: 80
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5565c66d838aa90800000000000000
+      internalID: -7302524302189505069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_11
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1165
+        width: 154
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc07beb3c14e4830800000000000000
+      internalID: 4057252623281491198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_12
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1168
+        width: 202
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c182de7eb7fbe30800000000000000
+      internalID: 4521468786949758016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_13
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1170
+        width: 244
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7148d10542d1310800000000000000
+      internalID: 1377296987556419493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_14
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1171
+        width: 180
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fb1c1ed40eff130800000000000000
+      internalID: 3602844852024360746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_15
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1178
+        width: 168
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09746e2d835df90f0800000000000000
+      internalID: -1107932543276660848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_16
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 1180
+        width: 160
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87fa232c8e593450800000000000000
+      internalID: 6068985928836904843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_17
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1181
+        width: 181
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342f3d8bd30c3b50800000000000000
+      internalID: 6574133797556528181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_18
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1183
+        width: 108
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577e95675934f07e0800000000000000
+      internalID: -1797143417082747019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 901
+        width: 191
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d5f122dabb29790800000000000000
+      internalID: -7524745675106460302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_20
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 902
+        width: 156
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ed416447c4cf990800000000000000
+      internalID: -7350916429499801986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_21
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 903
+        width: 184
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638d98435cc9114a0800000000000000
+      internalID: -6624341206081349578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_22
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 903
+        width: 160
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff4b16bac3ea5d50800000000000000
+      internalID: 6726939453209399289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_23
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 908
+        width: 210
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434df957cc1bea6d0800000000000000
+      internalID: -2977246811940465612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_24
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 909
+        width: 221
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125639d5d1c78cd00800000000000000
+      internalID: 993180183401030945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_25
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 909
+        width: 202
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef98ec61d2a132a0800000000000000
+      internalID: -6759442545347354642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_26
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 912
+        width: 153
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26401d4631ba707d0800000000000000
+      internalID: -2952202930933922718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_27
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 912
+        width: 131
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50de27a7584db9c0800000000000000
+      internalID: -3909889360183504802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_28
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 658
+        width: 200
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaef73c597847b60800000000000000
+      internalID: 7742962736656542430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_29
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 661
+        width: 215
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11de2bb1d7be17ea0800000000000000
+      internalID: -5876657116173636335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_30
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 665
+        width: 171
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a31265a357b82f0800000000000000
+      internalID: -969552401354638691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_31
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 665
+        width: 122
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da22546d635c1190800000000000000
+      internalID: -7990419909562455340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_32
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 666
+        width: 194
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1588f439b51f4e90800000000000000
+      internalID: -7039383807354960614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_33
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 669
+        width: 304
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdfa2430850a3620800000000000000
+      internalID: 2754520170279665103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_34
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 669
+        width: 226
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e7fedfb4b0d0880800000000000000
+      internalID: -8643239688843330008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_35
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 670
+        width: 222
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8897142573596570800000000000000
+      internalID: 8460385137573992586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_36
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 432
+        width: 238
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3020797aff6ec92d0800000000000000
+      internalID: -3270485243675082237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_37
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 436
+        width: 277
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb64896554a2495b0800000000000000
+      internalID: -5362614778997487938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_38
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 436
+        width: 211
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeba2eb2461608a0800000000000000
+      internalID: -6339354949563269406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_39
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 437
+        width: 143
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a12682be4ff5fb0800000000000000
+      internalID: -4656734198845793779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_40
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 440
+        width: 153
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abafba1d21ace400800000000000000
+      internalID: 354835685749795753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_41
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 441
+        width: 259
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bd1f9483bff1ba0800000000000000
+      internalID: -6115893549768516777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_42
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 441
+        width: 204
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab234605c9f056b0800000000000000
+      internalID: -5309469336060875858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_43
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 444
+        width: 182
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad07141ae65b659a0800000000000000
+      internalID: -6244604346546163494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_44
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 219
+        width: 245
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178c1328d0fce4c30800000000000000
+      internalID: 4345638347384932465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_45
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 220
+        width: 226
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350657442d3bfc770800000000000000
+      internalID: 8633316726365577299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_46
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 221
+        width: 176
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d255baf69873750800000000000000
+      internalID: 6284642917727677704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_47
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 222
+        width: 197
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b9d363cd7e34c80800000000000000
+      internalID: -8339567151971198139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_48
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 229
+        width: 245
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb41e679a93049cf0800000000000000
+      internalID: -246568117098113857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_49
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 229
+        width: 202
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04874fdac0e6a2c00800000000000000
+      internalID: 876634078214125632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_50
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 229
+        width: 142
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc65877a457f46a0800000000000000
+      internalID: -6462817977560109831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_51
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 231
+        width: 193
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5489d92e351815440800000000000000
+      internalID: 4922858064976910405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_52
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 31
+        width: 260
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812ee818a24f5b320800000000000000
+      internalID: 2573231225511535128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern_office_props_tilesheet_packed_53
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 42
+        width: 160
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608f27518e49d9f00800000000000000
+      internalID: 1125219206425671686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      modern_office_props_tilesheet_packed_0: 4814511131084727780
+      modern_office_props_tilesheet_packed_1: -6088815534633207369
+      modern_office_props_tilesheet_packed_10: -7302524302189505069
+      modern_office_props_tilesheet_packed_11: 4057252623281491198
+      modern_office_props_tilesheet_packed_12: 4521468786949758016
+      modern_office_props_tilesheet_packed_13: 1377296987556419493
+      modern_office_props_tilesheet_packed_14: 3602844852024360746
+      modern_office_props_tilesheet_packed_15: -1107932543276660848
+      modern_office_props_tilesheet_packed_16: 6068985928836904843
+      modern_office_props_tilesheet_packed_17: 6574133797556528181
+      modern_office_props_tilesheet_packed_18: -1797143417082747019
+      modern_office_props_tilesheet_packed_19: -7524745675106460302
+      modern_office_props_tilesheet_packed_2: -2154157173828509843
+      modern_office_props_tilesheet_packed_20: -7350916429499801986
+      modern_office_props_tilesheet_packed_21: -6624341206081349578
+      modern_office_props_tilesheet_packed_22: 6726939453209399289
+      modern_office_props_tilesheet_packed_23: -2977246811940465612
+      modern_office_props_tilesheet_packed_24: 993180183401030945
+      modern_office_props_tilesheet_packed_25: -6759442545347354642
+      modern_office_props_tilesheet_packed_26: -2952202930933922718
+      modern_office_props_tilesheet_packed_27: -3909889360183504802
+      modern_office_props_tilesheet_packed_28: 7742962736656542430
+      modern_office_props_tilesheet_packed_29: -5876657116173636335
+      modern_office_props_tilesheet_packed_3: 3367919137092168952
+      modern_office_props_tilesheet_packed_30: -969552401354638691
+      modern_office_props_tilesheet_packed_31: -7990419909562455340
+      modern_office_props_tilesheet_packed_32: -7039383807354960614
+      modern_office_props_tilesheet_packed_33: 2754520170279665103
+      modern_office_props_tilesheet_packed_34: -8643239688843330008
+      modern_office_props_tilesheet_packed_35: 8460385137573992586
+      modern_office_props_tilesheet_packed_36: -3270485243675082237
+      modern_office_props_tilesheet_packed_37: -5362614778997487938
+      modern_office_props_tilesheet_packed_38: -6339354949563269406
+      modern_office_props_tilesheet_packed_39: -4656734198845793779
+      modern_office_props_tilesheet_packed_4: -490241294475798781
+      modern_office_props_tilesheet_packed_40: 354835685749795753
+      modern_office_props_tilesheet_packed_41: -6115893549768516777
+      modern_office_props_tilesheet_packed_42: -5309469336060875858
+      modern_office_props_tilesheet_packed_43: -6244604346546163494
+      modern_office_props_tilesheet_packed_44: 4345638347384932465
+      modern_office_props_tilesheet_packed_45: 8633316726365577299
+      modern_office_props_tilesheet_packed_46: 6284642917727677704
+      modern_office_props_tilesheet_packed_47: -8339567151971198139
+      modern_office_props_tilesheet_packed_48: -246568117098113857
+      modern_office_props_tilesheet_packed_49: 876634078214125632
+      modern_office_props_tilesheet_packed_5: 992054717117435692
+      modern_office_props_tilesheet_packed_50: -6462817977560109831
+      modern_office_props_tilesheet_packed_51: 4922858064976910405
+      modern_office_props_tilesheet_packed_52: 2573231225511535128
+      modern_office_props_tilesheet_packed_53: 1125219206425671686
+      modern_office_props_tilesheet_packed_6: 8744751749234977440
+      modern_office_props_tilesheet_packed_7: -5674246011598736143
+      modern_office_props_tilesheet_packed_8: 3419442299003070832
+      modern_office_props_tilesheet_packed_9: 3863089512546721444
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

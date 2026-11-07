@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: e5e78708929a34987875ac6976c45801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2709758156667736031
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_0
+  - first:
+      213: 7392577604743504224
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_1
+  - first:
+      213: 7574773188740257932
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_2
+  - first:
+      213: -8951731651909614657
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_3
+  - first:
+      213: 5107901722149053579
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_4
+  - first:
+      213: 274229909653922732
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_5
+  - first:
+      213: -2356156844569692615
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_6
+  - first:
+      213: -8012167439695049435
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_7
+  - first:
+      213: 8600687731917134765
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_8
+  - first:
+      213: 1922569310406775838
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_9
+  - first:
+      213: -3174721815640244578
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_10
+  - first:
+      213: 72468492336133317
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_11
+  - first:
+      213: 1148171872907089345
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_12
+  - first:
+      213: 6168995124554016965
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_13
+  - first:
+      213: -2589942500599479048
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_14
+  - first:
+      213: 8175293680307898013
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_15
+  - first:
+      213: 6769641737170219873
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_16
+  - first:
+      213: 2201701926344403375
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_17
+  - first:
+      213: 1527783834860037325
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_18
+  - first:
+      213: -4335571335961484140
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_19
+  - first:
+      213: -8915017473707654304
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_20
+  - first:
+      213: -5959255603635844786
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_21
+  - first:
+      213: -318579611746924994
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_22
+  - first:
+      213: -315274233491758197
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_23
+  - first:
+      213: 436573998010020384
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_24
+  - first:
+      213: 8530009780936523005
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_25
+  - first:
+      213: 5193742648171557469
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_26
+  - first:
+      213: 2512397661739281227
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_27
+  - first:
+      213: 2157676129505965520
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_28
+  - first:
+      213: 1745758640995993886
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_29
+  - first:
+      213: 6339160103242494110
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_30
+  - first:
+      213: 5591105947377126455
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_31
+  - first:
+      213: -3598880867318126761
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_32
+  - first:
+      213: 5072585424010347870
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_33
+  - first:
+      213: -1536965406172205179
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_34
+  - first:
+      213: 3626785190990925572
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_35
+  - first:
+      213: -3488609951382328986
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_36
+  - first:
+      213: -8239407670522075476
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_37
+  - first:
+      213: -737189181214037049
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_38
+  - first:
+      213: 2863403271747202927
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_39
+  - first:
+      213: 1839471232511638396
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_40
+  - first:
+      213: -7129937746066068441
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_41
+  - first:
+      213: 84639332243186226
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_42
+  - first:
+      213: -9110105521534330475
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_43
+  - first:
+      213: 8237681081791753817
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_44
+  - first:
+      213: 2651514090105742421
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_45
+  - first:
+      213: 943927750843602899
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_46
+  - first:
+      213: 5242488314157600744
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_47
+  - first:
+      213: -2269530549873277396
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_48
+  - first:
+      213: 7494777138556543409
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_49
+  - first:
+      213: -6572696842195555479
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_50
+  - first:
+      213: -2062894284783776834
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_51
+  - first:
+      213: -4071391927489563860
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_52
+  - first:
+      213: -2753308406943592582
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_53
+  - first:
+      213: -2881174978199959344
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_54
+  - first:
+      213: 7192436553150591584
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_55
+  - first:
+      213: 5002995374289157273
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_56
+  - first:
+      213: -3898541748894639282
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_57
+  - first:
+      213: 7926428251440879373
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_58
+  - first:
+      213: -3208583998116492990
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_59
+  - first:
+      213: -3634195586336101425
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_60
+  - first:
+      213: -5042199025024948425
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_61
+  - first:
+      213: -8357239464858860462
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_62
+  - first:
+      213: 8651737091680372249
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_63
+  - first:
+      213: -3663241522427446225
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_64
+  - first:
+      213: -6952211870086257843
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_65
+  - first:
+      213: 4332608292929766326
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_66
+  - first:
+      213: -4134923192167703703
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_67
+  - first:
+      213: -6388643938493875768
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_68
+  - first:
+      213: 6119297331202338819
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_69
+  - first:
+      213: 2688505448943150580
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_70
+  - first:
+      213: 2781083792910256215
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_71
+  - first:
+      213: -8298738192233135678
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_72
+  - first:
+      213: -5257843677404876153
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_73
+  - first:
+      213: 7344547143141013609
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_74
+  - first:
+      213: -407740136047254375
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_75
+  - first:
+      213: -6452234213180749167
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_76
+  - first:
+      213: -6232578111353408064
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_77
+  - first:
+      213: -5566611714583930624
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_78
+  - first:
+      213: 7108281774873187526
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_79
+  - first:
+      213: -3916264494982177247
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_80
+  - first:
+      213: -3402747824650815227
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_81
+  - first:
+      213: 5705580665153368607
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_82
+  - first:
+      213: 240274848503530337
+    second: topdown_modern_apartment_core_clean_tilesheet_packed_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1681
+        width: 280
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1203a9c3051056ad0800000000000000
+      internalID: -2709758156667736031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1685
+        width: 160
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061ae39f926b79660800000000000000
+      internalID: 7392577604743504224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_2
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1687
+        width: 189
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88140115100f1960800000000000000
+      internalID: 7574773188740257932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_3
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1692
+        width: 161
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb38e4bad7f05c380800000000000000
+      internalID: -8951731651909614657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_4
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1699
+        width: 117
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84ec40bd89e2e640800000000000000
+      internalID: 5107901722149053579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_5
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1702
+        width: 302
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3a5bf56a24ec300800000000000000
+      internalID: 274229909653922732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_6
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1710
+        width: 189
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936715455df3d4fd0800000000000000
+      internalID: -2356156844569692615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_7
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 1712
+        width: 176
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d8604f9201fc090800000000000000
+      internalID: -8012167439695049435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_8
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1713
+        width: 211
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab1bfc7ce7cb5770800000000000000
+      internalID: 8600687731917134765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_9
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 1713
+        width: 176
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e141dd20a965eaa10800000000000000
+      internalID: 1922569310406775838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_10
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 1713
+        width: 92
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e741e345f11f3d0800000000000000
+      internalID: -3174721815640244578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_11
+      rect:
+        serializedVersion: 2
+        x: 2446
+        y: 1715
+        width: 84
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c47a17b5b5710100800000000000000
+      internalID: 72468492336133317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1400
+        width: 202
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5d8b13c302fef00800000000000000
+      internalID: 1148171872907089345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_13
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1401
+        width: 157
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8a82c816cac9550800000000000000
+      internalID: 6168995124554016965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_14
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1402
+        width: 233
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4c41f840dae0cd0800000000000000
+      internalID: -2589942500599479048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_15
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1403
+        width: 238
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d968f35a94a747170800000000000000
+      internalID: 8175293680307898013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_16
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1403
+        width: 178
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16370b8fa4992fd50800000000000000
+      internalID: 6769641737170219873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_17
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1404
+        width: 351
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa92d05ac340e8e10800000000000000
+      internalID: 2201701926344403375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_18
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 1407
+        width: 127
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4aa62ad47c33510800000000000000
+      internalID: 1527783834860037325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_19
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1413
+        width: 170
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49466ad37d4f4d3c0800000000000000
+      internalID: -4335571335961484140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_20
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1413
+        width: 124
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063414967de774480800000000000000
+      internalID: -8915017473707654304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_21
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 1415
+        width: 282
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49878b1a987c4da0800000000000000
+      internalID: -5959255603635844786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1136
+        width: 219
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e368421f78d249bf0800000000000000
+      internalID: -318579611746924994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_23
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1136
+        width: 214
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83e3e941cbef9bf0800000000000000
+      internalID: -315274233491758197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_24
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1141
+        width: 182
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0223f85fcb50f0600800000000000000
+      internalID: 436573998010020384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_25
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1145
+        width: 235
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc345ba3bea06670800000000000000
+      internalID: 8530009780936523005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_26
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1145
+        width: 144
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52ff0fbb61e31840800000000000000
+      internalID: 5193742648171557469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_27
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1149
+        width: 251
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bed72bc54ddd220800000000000000
+      internalID: 2512397661739281227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_28
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1150
+        width: 241
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5fa87020b91fd10800000000000000
+      internalID: 2157676129505965520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_29
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1151
+        width: 215
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19822c0c3e2a3810800000000000000
+      internalID: 1745758640995993886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_30
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1151
+        width: 155
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f810178839f750800000000000000
+      internalID: 6339160103242494110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_31
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 1151
+        width: 129
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cccf67c39979d40800000000000000
+      internalID: 5591105947377126455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_32
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 888
+        width: 249
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757ad8a3be43e0ec0800000000000000
+      internalID: -3598880867318126761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_33
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 888
+        width: 231
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5506f24191756640800000000000000
+      internalID: 5072585424010347870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_34
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 889
+        width: 247
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58faa053b1a9baae0800000000000000
+      internalID: -1536965406172205179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_35
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 890
+        width: 191
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f49a96aede45230800000000000000
+      internalID: 3626785190990925572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_36
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 892
+        width: 116
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669a6ff8bb7f59fc0800000000000000
+      internalID: -3488609951382328986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_37
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 894
+        width: 192
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca627eeb06eb7ad80800000000000000
+      internalID: -8239407670522075476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_38
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 894
+        width: 189
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbe971785af4c5f0800000000000000
+      internalID: -737189181214037049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_39
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 894
+        width: 127
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fee2dca1adcb720800000000000000
+      internalID: 2863403271747202927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_40
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 895
+        width: 214
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bf76c075d178910800000000000000
+      internalID: 1839471232511638396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_41
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 895
+        width: 137
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c251f556f5d0d90800000000000000
+      internalID: -7129937746066068441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_42
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 896
+        width: 210
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232a1643603bc2100800000000000000
+      internalID: 84639332243186226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_43
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 651
+        width: 129
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5991f9aab47629180800000000000000
+      internalID: -9110105521534330475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_44
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 652
+        width: 198
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e272d7c4f125270800000000000000
+      internalID: 8237681081791753817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_45
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 654
+        width: 154
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55422b144021cc420800000000000000
+      internalID: 2651514090105742421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_46
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 654
+        width: 149
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d79aaac941891d00800000000000000
+      internalID: 943927750843602899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_47
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 655
+        width: 256
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef0088885f01c840800000000000000
+      internalID: 5242488314157600744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_48
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 658
+        width: 179
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2608e74df10180e0800000000000000
+      internalID: -2269530549873277396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_49
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 659
+        width: 160
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1a166391cc20860800000000000000
+      internalID: 7494777138556543409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_50
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 664
+        width: 224
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b2a90bb0719c4a0800000000000000
+      internalID: -6572696842195555479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_51
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 665
+        width: 262
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb8742e3902f53e0800000000000000
+      internalID: -2062894284783776834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_52
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 669
+        width: 301
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c237794fc928f77c0800000000000000
+      internalID: -4071391927489563860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_53
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 432
+        width: 192
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc70f67984ac9d0800000000000000
+      internalID: -2753308406943592582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_54
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 433
+        width: 154
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8c5a85f920408d0800000000000000
+      internalID: -2881174978199959344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_55
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 433
+        width: 122
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062731c10faa0d360800000000000000
+      internalID: 7192436553150591584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_56
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 434
+        width: 175
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c7d6139c53e6540800000000000000
+      internalID: 5002995374289157273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_57
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 434
+        width: 174
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bda1b4fe895e9c0800000000000000
+      internalID: -3898541748894639282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_58
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 436
+        width: 154
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0711c8af74500e60800000000000000
+      internalID: 7926428251440879373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_59
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 438
+        width: 268
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24983408ad1d873d0800000000000000
+      internalID: -3208583998116492990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_60
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 439
+        width: 242
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbe4287e5eb09dc0800000000000000
+      internalID: -3634195586336101425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_61
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 439
+        width: 207
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737219293b2860ab0800000000000000
+      internalID: -5042199025024948425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_62
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 440
+        width: 258
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254463a3cfe150c80800000000000000
+      internalID: -8357239464858860462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_63
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 221
+        width: 256
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9160ea7cb05211870800000000000000
+      internalID: 8651737091680372249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_64
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 222
+        width: 187
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c30497e3d892dc0800000000000000
+      internalID: -3663241522427446225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_65
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 223
+        width: 215
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4321487328c48f90800000000000000
+      internalID: -6952211870086257843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_66
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 223
+        width: 207
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b38dfa8944802c30800000000000000
+      internalID: 4332608292929766326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_67
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 223
+        width: 148
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bd155b34dcd96c0800000000000000
+      internalID: -4134923192167703703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_68
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 225
+        width: 209
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9be99bf2af657a0800000000000000
+      internalID: -6388643938493875768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_69
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 226
+        width: 316
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300bf45508c1ce450800000000000000
+      internalID: 6119297331202338819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_70
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 230
+        width: 259
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f565f4267d7f4520800000000000000
+      internalID: 2688505448943150580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_71
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 232
+        width: 192
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758030f89f4689620800000000000000
+      internalID: 2781083792910256215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_72
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 233
+        width: 188
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c10aff2595f4dc80800000000000000
+      internalID: -8298738192233135678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_73
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 23
+        width: 205
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782bfbb58036807b0800000000000000
+      internalID: -5257843677404876153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_74
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 23
+        width: 193
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968b70fa6b21de560800000000000000
+      internalID: 7344547143141013609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_75
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 23
+        width: 148
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994eb3ea18a675af0800000000000000
+      internalID: -407740136047254375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_76
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 26
+        width: 127
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a4db32b2f0576a0800000000000000
+      internalID: -6452234213180749167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_77
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 27
+        width: 251
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5b7e5ba3f6189a0800000000000000
+      internalID: -6232578111353408064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_78
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 28
+        width: 126
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00952b5832c6fb2b0800000000000000
+      internalID: -5566611714583930624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_79
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 29
+        width: 223
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c413baec90b5a260800000000000000
+      internalID: 7108281774873187526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_80
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 31
+        width: 185
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12edc1ae032a6a9c0800000000000000
+      internalID: -3916264494982177247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_81
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 31
+        width: 158
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509747bc1e207c0d0800000000000000
+      internalID: -3402747824650815227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_82
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 41
+        width: 216
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12bdcfa26b4e2f40800000000000000
+      internalID: 5705580665153368607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: topdown_modern_apartment_core_clean_tilesheet_packed_83
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 44
+        width: 262
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1638381a3b0a55300800000000000000
+      internalID: 240274848503530337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      topdown_modern_apartment_core_clean_tilesheet_packed_0: -2709758156667736031
+      topdown_modern_apartment_core_clean_tilesheet_packed_1: 7392577604743504224
+      topdown_modern_apartment_core_clean_tilesheet_packed_10: -3174721815640244578
+      topdown_modern_apartment_core_clean_tilesheet_packed_11: 72468492336133317
+      topdown_modern_apartment_core_clean_tilesheet_packed_12: 1148171872907089345
+      topdown_modern_apartment_core_clean_tilesheet_packed_13: 6168995124554016965
+      topdown_modern_apartment_core_clean_tilesheet_packed_14: -2589942500599479048
+      topdown_modern_apartment_core_clean_tilesheet_packed_15: 8175293680307898013
+      topdown_modern_apartment_core_clean_tilesheet_packed_16: 6769641737170219873
+      topdown_modern_apartment_core_clean_tilesheet_packed_17: 2201701926344403375
+      topdown_modern_apartment_core_clean_tilesheet_packed_18: 1527783834860037325
+      topdown_modern_apartment_core_clean_tilesheet_packed_19: -4335571335961484140
+      topdown_modern_apartment_core_clean_tilesheet_packed_2: 7574773188740257932
+      topdown_modern_apartment_core_clean_tilesheet_packed_20: -8915017473707654304
+      topdown_modern_apartment_core_clean_tilesheet_packed_21: -5959255603635844786
+      topdown_modern_apartment_core_clean_tilesheet_packed_22: -318579611746924994
+      topdown_modern_apartment_core_clean_tilesheet_packed_23: -315274233491758197
+      topdown_modern_apartment_core_clean_tilesheet_packed_24: 436573998010020384
+      topdown_modern_apartment_core_clean_tilesheet_packed_25: 8530009780936523005
+      topdown_modern_apartment_core_clean_tilesheet_packed_26: 5193742648171557469
+      topdown_modern_apartment_core_clean_tilesheet_packed_27: 2512397661739281227
+      topdown_modern_apartment_core_clean_tilesheet_packed_28: 2157676129505965520
+      topdown_modern_apartment_core_clean_tilesheet_packed_29: 1745758640995993886
+      topdown_modern_apartment_core_clean_tilesheet_packed_3: -8951731651909614657
+      topdown_modern_apartment_core_clean_tilesheet_packed_30: 6339160103242494110
+      topdown_modern_apartment_core_clean_tilesheet_packed_31: 5591105947377126455
+      topdown_modern_apartment_core_clean_tilesheet_packed_32: -3598880867318126761
+      topdown_modern_apartment_core_clean_tilesheet_packed_33: 5072585424010347870
+      topdown_modern_apartment_core_clean_tilesheet_packed_34: -1536965406172205179
+      topdown_modern_apartment_core_clean_tilesheet_packed_35: 3626785190990925572
+      topdown_modern_apartment_core_clean_tilesheet_packed_36: -3488609951382328986
+      topdown_modern_apartment_core_clean_tilesheet_packed_37: -8239407670522075476
+      topdown_modern_apartment_core_clean_tilesheet_packed_38: -737189181214037049
+      topdown_modern_apartment_core_clean_tilesheet_packed_39: 2863403271747202927
+      topdown_modern_apartment_core_clean_tilesheet_packed_4: 5107901722149053579
+      topdown_modern_apartment_core_clean_tilesheet_packed_40: 1839471232511638396
+      topdown_modern_apartment_core_clean_tilesheet_packed_41: -7129937746066068441
+      topdown_modern_apartment_core_clean_tilesheet_packed_42: 84639332243186226
+      topdown_modern_apartment_core_clean_tilesheet_packed_43: -9110105521534330475
+      topdown_modern_apartment_core_clean_tilesheet_packed_44: 8237681081791753817
+      topdown_modern_apartment_core_clean_tilesheet_packed_45: 2651514090105742421
+      topdown_modern_apartment_core_clean_tilesheet_packed_46: 943927750843602899
+      topdown_modern_apartment_core_clean_tilesheet_packed_47: 5242488314157600744
+      topdown_modern_apartment_core_clean_tilesheet_packed_48: -2269530549873277396
+      topdown_modern_apartment_core_clean_tilesheet_packed_49: 7494777138556543409
+      topdown_modern_apartment_core_clean_tilesheet_packed_5: 274229909653922732
+      topdown_modern_apartment_core_clean_tilesheet_packed_50: -6572696842195555479
+      topdown_modern_apartment_core_clean_tilesheet_packed_51: -2062894284783776834
+      topdown_modern_apartment_core_clean_tilesheet_packed_52: -4071391927489563860
+      topdown_modern_apartment_core_clean_tilesheet_packed_53: -2753308406943592582
+      topdown_modern_apartment_core_clean_tilesheet_packed_54: -2881174978199959344
+      topdown_modern_apartment_core_clean_tilesheet_packed_55: 7192436553150591584
+      topdown_modern_apartment_core_clean_tilesheet_packed_56: 5002995374289157273
+      topdown_modern_apartment_core_clean_tilesheet_packed_57: -3898541748894639282
+      topdown_modern_apartment_core_clean_tilesheet_packed_58: 7926428251440879373
+      topdown_modern_apartment_core_clean_tilesheet_packed_59: -3208583998116492990
+      topdown_modern_apartment_core_clean_tilesheet_packed_6: -2356156844569692615
+      topdown_modern_apartment_core_clean_tilesheet_packed_60: -3634195586336101425
+      topdown_modern_apartment_core_clean_tilesheet_packed_61: -5042199025024948425
+      topdown_modern_apartment_core_clean_tilesheet_packed_62: -8357239464858860462
+      topdown_modern_apartment_core_clean_tilesheet_packed_63: 8651737091680372249
+      topdown_modern_apartment_core_clean_tilesheet_packed_64: -3663241522427446225
+      topdown_modern_apartment_core_clean_tilesheet_packed_65: -6952211870086257843
+      topdown_modern_apartment_core_clean_tilesheet_packed_66: 4332608292929766326
+      topdown_modern_apartment_core_clean_tilesheet_packed_67: -4134923192167703703
+      topdown_modern_apartment_core_clean_tilesheet_packed_68: -6388643938493875768
+      topdown_modern_apartment_core_clean_tilesheet_packed_69: 6119297331202338819
+      topdown_modern_apartment_core_clean_tilesheet_packed_7: -8012167439695049435
+      topdown_modern_apartment_core_clean_tilesheet_packed_70: 2688505448943150580
+      topdown_modern_apartment_core_clean_tilesheet_packed_71: 2781083792910256215
+      topdown_modern_apartment_core_clean_tilesheet_packed_72: -8298738192233135678
+      topdown_modern_apartment_core_clean_tilesheet_packed_73: -5257843677404876153
+      topdown_modern_apartment_core_clean_tilesheet_packed_74: 7344547143141013609
+      topdown_modern_apartment_core_clean_tilesheet_packed_75: -407740136047254375
+      topdown_modern_apartment_core_clean_tilesheet_packed_76: -6452234213180749167
+      topdown_modern_apartment_core_clean_tilesheet_packed_77: -6232578111353408064
+      topdown_modern_apartment_core_clean_tilesheet_packed_78: -5566611714583930624
+      topdown_modern_apartment_core_clean_tilesheet_packed_79: 7108281774873187526
+      topdown_modern_apartment_core_clean_tilesheet_packed_8: 8600687731917134765
+      topdown_modern_apartment_core_clean_tilesheet_packed_80: -3916264494982177247
+      topdown_modern_apartment_core_clean_tilesheet_packed_81: -3402747824650815227
+      topdown_modern_apartment_core_clean_tilesheet_packed_82: 5705580665153368607
+      topdown_modern_apartment_core_clean_tilesheet_packed_83: 240274848503530337
+      topdown_modern_apartment_core_clean_tilesheet_packed_9: 1922569310406775838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
