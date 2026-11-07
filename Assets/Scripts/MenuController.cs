@@ -3,21 +3,22 @@ using UnityEngine;
 public class MenuController : MonoBehaviour
 {
     public GameObject menuCanvas;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public TabController tabController; // Eðer sekme deðiþtirme scriptin varsa buraya baðlayabilirsin
+
     void Start()
     {
-        menuCanvas.SetActive(false);
+        if (menuCanvas != null)
+        {
+            menuCanvas.SetActive(false);
+        }
     }
 
-    // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Tab))
+        if (Input.GetKeyDown(KeyCode.Tab))
         {
-            //menuCanvas.SetActive(!menuCanvas.activeSelf);
             ToggleMenu();
         }
-        
     }
 
     public void ToggleMenu()
@@ -25,6 +26,28 @@ public class MenuController : MonoBehaviour
         if (menuCanvas != null)
         {
             menuCanvas.SetActive(!menuCanvas.activeSelf);
+        }
+    } // <-- UNUTULAN PARANTEZ BURADAYDI
+
+    // Doðrudan Bilgisayara basýldýðýnda çaðrýlacak metot
+    public void OpenComputerMenu()
+    {
+        if (menuCanvas != null)
+        {
+            menuCanvas.SetActive(true);
+
+            // Eðer Computer sekmesine otomatik geçmesini istiyorsan 
+            // TabController scriptindeki Computer sekmesini açan metodu burada çaðýrabilirsin.
+            // Örn: if (tabController != null) tabController.SelectTab(0);
+        }
+    }
+
+    // UI üzerindeki 'X' (Kapat) butonuna baðlayabileceðin metot
+    public void CloseMenu()
+    {
+        if (menuCanvas != null)
+        {
+            menuCanvas.SetActive(false);
         }
     }
 }
