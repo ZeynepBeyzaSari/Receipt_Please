@@ -1353,7 +1353,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &445884108
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2281,6 +2281,7 @@ MonoBehaviour:
   slotCount: 24
   itemPrefabs:
   - {fileID: 3818051231228110941, guid: d6afa0fec59d04341a9de584564e47f0, type: 3}
+  - {fileID: 3818051231228110941, guid: 3ad269a8f8ff8d5478ef723b501cbd6f, type: 3}
 --- !u!4 &1104727101
 Transform:
   m_ObjectHideFlags: 0
