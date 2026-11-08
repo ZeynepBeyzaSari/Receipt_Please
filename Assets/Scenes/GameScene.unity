@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 5138224}
   - component: {fileID: 5138223}
   m_Layer: 5
-  m_Name: Decor (7)
+  m_Name: Decor_Kilit2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.899}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 613.1, y: -41}
+  m_AnchoredPosition: {x: 643, y: -41}
   m_SizeDelta: {x: 37.9549, y: 41.8637}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5138223
@@ -561,7 +561,7 @@ GameObject:
   - component: {fileID: 88625178}
   - component: {fileID: 88625177}
   m_Layer: 5
-  m_Name: Decor
+  m_Name: "Decor_\xC7\xF6p"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -583,7 +583,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 740, y: 238}
+  m_AnchoredPosition: {x: 770, y: 238.00006}
   m_SizeDelta: {x: 79.8435, y: 79.8433}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &88625177
@@ -1293,7 +1293,7 @@ GameObject:
   - component: {fileID: 418953798}
   - component: {fileID: 418953797}
   m_Layer: 5
-  m_Name: Decor (4)
+  m_Name: Decor_Dosya
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1315,7 +1315,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 614.29, y: 107}
+  m_AnchoredPosition: {x: 645.00006, y: 107.00006}
   m_SizeDelta: {x: 96.4154, y: 90.8913}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &418953797
@@ -1510,7 +1510,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &445884108
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1916,6 +1916,97 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 631412428}
   m_CullTransparentMesh: 1
+--- !u!1 &771621145
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 771621147}
+  - component: {fileID: 771621146}
+  m_Layer: 0
+  m_Name: Coffee
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &771621146
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771621145}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: -944859357
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Color: {r: 0.735849, g: 0.735849, b: 0.735849, a: 0.94509804}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &771621147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771621145}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: 0.0063463626, w: 0.9999799}
+  m_LocalPosition: {x: 7.4217, y: -2.5044, z: 0}
+  m_LocalScale: {x: 0.7502173, y: 0.81780064, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.727}
 --- !u!1 &772947448
 GameObject:
   m_ObjectHideFlags: 0
@@ -2198,7 +2289,7 @@ GameObject:
   - component: {fileID: 810852927}
   - component: {fileID: 810852926}
   m_Layer: 5
-  m_Name: Decor (1)
+  m_Name: "Decor_Yaz\u0131c\u0131"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2220,7 +2311,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 740, y: 107}
+  m_AnchoredPosition: {x: 770, y: 107}
   m_SizeDelta: {x: 79.8435, y: 79.8433}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &810852926
@@ -3167,7 +3258,7 @@ GameObject:
   - component: {fileID: 1322562173}
   - component: {fileID: 1322562172}
   m_Layer: 5
-  m_Name: Decor (2)
+  m_Name: Decor_Takvim
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3189,7 +3280,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 740, y: -26.313}
+  m_AnchoredPosition: {x: 770, y: -26.313}
   m_SizeDelta: {x: 79.8435, y: 79.8433}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1322562172
@@ -3981,7 +4072,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 135, y: 52}
+  m_AnchoredPosition: {x: 134.96, y: 52.003}
   m_SizeDelta: {x: 971.9425, y: 508.3732}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1642423079
@@ -4171,7 +4262,7 @@ GameObject:
   - component: {fileID: 1711577746}
   - component: {fileID: 1711577745}
   m_Layer: 5
-  m_Name: Decor (5)
+  m_Name: Decor_Kilit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4193,7 +4284,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.899}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 613.1, y: 93.3}
+  m_AnchoredPosition: {x: 643, y: 93.3}
   m_SizeDelta: {x: 37.9549, y: 41.8637}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1711577745
@@ -4268,7 +4359,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000010967, y: -52}
+  m_AnchoredPosition: {x: -0.000011444092, y: -52}
   m_SizeDelta: {x: 9.96, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1732195278
@@ -4371,6 +4462,97 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1732195276}
   m_CullTransparentMesh: 1
+--- !u!1 &1734704426
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1734704428}
+  - component: {fileID: 1734704427}
+  m_Layer: 0
+  m_Name: Coffee (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1734704427
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1734704426}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: -944859357
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 2688505448943150580, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Color: {r: 0.3660378, g: 0.3040239, b: 0.26727664, a: 0.8745098}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &1734704428
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1734704426}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: 0.0063463626, w: 0.9999799}
+  m_LocalPosition: {x: 7.29, y: -2.91, z: 0}
+  m_LocalScale: {x: 0.5876484, y: 0.6713105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.727}
 --- !u!1 &1758431536
 GameObject:
   m_ObjectHideFlags: 0
@@ -4687,7 +4869,7 @@ GameObject:
   - component: {fileID: 1811730817}
   - component: {fileID: 1811730816}
   m_Layer: 5
-  m_Name: Decor (3)
+  m_Name: Decor_HesapMakinesi
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4709,8 +4891,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 606, y: 238}
-  m_SizeDelta: {x: 79.8435, y: 79.8433}
+  m_AnchoredPosition: {x: 645, y: 238}
+  m_SizeDelta: {x: 72.3854, y: 79.843}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1811730816
 MonoBehaviour:
@@ -5026,7 +5208,7 @@ GameObject:
   - component: {fileID: 1934922036}
   - component: {fileID: 1934922035}
   m_Layer: 5
-  m_Name: Decor (6)
+  m_Name: Decor_Dosya2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5048,7 +5230,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 613.0999, y: -26.312988}
+  m_AnchoredPosition: {x: 645.00006, y: -26.312988}
   m_SizeDelta: {x: 96.4154, y: 90.8913}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1934922035
@@ -5525,6 +5707,8 @@ SceneRoots:
   - {fileID: 1509455997}
   - {fileID: 40843870}
   - {fileID: 1814524934}
+  - {fileID: 771621147}
+  - {fileID: 1734704428}
   - {fileID: 117704694}
   - {fileID: 1758431538}
   - {fileID: 1960447921}
