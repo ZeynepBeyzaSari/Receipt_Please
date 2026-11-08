@@ -13,37 +13,52 @@ public class CustomerManager : MonoBehaviour
     public Transform idSpawnPoint;    
     public Transform receteSpawnPoint;
 
-    // Masadaki mevcut evrakları takip etmek için
+    [Header("Başlangıç Diyaloğu")]
+    public DialogueNode ilkDiyalogDosyasi; // Space'e basınca başlayacak ilk diyalog
+
     private GameObject currentID;
     private GameObject currentRecete;
 
     void Start()
     {
         // Oyun başladığında müşteri gizli olsun
-        customerSprite.SetActive(false);
+        if (customerSprite != null)
+            customerSprite.SetActive(false);
     }
 
     void Update()
     {
-        // Simülasyonu test etmek için BOŞLUK (Space) tuşunu kullanıyoruz
+        // Klavyeden Boşluk (Space) tuşuna basıldığında
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            MusteriyiCagir();
+            MusteriGeldi();
         }
     }
 
-    public void MusteriyiCagir()
+    public void MusteriGeldi()
     {
-        // 1. Masada eski müşteriden kalan evraklar varsa onları yok et
+        // 1. Varsa eski evrakları temizle
         if (currentID != null) Destroy(currentID);
         if (currentRecete != null) Destroy(currentRecete);
-
-        // 2. Müşteri görselini aktif et (geldiğini simüle et)
-        customerSprite.SetActive(true);
-
-        // 3. Masaya yeni evrakları oluştur (Instantiate)
-        // İpucu: Quaternion.Euler ile kağıtların masaya dümdüz değil, -15 ile 15 derece arası rastgele hafif yamuk açılarla düşmesini sağlıyoruz. Bu çok daha doğal hissettirir.
         
+        // 2. Müşteriyi görünür yap
+        if (customerSprite != null)
+            customerSprite.SetActive(true);
+
+        // 3. Konuşmayı başlat
+        if (ilkDiyalogDosyasi != null)
+        {
+            FindObjectOfType<DialogueManager>().StartDialogue(ilkDiyalogDosyasi);
+        }
+        else
+        {
+            Debug.LogWarning("İlk diyalog dosyası Inspector'dan atanmamış!");
+        }
+    }
+
+    // Bu metodu DialogueManager içindeki "EvrakFirlat" trigger'ı çağıracak
+    public void EvraklariMasayaKoy()
+    {
         currentID = Instantiate(idPrefab, idSpawnPoint.position, Quaternion.Euler(0, 0, Random.Range(-15f, 15f)));
         currentRecete = Instantiate(recetePrefab, receteSpawnPoint.position, Quaternion.Euler(0, 0, Random.Range(-15f, 15f)));
     }
