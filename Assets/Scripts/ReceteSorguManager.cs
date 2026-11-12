@@ -1,43 +1,62 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
+[System.Serializable]
+public class ReceteVerisi
+{
+    public string receteNo;          // Örn: "RX-104" veya "4829"
+    public string doktorAdi;         // Örn: "Dr. Ayþe Kaya"
+    [TextArea(2, 4)]
+    public string hastaBelirtileri;  // Örn: "Yüksek ateþ, boðaz aðrýsý"
+    public string ilacAdi;           // Örn: "Augmentin 1000mg"
+    public Sprite ilacGorseli;       // Ýlacýn pixel-art resmi
+}
+
 public class ReceteSorguManager : MonoBehaviour
 {
     [Header("Girdi ve Tetikleyici UI")]
-    public TMP_InputField inputFieldReceteNo; // InputField_ReçeteNo
-    public Button btnSorgula;                 // Sorgula
+    public TMP_InputField inputFieldReceteNo;
+    public Button btnSorgula;
 
     [Header("Sonuç Paneli ve Ýçerik")]
-    public GameObject sonucPaneli;            // SonuçPaneli
-    public TextMeshProUGUI txtDrName;         // txt_Dr.Name
-    public TextMeshProUGUI txtIllnessName;    // txt_IllnessName
-    public TextMeshProUGUI txtMedicineName;   // txt_MedicineName
-    public Image medicineImage;               // MedicineImage
+    public GameObject sonucPaneli;
+    public TextMeshProUGUI txtDrName;
+    public TextMeshProUGUI txtIllnessName;
+    public TextMeshProUGUI txtMedicineName;
+    public Image medicineImage;
+
+    [Header("Hata / Bulunamadý Uyarýsý")]
+    public GameObject hataPaneli;      // "Reçete Bulunamadý!" yazan obje
+    public TextMeshProUGUI txtHataMesaji; // (Ýsteðe baðlý) Uyarý metni
+
+    [Header("Reçete Veritabaný")]
+    public List<ReceteVerisi> receteListesi = new List<ReceteVerisi>();
 
     private void Start()
     {
-        // World Space Canvas scaling bug'larýný ve kaymalarý koda sýfýrlatýyoruz
         if (inputFieldReceteNo != null)
         {
-            inputFieldReceteNo.caretWidth = 0; // Devasa dikey imleç bloðunu tamamen yok eder
-            inputFieldReceteNo.selectionColor = new Color(0, 0, 0, 0); // Arka plan seçim alanýný þeffaf yapar
+            inputFieldReceteNo.caretWidth = 0;
+            inputFieldReceteNo.selectionColor = new Color(0, 0, 0, 0);
 
-            // Metin yazýlýrken dikeyde zýplamasýný engellemek için dikey hizalamayý sabitler
-            if (inputFieldReceteNo.textComponent != null)
+            // Kutuya týklandýðý (odaklanýldýðý) an içindeki eski metni otomatik siler
+            inputFieldReceteNo.onSelect.AddListener((string metin) =>
             {
-                inputFieldReceteNo.textComponent.verticalAlignment = VerticalAlignmentOptions.Middle;
-                inputFieldReceteNo.textComponent.enableAutoSizing = false;
-            }
+                inputFieldReceteNo.text = "";
+            });
         }
+    
 
-        if (sonucPaneli != null)
-        {
-            sonucPaneli.SetActive(false);
-        }
+
+        // Baþlangýçta hem sonuç panelini hem hata mesajýný gizle
+        if (sonucPaneli != null) sonucPaneli.SetActive(false);
+        if (hataPaneli != null) hataPaneli.SetActive(false);
 
         if (btnSorgula != null)
         {
+            btnSorgula.onClick.RemoveAllListeners();
             btnSorgula.onClick.AddListener(SorgulaRecete);
         }
     }
@@ -46,29 +65,63 @@ public class ReceteSorguManager : MonoBehaviour
     {
         string girilenNo = inputFieldReceteNo != null ? inputFieldReceteNo.text.Trim() : "";
 
+        // Her yeni sorguda önce eski ekranlarý temizle
+        if (sonucPaneli != null) sonucPaneli.SetActive(false);
+        if (hataPaneli != null) hataPaneli.SetActive(false);
+
         if (string.IsNullOrEmpty(girilenNo))
         {
-            Debug.LogWarning("Reçete numarasý boþ girildi!");
+            HataGoster("Lütfen bir reçete numarasý girin!");
             return;
         }
 
-        if (sonucPaneli != null)
+        // Listede büyük/küçük harf duyarsýz arama yap (rx-101 yazsa da RX-101 bulur)
+        ReceteVerisi bulunanRecete = receteListesi.Find(r =>
+            r.receteNo.Trim().Equals(girilenNo, System.StringComparison.OrdinalIgnoreCase)
+        );
+
+        if (bulunanRecete != null)
         {
-            sonucPaneli.SetActive(true);
+            // REÇETE BULUNDU: Bilgileri doldur ve paneli aç
+            if (txtDrName != null) txtDrName.text = bulunanRecete.doktorAdi;
+            if (txtIllnessName != null) txtIllnessName.text = bulunanRecete.hastaBelirtileri;
+            if (txtMedicineName != null) txtMedicineName.text = bulunanRecete.ilacAdi;
+
+            if (medicineImage != null)
+            {
+                if (bulunanRecete.ilacGorseli != null)
+                {
+                    medicineImage.sprite = bulunanRecete.ilacGorseli;
+                    medicineImage.enabled = true;
+                }
+                else
+                {
+                    medicineImage.enabled = false;
+                }
+            }
+
+            if (sonucPaneli != null) sonucPaneli.SetActive(true);
         }
-
-        if (txtDrName != null)
-            txtDrName.text = "Doktor: Dr. Ahmet Yýlmaz";
-
-        if (txtIllnessName != null)
-            txtIllnessName.text = "Hastalýk/Semptom: Yüksek Ateþ, Öksürük";
-
-        if (txtMedicineName != null)
-            txtMedicineName.text = "Ýlaç: Parasetamol (2 Kutu)";
-
-        if (medicineImage != null)
+        else
         {
-            medicineImage.enabled = true;
+            // REÇETE BULUNAMADI: Hata uyarýsýný göster
+            HataGoster("KAYIT BULUNAMADI!\nGeçersiz reçete numarasý!");
+        }
+    }
+
+    private void HataGoster(string mesaj)
+    {
+        if (hataPaneli != null)
+        {
+            hataPaneli.SetActive(true);
+            if (txtHataMesaji != null)
+            {
+                txtHataMesaji.text = mesaj;
+            }
+        }
+        else
+        {
+            Debug.LogWarning(mesaj);
         }
     }
 }
