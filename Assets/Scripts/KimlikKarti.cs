@@ -2,15 +2,15 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class KimlikKartı : MonoBehaviour
+public class KimlikKarti : MonoBehaviour
 {
-    [Header("Kimlik Kartında Yazan Aktif Veriler")]
+    [Header("Kimlik Kartinda Yazan Aktif Veriler")]
     public string kimlikNo;
     public string adSoyad;
     public string dogumTarihi;
     public Sprite kimlikFoto;
 
-    [Header("Kimlik Kartı Üzerindeki UI Bileşenleri")]
+    [Header("Kimlik Karti uzerindeki UI Bilesenleri")]
     public TextMeshProUGUI txtKartKimlikNo;
     public TextMeshProUGUI txtKartAdSoyad;
     public TextMeshProUGUI txtKartDogumTarihi;

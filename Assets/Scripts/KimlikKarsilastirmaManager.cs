@@ -15,34 +15,34 @@ public class VatandasKaydi
 
 public class KimlikKarsilastirmaManager : MonoBehaviour
 {
-    [Header("1. PC Veritabaný (Gerçek Kayýtlar - Sayfalar)")]
+    [Header("PC Veritabani (Gercek Kayitlar - Sayfalar)")]
     public List<VatandasKaydi> pcVeritabani = new List<VatandasKaydi>();
 
-    [Header("2. Müþteri Sýrasý (Masadaki Kimlik Kartýna Aktarýlacak Veriler)")]
+    [Header("2. Musteri Sirasi (Masadaki Kimlik Kartina Aktarilacak Veriler)")]
     public List<VatandasKaydi> gelenMusteriler = new List<VatandasKaydi>();
 
-    [Header("PC Sayfa Çevirme Butonlarý ve Sayaç")]
+    [Header("PC Sayfa Cevirme Butonlari ve Sayac")]
     public Button btnOncekiSayfa;
     public Button btnSonrakiSayfa;
     public TextMeshProUGUI txtSayfaNumarasi;
 
-    [Header("PC Ekraný (page_kimlik) Bilgi Alanlarý")]
+    [Header("PC Ekrani (page_kimlik) Bilgi Alanlari")]
     public TextMeshProUGUI txtPcKimlikNo;
     public TextMeshProUGUI txtPcAdSoyad;
     public TextMeshProUGUI txtPcDogumTarihi;
     public Image imgPcFoto;
 
-    [Header("Masadaki Kimlik Kartý ve Ýncele Butonu")]
-    public KimlikKartý masadakiKimlik;
+    [Header("Masadaki Kimlik Karti ve Incele Butonu")]
+    public KimlikKarti masadakiKimlik; // "KimlikKart" dÃ¼zeltildi. (EÄŸer diÄŸer scriptin adÄ± farklÄ±ysa burayÄ± ona gÃ¶re ayarlayÄ±n)
     public Button btnIncele;
 
-    [Header("Hata Durumunda Açýlacak Kýrmýzý Kutular")]
+    [Header("Hata Durumunda Acilacak Kirmizi Kutular")]
     public GameObject kirmiziKutuKimlikNo;
     public GameObject kirmiziKutuAdSoyad;
     public GameObject kirmiziKutuDogumTarihi;
     public GameObject kirmiziKutuFoto;
 
-    [Header("Tarama / Durum Mesajý")]
+    [Header("Tarama / Durum Mesaji")]
     public GameObject taramaBilgiPaneli;
     public TextMeshProUGUI txtDurumMesaji;
     public float taramaSuresi = 1.2f;
@@ -145,7 +145,7 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
         }
         else
         {
-            DurumYazdir("GÜN SONU: Tüm müþteriler incelendi!", Color.blue);
+            DurumYazdir("GUN SONU: Tum musteriler incelendi!", Color.blue);
         }
     }
 
@@ -159,7 +159,7 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
     {
         taramaYapiliyor = true;
         TumKirmiziKutulariKapat();
-        DurumYazdir("KAYIT KARÞILAÞTIRILIYOR...", Color.black);
+        DurumYazdir("KAYIT KARSILASTIRILIYOR...", Color.black);
 
         yield return new WaitForSeconds(taramaSuresi);
 
@@ -191,9 +191,9 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
         }
 
         if (hataVarMi)
-            DurumYazdir("UYUÞMAZLIK! Hatalý alanlar iþaretlendi.", Color.red);
+            DurumYazdir("UYUSMAZLIK! Hatali alanlar isaretlendi.", Color.red);
         else
-            DurumYazdir("EÞLEÞTÝ: Kimlik doðrulandý.", new Color(0f, 0.65f, 0.1f));
+            DurumYazdir("ESLESTI: Kimlik dogrulandi.", new Color(0f, 0.65f, 0.1f));
 
         taramaYapiliyor = false;
     }
