@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.EventSystems;
 
 public enum RafTipi { Normal, Sogutucu }
@@ -6,7 +6,7 @@ public enum RafTipi { Normal, Sogutucu }
 public class EnvanterSlotu : MonoBehaviour, IDropHandler
 {
     [Header("Bu Slot Hangi Dolapta?")]
-    public RafTipi rafTipi; // Inspector'dan Ahþap raf için Normal, Mavi raf için Sogutucu seç.
+    public RafTipi rafTipi; // Inspector'dan Ahï¿½ap raf iï¿½in Normal, Mavi raf iï¿½in Sogutucu seï¿½.
 
     public void OnDrop(PointerEventData eventData)
     {
@@ -16,14 +16,44 @@ public class EnvanterSlotu : MonoBehaviour, IDropHandler
 
             if (suruklenenIlac != null)
             {
-                // KURAL KONTROLÜ: Ýlaç soðuk zincir gerektiriyorsa ama raf normal ise REDDET
+                // KURAL KONTROLï¿½: ï¿½laï¿½ soï¿½uk zincir gerektiriyorsa ama raf normal ise REDDET
                 if (suruklenenIlac.sogukZincirGerekli && rafTipi == RafTipi.Normal)
                 {
-                    Debug.Log("UYARI: Bu ilaç (örn: Ýnsülin) sadece soðutucuda saklanabilir!");
-                    return; // Fonksiyondan çýk, ilacý kabul etme
+                    Debug.Log("UYARI: Bu ilaï¿½ (ï¿½rn: ï¿½nsï¿½lin) sadece soï¿½utucuda saklanabilir!");
+                    return; // Fonksiyondan ï¿½ï¿½k, ilacï¿½ kabul etme
                 }
 
-                // Her þey uygunsa ilacý bu slota yerleþtir
+                // Her ï¿½ey uygunsa ilacï¿½ bu slota yerleï¿½tir
+                suruklenenIlac.transform.SetParent(transform);
+                suruklenenIlac.transform.localPosition = Vector3.zero;
+            }
+        }
+    }
+}*/
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+public enum RafTipi { Normal, Sogutucu }
+
+public class EnvanterSlotu : MonoBehaviour, IDropHandler
+{
+    [Header("Bu Slot Hangi Dolapta?")]
+    public RafTipi rafTipi;
+
+    public void OnDrop(PointerEventData eventData)
+    {
+        if (eventData.pointerDrag != null)
+        {
+            IlacSurukleme suruklenenIlac = eventData.pointerDrag.GetComponent<IlacSurukleme>();
+
+            if (suruklenenIlac != null)
+            {
+                if (suruklenenIlac.sogukZincirGerekli && rafTipi == RafTipi.Normal)
+                {
+                    Debug.Log("UYARI: Bu ilac sadece sogutucuda saklanabilir!");
+                    return;
+                }
+
                 suruklenenIlac.transform.SetParent(transform);
                 suruklenenIlac.transform.localPosition = Vector3.zero;
             }

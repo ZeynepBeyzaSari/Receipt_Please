@@ -502,9 +502,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6c8b526a2dcff34caf12d9909373b30, type: 3}
   m_Name: 
   m_EditorClassIdentifier: "Assembly-CSharp::KimlikKart\u0131"
-  kimlikNo: 123456
-  adSoyad: "Zeynep Sar\u0131"
-  dogumTarihi: 232311
+  kimlikNo: 1234
+  adSoyad: xxx
+  dogumTarihi: xxx
   kimlikFoto: {fileID: -6161070754210539384, guid: 25cea47c94e21504aa0900f8a08742c5, type: 3}
   txtKartKimlikNo: {fileID: 7540206802091800021}
   txtKartAdSoyad: {fileID: 5144098294724814387}
@@ -522,6 +522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 357d86355083a48c383e29b233f33864, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DraggableItem
+  masaTagAdi: Table
 --- !u!1 &6575115526985431612
 GameObject:
   m_ObjectHideFlags: 0

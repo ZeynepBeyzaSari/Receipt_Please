@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+/*using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -6,12 +6,12 @@ using TMPro;
 [System.Serializable]
 public class ReceteVerisi
 {
-    public string receteNo;          // Örn: "RX-104" veya "4829"
-    public string doktorAdi;         // Örn: "Dr. Ayþe Kaya"
+    public string receteNo;          // ï¿½rn: "RX-104" veya "4829"
+    public string doktorAdi;         // ï¿½rn: "Dr. Ayï¿½e Kaya"
     [TextArea(2, 4)]
-    public string hastaBelirtileri;  // Örn: "Yüksek ateþ, boðaz aðrýsý"
-    public string ilacAdi;           // Örn: "Augmentin 1000mg"
-    public Sprite ilacGorseli;       // Ýlacýn pixel-art resmi
+    public string hastaBelirtileri;  // ï¿½rn: "Yï¿½ksek ateï¿½, boï¿½az aï¿½rï¿½sï¿½"
+    public string ilacAdi;           // ï¿½rn: "Augmentin 1000mg"
+    public Sprite ilacGorseli;       // ï¿½lacï¿½n pixel-art resmi
 }
 
 public class ReceteSorguManager : MonoBehaviour
@@ -20,18 +20,18 @@ public class ReceteSorguManager : MonoBehaviour
     public TMP_InputField inputFieldReceteNo;
     public Button btnSorgula;
 
-    [Header("Sonuç Paneli ve Ýçerik")]
+    [Header("Sonuï¿½ Paneli ve ï¿½ï¿½erik")]
     public GameObject sonucPaneli;
     public TextMeshProUGUI txtDrName;
     public TextMeshProUGUI txtIllnessName;
     public TextMeshProUGUI txtMedicineName;
     public Image medicineImage;
 
-    [Header("Hata / Bulunamadý Uyarýsý")]
-    public GameObject hataPaneli;      // "Reçete Bulunamadý!" yazan obje
-    public TextMeshProUGUI txtHataMesaji; // (Ýsteðe baðlý) Uyarý metni
+    [Header("Hata / Bulunamadï¿½ Uyarï¿½sï¿½")]
+    public GameObject hataPaneli;      // "Reï¿½ete Bulunamadï¿½!" yazan obje
+    public TextMeshProUGUI txtHataMesaji; // (ï¿½steï¿½e baï¿½lï¿½) Uyarï¿½ metni
 
-    [Header("Reçete Veritabaný")]
+    [Header("Reï¿½ete Veritabanï¿½")]
     public List<ReceteVerisi> receteListesi = new List<ReceteVerisi>();
 
     private void Start()
@@ -41,7 +41,7 @@ public class ReceteSorguManager : MonoBehaviour
             inputFieldReceteNo.caretWidth = 0;
             inputFieldReceteNo.selectionColor = new Color(0, 0, 0, 0);
 
-            // Kutuya týklandýðý (odaklanýldýðý) an içindeki eski metni otomatik siler
+            // Kutuya tï¿½klandï¿½ï¿½ï¿½ (odaklanï¿½ldï¿½ï¿½ï¿½) an iï¿½indeki eski metni otomatik siler
             inputFieldReceteNo.onSelect.AddListener((string metin) =>
             {
                 inputFieldReceteNo.text = "";
@@ -50,7 +50,7 @@ public class ReceteSorguManager : MonoBehaviour
     
 
 
-        // Baþlangýçta hem sonuç panelini hem hata mesajýný gizle
+        // Baï¿½langï¿½ï¿½ta hem sonuï¿½ panelini hem hata mesajï¿½nï¿½ gizle
         if (sonucPaneli != null) sonucPaneli.SetActive(false);
         if (hataPaneli != null) hataPaneli.SetActive(false);
 
@@ -65,24 +65,24 @@ public class ReceteSorguManager : MonoBehaviour
     {
         string girilenNo = inputFieldReceteNo != null ? inputFieldReceteNo.text.Trim() : "";
 
-        // Her yeni sorguda önce eski ekranlarý temizle
+        // Her yeni sorguda ï¿½nce eski ekranlarï¿½ temizle
         if (sonucPaneli != null) sonucPaneli.SetActive(false);
         if (hataPaneli != null) hataPaneli.SetActive(false);
 
         if (string.IsNullOrEmpty(girilenNo))
         {
-            HataGoster("Lütfen bir reçete numarasý girin!");
+            HataGoster("Lï¿½tfen bir reï¿½ete numarasï¿½ girin!");
             return;
         }
 
-        // Listede büyük/küçük harf duyarsýz arama yap (rx-101 yazsa da RX-101 bulur)
+        // Listede bï¿½yï¿½k/kï¿½ï¿½ï¿½k harf duyarsï¿½z arama yap (rx-101 yazsa da RX-101 bulur)
         ReceteVerisi bulunanRecete = receteListesi.Find(r =>
             r.receteNo.Trim().Equals(girilenNo, System.StringComparison.OrdinalIgnoreCase)
         );
 
         if (bulunanRecete != null)
         {
-            // REÇETE BULUNDU: Bilgileri doldur ve paneli aç
+            // REï¿½ETE BULUNDU: Bilgileri doldur ve paneli aï¿½
             if (txtDrName != null) txtDrName.text = bulunanRecete.doktorAdi;
             if (txtIllnessName != null) txtIllnessName.text = bulunanRecete.hastaBelirtileri;
             if (txtMedicineName != null) txtMedicineName.text = bulunanRecete.ilacAdi;
@@ -104,8 +104,8 @@ public class ReceteSorguManager : MonoBehaviour
         }
         else
         {
-            // REÇETE BULUNAMADI: Hata uyarýsýný göster
-            HataGoster("KAYIT BULUNAMADI!\nGeçersiz reçete numarasý!");
+            // REï¿½ETE BULUNAMADI: Hata uyarï¿½sï¿½nï¿½ gï¿½ster
+            HataGoster("KAYIT BULUNAMADI!\nGeï¿½ersiz reï¿½ete numarasï¿½!");
         }
     }
 
@@ -118,6 +118,122 @@ public class ReceteSorguManager : MonoBehaviour
             {
                 txtHataMesaji.text = mesaj;
             }
+        }
+        else
+        {
+            Debug.LogWarning(mesaj);
+        }
+    }
+}*/
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+
+[System.Serializable]
+public class ReceteVerisi
+{
+    public string receteNo;
+    public string doktorAdi;
+    [TextArea(2, 4)]
+    public string hastaBelirtileri;
+    public string ilacAdi;
+    public Sprite ilacGorseli;
+}
+
+public class ReceteSorguManager : MonoBehaviour
+{
+    [Header("Girdi ve Tetikleyici UI")]
+    public TMP_InputField inputFieldReceteNo;
+    public Button btnSorgula;
+
+    [Header("Sonuc Paneli ve Icerik")]
+    public GameObject sonucPaneli;
+    public TextMeshProUGUI txtDrName;
+    public TextMeshProUGUI txtIllnessName;
+    public TextMeshProUGUI txtMedicineName;
+    public Image medicineImage;
+
+    [Header("Hata / Bulunamadi Uyarisi")]
+    public GameObject hataPaneli;
+    public TextMeshProUGUI txtHataMesaji;
+
+    [Header("Recete Veritabani")]
+    public List<ReceteVerisi> receteListesi = new List<ReceteVerisi>();
+
+    private void Start()
+    {
+        if (inputFieldReceteNo != null)
+        {
+            inputFieldReceteNo.caretWidth = 0;
+            inputFieldReceteNo.selectionColor = new Color(0, 0, 0, 0);
+
+            inputFieldReceteNo.onSelect.AddListener((string metin) =>
+            {
+                inputFieldReceteNo.text = "";
+            });
+        }
+
+        if (sonucPaneli != null) sonucPaneli.SetActive(false);
+        if (hataPaneli != null) hataPaneli.SetActive(false);
+
+        if (btnSorgula != null)
+        {
+            btnSorgula.onClick.RemoveAllListeners();
+            btnSorgula.onClick.AddListener(SorgulaRecete);
+        }
+    }
+
+    public void SorgulaRecete()
+    {
+        string girilenNo = inputFieldReceteNo != null ? inputFieldReceteNo.text.Trim() : "";
+
+        if (sonucPaneli != null) sonucPaneli.SetActive(false);
+        if (hataPaneli != null) hataPaneli.SetActive(false);
+
+        if (string.IsNullOrEmpty(girilenNo))
+        {
+            HataGoster("Lutfen bir recete numarasi girin!");
+            return;
+        }
+
+        ReceteVerisi bulunanRecete = receteListesi.Find(r =>
+            r.receteNo.Trim().Equals(girilenNo, System.StringComparison.OrdinalIgnoreCase)
+        );
+
+        if (bulunanRecete != null)
+        {
+            if (txtDrName != null) txtDrName.text = bulunanRecete.doktorAdi;
+            if (txtIllnessName != null) txtIllnessName.text = bulunanRecete.hastaBelirtileri;
+            if (txtMedicineName != null) txtMedicineName.text = bulunanRecete.ilacAdi;
+
+            if (medicineImage != null)
+            {
+                if (bulunanRecete.ilacGorseli != null)
+                {
+                    medicineImage.sprite = bulunanRecete.ilacGorseli;
+                    medicineImage.enabled = true;
+                }
+                else
+                {
+                    medicineImage.enabled = false;
+                }
+            }
+
+            if (sonucPaneli != null) sonucPaneli.SetActive(true);
+        }
+        else
+        {
+            HataGoster("KAYIT BULUNAMADI!\nGecersiz recete numarasi!");
+        }
+    }
+
+    private void HataGoster(string mesaj)
+    {
+        if (hataPaneli != null)
+        {
+            hataPaneli.SetActive(true);
+            if (txtHataMesaji != null) txtHataMesaji.text = mesaj;
         }
         else
         {

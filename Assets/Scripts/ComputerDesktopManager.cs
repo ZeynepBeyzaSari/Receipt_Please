@@ -2,17 +2,17 @@
 
 public class ComputerDesktopManager : MonoBehaviour
 {
-    [Header("Monitör Ýçi Pencereler")]
+    [Header("Monitï¿½r ï¿½ï¿½i Pencereler")]
     public GameObject inventoryPage; // Hierarchy'deki InventoryPage
     public GameObject settingsPage;  // Hierarchy'deki SettingsPage
 
     void Start()
     {
-        // Bilgisayar ilk açýldýðýnda pencereler kapalý dursun, sadece masaüstü görünsün
+        // Bilgisayar ilk aï¿½ï¿½ldï¿½ï¿½ï¿½nda pencereler kapalï¿½ dursun, sadece masaï¿½stï¿½ gï¿½rï¿½nsï¿½n
         CloseAllWindows();
     }
 
-    // InventoryButton basýlýnca çalýþacak
+    // InventoryButton basï¿½lï¿½nca ï¿½alï¿½ï¿½acak
     public void OpenInventory()
     {
         CloseAllWindows();
@@ -22,7 +22,7 @@ public class ComputerDesktopManager : MonoBehaviour
         }
     }
 
-    // SettingsButton basýlýnca çalýþacak
+    // SettingsButton basï¿½lï¿½nca ï¿½alï¿½ï¿½acak
     public void OpenSettings()
     {
         CloseAllWindows();
@@ -32,18 +32,55 @@ public class ComputerDesktopManager : MonoBehaviour
         }
     }
 
-    // PlayerButton ve MedicineButton için þimdilik boþ metotlar (ileride doldurabilirsin)
+    // PlayerButton ve MedicineButton iï¿½in ï¿½imdilik boï¿½ metotlar (ileride doldurabilirsin)
     public void OpenPlayerFile()
     {
-        Debug.Log("Player dosyasý henüz hazýrlanmadý.");
+        Debug.Log("Player dosyasï¿½ henï¿½z hazï¿½rlanmadï¿½.");
     }
 
     public void OpenMedicineFile()
     {
-        Debug.Log("Medicine dosyasý henüz hazýrlanmadý.");
+        Debug.Log("Medicine dosyasï¿½ henï¿½z hazï¿½rlanmadï¿½.");
     }
 
-    // Pencerelerin içindeki BackButton / Kapat butonlarýna ve sýfýrlamalara baðlanacak
+    // Pencerelerin iï¿½indeki BackButton / Kapat butonlarï¿½na ve sï¿½fï¿½rlamalara baï¿½lanacak
+    public void CloseAllWindows()
+    {
+        if (inventoryPage != null) inventoryPage.SetActive(false);
+        if (settingsPage != null) settingsPage.SetActive(false);
+    }
+}*/
+/*using UnityEngine;
+
+public class ComputerDesktopManager : MonoBehaviour
+{
+    [Header("Monitï¿½r ï¿½ï¿½i Pencereler")]
+    public GameObject inventoryPage;
+    public GameObject settingsPage;
+
+    void OnEnable()
+    {
+        // Ekran (ComputerPage) her aï¿½ï¿½ldï¿½ï¿½ï¿½nda pencereler kapalï¿½ olarak baï¿½lasï¿½n
+        CloseAllWindows();
+    }
+
+    void Start()
+    {
+        CloseAllWindows();
+    }
+
+    public void OpenInventory()
+    {
+        CloseAllWindows();
+        if (inventoryPage != null) inventoryPage.SetActive(true);
+    }
+
+    public void OpenSettings()
+    {
+        CloseAllWindows();
+        if (settingsPage != null) settingsPage.SetActive(true);
+    }
+
     public void CloseAllWindows()
     {
         if (inventoryPage != null) inventoryPage.SetActive(false);
@@ -54,20 +91,12 @@ using UnityEngine;
 
 public class ComputerDesktopManager : MonoBehaviour
 {
-    [Header("Monitör Ýçi Pencereler")]
+    [Header("Monitor Ici Pencereler")]
     public GameObject inventoryPage;
     public GameObject settingsPage;
 
-    void OnEnable()
-    {
-        // Ekran (ComputerPage) her açýldýðýnda pencereler kapalý olarak baþlasýn
-        CloseAllWindows();
-    }
-
-    void Start()
-    {
-        CloseAllWindows();
-    }
+    void OnEnable() { CloseAllWindows(); }
+    void Start() { CloseAllWindows(); }
 
     public void OpenInventory()
     {

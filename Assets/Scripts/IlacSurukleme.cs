@@ -1,11 +1,11 @@
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.EventSystems;
 
 [RequireComponent(typeof(CanvasGroup))]
 public class IlacSurukleme : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
-    [Header("Ýlaç Özellikleri")]
-    public bool sogukZincirGerekli; // Ýnsülin/Aþý ise tikle, normal hap ise tiki kaldýr.
+    [Header("ï¿½laï¿½ ï¿½zellikleri")]
+    public bool sogukZincirGerekli; // ï¿½nsï¿½lin/Aï¿½ï¿½ ise tikle, normal hap ise tiki kaldï¿½r.
 
     private Transform orijinalEbeveyn;
     private CanvasGroup canvasGroup;
@@ -17,30 +17,71 @@ public class IlacSurukleme : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        orijinalEbeveyn = transform.parent; // Eski yeri hafýzaya al
+        orijinalEbeveyn = transform.parent; // Eski yeri hafï¿½zaya al
 
-        // Sürüklerken her þeyin en üstünde görünmesi için Canvas'ýn en altýna (ekranda en öne) al
+        // Sï¿½rï¿½klerken her ï¿½eyin en ï¿½stï¿½nde gï¿½rï¿½nmesi iï¿½in Canvas'ï¿½n en altï¿½na (ekranda en ï¿½ne) al
         transform.SetParent(transform.root);
         transform.SetAsLastSibling();
 
-        // Sürüklerken farenin ilacýn arkasýndaki boþ slotlarý algýlayabilmesi için ýþýnlarý kapat
+        // Sï¿½rï¿½klerken farenin ilacï¿½n arkasï¿½ndaki boï¿½ slotlarï¿½ algï¿½layabilmesi iï¿½in ï¿½ï¿½ï¿½nlarï¿½ kapat
         canvasGroup.blocksRaycasts = false;
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        // Ýlacý farenin pozisyonuna takip ettir
+        // ï¿½lacï¿½ farenin pozisyonuna takip ettir
         transform.position = Input.mousePosition;
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        canvasGroup.blocksRaycasts = true; // Býrakýnca tekrar týklanabilir/etkileþimli yap
+        canvasGroup.blocksRaycasts = true; // Bï¿½rakï¿½nca tekrar tï¿½klanabilir/etkileï¿½imli yap
 
-        // Eðer ilaç masaya/slota deðil de boþluða býrakýldýysa veya reddedildiyse (örn: insülin ahþaba)
+        // Eï¿½er ilaï¿½ masaya/slota deï¿½il de boï¿½luï¿½a bï¿½rakï¿½ldï¿½ysa veya reddedildiyse (ï¿½rn: insï¿½lin ahï¿½aba)
         if (transform.parent == transform.root)
         {
-            // Eski yuvasýna geri gönder
+            // Eski yuvasï¿½na geri gï¿½nder
+            transform.SetParent(orijinalEbeveyn);
+            transform.localPosition = Vector3.zero;
+        }
+    }
+}*/
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+[RequireComponent(typeof(CanvasGroup))]
+public class IlacSurukleme : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
+{
+    [Header("Ilac Ozellikleri")]
+    public bool sogukZincirGerekli;
+
+    private Transform orijinalEbeveyn;
+    private CanvasGroup canvasGroup;
+
+    private void Awake()
+    {
+        canvasGroup = GetComponent<CanvasGroup>();
+    }
+
+    public void OnBeginDrag(PointerEventData eventData)
+    {
+        orijinalEbeveyn = transform.parent;
+        transform.SetParent(transform.root);
+        transform.SetAsLastSibling();
+        canvasGroup.blocksRaycasts = false;
+    }
+
+    public void OnDrag(PointerEventData eventData)
+    {
+        transform.position = Input.mousePosition;
+    }
+
+    public void OnEndDrag(PointerEventData eventData)
+    {
+        canvasGroup.blocksRaycasts = true;
+
+        if (transform.parent == transform.root)
+        {
             transform.SetParent(orijinalEbeveyn);
             transform.localPosition = Vector3.zero;
         }

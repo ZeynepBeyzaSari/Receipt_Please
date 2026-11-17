@@ -1,9 +1,9 @@
-using UnityEngine;
+/*using UnityEngine;
 
 public class MenuController : MonoBehaviour
 {
     public GameObject menuCanvas;
-    public TabController tabController; // Eðer sekme deðiþtirme scriptin varsa buraya baðlayabilirsin
+    public TabController tabController; // Eï¿½er sekme deï¿½iï¿½tirme scriptin varsa buraya baï¿½layabilirsin
 
     void Start()
     {
@@ -29,25 +29,57 @@ public class MenuController : MonoBehaviour
         }
     } // <-- UNUTULAN PARANTEZ BURADAYDI
 
-    // Doðrudan Bilgisayara basýldýðýnda çaðrýlacak metot
+    // Doï¿½rudan Bilgisayara basï¿½ldï¿½ï¿½ï¿½nda ï¿½aï¿½rï¿½lacak metot
     public void OpenComputerMenu()
     {
         if (menuCanvas != null)
         {
             menuCanvas.SetActive(true);
 
-            // Eðer Computer sekmesine otomatik geçmesini istiyorsan 
-            // TabController scriptindeki Computer sekmesini açan metodu burada çaðýrabilirsin.
-            // Örn: if (tabController != null) tabController.SelectTab(0);
+            // Eï¿½er Computer sekmesine otomatik geï¿½mesini istiyorsan 
+            // TabController scriptindeki Computer sekmesini aï¿½an metodu burada ï¿½aï¿½ï¿½rabilirsin.
+            // ï¿½rn: if (tabController != null) tabController.SelectTab(0);
         }
     }
 
-    // UI üzerindeki 'X' (Kapat) butonuna baðlayabileceðin metot
+    // UI ï¿½zerindeki 'X' (Kapat) butonuna baï¿½layabileceï¿½in metot
     public void CloseMenu()
     {
         if (menuCanvas != null)
         {
             menuCanvas.SetActive(false);
         }
+    }
+}*/
+using UnityEngine;
+
+public class MenuController : MonoBehaviour
+{
+    public GameObject menuCanvas;
+    public TabController tabController;
+
+    void Start()
+    {
+        if (menuCanvas != null) menuCanvas.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Tab)) ToggleMenu();
+    }
+
+    public void ToggleMenu()
+    {
+        if (menuCanvas != null) menuCanvas.SetActive(!menuCanvas.activeSelf);
+    }
+
+    public void OpenComputerMenu()
+    {
+        if (menuCanvas != null) menuCanvas.SetActive(true);
+    }
+
+    public void CloseMenu()
+    {
+        if (menuCanvas != null) menuCanvas.SetActive(false);
     }
 }

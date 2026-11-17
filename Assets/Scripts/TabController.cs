@@ -1,15 +1,15 @@
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.UI;
 
 public class TabController : MonoBehaviour
 {
-    [Header("Sol Menü Sekme Butonlarý")]
+    [Header("Sol Menï¿½ Sekme Butonlarï¿½")]
     public Button btnRecete;
     public Button btnKimlik;
     public Button btnIzin;
     public Button btnImza;
 
-    [Header("Açýlacak Ýçerik Sayfalarý")]
+    [Header("Aï¿½ï¿½lacak ï¿½ï¿½erik Sayfalarï¿½")]
     public GameObject pageRecete;
     public GameObject pageKimlik;
     public GameObject pageIzin;
@@ -17,7 +17,7 @@ public class TabController : MonoBehaviour
 
     private void Start()
     {
-        // Buton týklamalarýný kod içinden otomatik baðlar (Inspector OnClick ayarý gerektirmez)
+        // Buton tï¿½klamalarï¿½nï¿½ kod iï¿½inden otomatik baï¿½lar (Inspector OnClick ayarï¿½ gerektirmez)
         if (btnRecete != null)
         {
             btnRecete.onClick.RemoveAllListeners();
@@ -42,7 +42,61 @@ public class TabController : MonoBehaviour
             btnImza.onClick.AddListener(() => SayfaAc(pageImza));
         }
 
-        // Oyun baþladýðýnda varsayýlan olarak Reçete sayfasýný açar
+        // Oyun baï¿½ladï¿½ï¿½ï¿½nda varsayï¿½lan olarak Reï¿½ete sayfasï¿½nï¿½ aï¿½ar
+        SayfaAc(pageRecete);
+    }
+
+    public void SayfaAc(GameObject hedefSayfa)
+    {
+        if (pageRecete != null) pageRecete.SetActive(pageRecete == hedefSayfa);
+        if (pageKimlik != null) pageKimlik.SetActive(pageKimlik == hedefSayfa);
+        if (pageIzin != null) pageIzin.SetActive(pageIzin == hedefSayfa);
+        if (pageImza != null) pageImza.SetActive(pageImza == hedefSayfa);
+    }
+}*/
+using UnityEngine;
+using UnityEngine.UI;
+
+public class TabController : MonoBehaviour
+{
+    [Header("Sol Menu Sekme Butonlari")]
+    public Button btnRecete;
+    public Button btnKimlik;
+    public Button btnIzin;
+    public Button btnImza;
+
+    [Header("Acilacak Icerik Sayfalari")]
+    public GameObject pageRecete;
+    public GameObject pageKimlik;
+    public GameObject pageIzin;
+    public GameObject pageImza;
+
+    private void Start()
+    {
+        if (btnRecete != null)
+        {
+            btnRecete.onClick.RemoveAllListeners();
+            btnRecete.onClick.AddListener(() => SayfaAc(pageRecete));
+        }
+
+        if (btnKimlik != null)
+        {
+            btnKimlik.onClick.RemoveAllListeners();
+            btnKimlik.onClick.AddListener(() => SayfaAc(pageKimlik));
+        }
+
+        if (btnIzin != null)
+        {
+            btnIzin.onClick.RemoveAllListeners();
+            btnIzin.onClick.AddListener(() => SayfaAc(pageIzin));
+        }
+
+        if (btnImza != null)
+        {
+            btnImza.onClick.RemoveAllListeners();
+            btnImza.onClick.AddListener(() => SayfaAc(pageImza));
+        }
+
         SayfaAc(pageRecete);
     }
 
