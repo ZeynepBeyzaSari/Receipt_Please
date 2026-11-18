@@ -1,96 +1,4 @@
-/*using UnityEngine;
-using UnityEngine.EventSystems;
-using UnityEngine.UI;
-using TMPro;
-
-public class RafIlaci : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
-{
-    [Header("Stok Ayarlar�")]
-    public int stok = 5;
-    public TextMeshProUGUI txtStok;
-    private Image imgIlac;
-
-    [Header("Masaya �retilecek �la�")]
-    public GameObject masaIlaciPrefab;
-    private GameObject suruklenenKopya;
-    private Transform anaCanvas;
-
-    private void Awake()
-    {
-        imgIlac = GetComponent<Image>();
-        // Do�rudan i�inde bulundu�umuz ana Canvas'� buluyoruz
-        anaCanvas = GetComponentInParent<Canvas>().rootCanvas.transform;
-    }
-
-    private void Start()
-    {
-        GorseliGuncelle();
-    }
-
-    public void OnBeginDrag(PointerEventData eventData)
-    {
-        if (stok > 0)
-        {
-            stok--;
-            GorseliGuncelle();
-
-            // 1. Masaya gidecek kopyay� ana Canvas alt�nda �ret
-            suruklenenKopya = Instantiate(masaIlaciPrefab, anaCanvas);
-            suruklenenKopya.transform.SetAsLastSibling();
-            suruklenenKopya.transform.position = Input.mousePosition;
-
-            // 2. G�rseli raftakiyle ayn� yap ve raycast'ini kapat (farenin alt�n� engellemesin)
-            Image kopyaResim = suruklenenKopya.GetComponent<Image>();
-            if (kopyaResim != null)
-            {
-                kopyaResim.sprite = imgIlac.sprite;
-                kopyaResim.color = Color.white;
-                kopyaResim.raycastTarget = false;
-            }
-
-            CanvasGroup cg = suruklenenKopya.GetComponent<CanvasGroup>();
-            if (cg != null) cg.blocksRaycasts = false;
-        }
-    }
-
-    public void OnDrag(PointerEventData eventData)
-    {
-        // Fareyi hareket ettirdik�e kopya farenin ucundan ayr�lmas�n
-        if (suruklenenKopya != null)
-        {
-            suruklenenKopya.transform.position = Input.mousePosition;
-        }
-    }
-
-    public void OnEndDrag(PointerEventData eventData)
-    {
-        // Masaya b�rak�nca kopyay� serbest b�rak
-        if (suruklenenKopya != null)
-        {
-            Image kopyaResim = suruklenenKopya.GetComponent<Image>();
-            if (kopyaResim != null)
-            {
-                kopyaResim.raycastTarget = true;
-            }
-
-            CanvasGroup cg = suruklenenKopya.GetComponent<CanvasGroup>();
-            if (cg != null) cg.blocksRaycasts = true;
-
-            suruklenenKopya = null;
-        }
-    }
-
-    private void GorseliGuncelle()
-    {
-        if (txtStok != null) txtStok.text = stok.ToString();
-
-        if (stok <= 0)
-        {
-            imgIlac.color = new Color(1, 1, 1, 0); // Stok biterse �effafla�
-        }
-    }
-}*/
-using System.Collections.Generic;
+/*using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -265,5 +173,160 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler, IBeginDragHandler, 
         {
             imgIlac.color = (stok <= 0) ? new Color(1, 1, 1, 0) : Color.white;
         }
+    }
+}*/
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+using TMPro;
+using System.Collections.Generic;
+
+public class RafIlaci : MonoBehaviour, IPointerClickHandler
+{
+    [Header("Stok Ayarları")]
+    public int stok = 5;
+    public TextMeshProUGUI txtStok;
+    private Image imgIlac;
+
+    [Header("Masaya/Müşterinin Önüne Klonlanacak Prefab")]
+    public GameObject masaIlaciPrefab; // Hangi ilacın masada çıkacağı
+    private static Transform anaCanvas;
+
+    [Header("Seçim Görseli")]
+    public Color normalRenk = Color.white;
+    public Color seciliRenk = new Color(1f, 1f, 0.5f, 1f); // Seçildiğinde sarımsı/parlak olsun
+    private bool secildiMi = false;
+
+    // CustomerManager.cs'in doğrudan eriştiği static değişkenler ve liste
+    public static bool satisModuAktif = false;
+    public static List<RafIlaci> seciliIlaclar = new List<RafIlaci>();
+
+    private void Awake()
+    {
+        imgIlac = GetComponent<Image>();
+        if (anaCanvas == null)
+        {
+            Canvas canvas = GetComponentInParent<Canvas>();
+            if (canvas != null) anaCanvas = canvas.rootCanvas.transform;
+        }
+    }
+
+    private void Start()
+    {
+        GorseliGuncelle();
+    }
+
+    // Raftaki ilaca tıklandığında çalışır
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (!satisModuAktif) return;
+        if (stok <= 0) return;
+
+        secildiMi = !secildiMi;
+
+        if (secildiMi)
+        {
+            if (!seciliIlaclar.Contains(this))
+            {
+                seciliIlaclar.Add(this);
+                if (imgIlac != null) imgIlac.color = seciliRenk;
+            }
+        }
+        else
+        {
+            SecimiKaldir();
+        }
+    }
+
+    public void SecimiKaldir()
+    {
+        secildiMi = false;
+        if (seciliIlaclar.Contains(this))
+        {
+            seciliIlaclar.Remove(this);
+        }
+        if (imgIlac != null) imgIlac.color = normalRenk;
+    }
+
+    public void GorseliGuncelle()
+    {
+        if (txtStok != null) txtStok.text = stok.ToString();
+
+        if (stok <= 0 && imgIlac != null)
+        {
+            imgIlac.color = new Color(1, 1, 1, 0); // Stok biterse rafı şeffaf yap
+        }
+    }
+
+    // ==========================================
+    // CUSTOMER MANAGER TARAFINDAN ÇAĞRILAN KÖPRÜLER
+    // ==========================================
+
+    public static void SatisModunuAc()
+    {
+        satisModuAktif = true;
+        seciliIlaclar.Clear();
+    }
+
+    public static void SatisModunuKapat()
+    {
+        satisModuAktif = false;
+        foreach (var ilac in new List<RafIlaci>(seciliIlaclar))
+        {
+            if (ilac != null) ilac.SecimiKaldir();
+        }
+        seciliIlaclar.Clear();
+    }
+
+    public static void SeciliIlaclariSat()
+    {
+        // Sahnedeki ana Canvas'ı buluyoruz
+        Canvas anaCanvasObj = Object.FindObjectOfType<Canvas>();
+
+        foreach (var ilac in new List<RafIlaci>(seciliIlaclar))
+        {
+            if (ilac != null)
+            {
+                // 1. Stoktan düş
+                ilac.stok--;
+                ilac.GorseliGuncelle();
+
+                // 2. Masada/müşterinin önünde ilacı klonla (spawn et)
+                if (ilac.masaIlaciPrefab != null && anaCanvasObj != null)
+                {
+                    GameObject klonIlac = Instantiate(ilac.masaIlaciPrefab, anaCanvasObj.transform, false);
+                    klonIlac.transform.SetAsLastSibling();
+
+                    // İlacın görselini raftaki ilaçla eşitle
+                    Image kopyaResim = klonIlac.GetComponent<Image>();
+                    if (kopyaResim != null && ilac.imgIlac != null)
+                    {
+                        kopyaResim.sprite = ilac.imgIlac.sprite;
+                        kopyaResim.color = Color.white;
+
+                        // İŞTE BURASI: Eşyanın orijinal 1:1 boyutunu (native size) korumasını sağlar!
+                        kopyaResim.SetNativeSize();
+                    }
+
+                    // Konum ve ölçek ayarı
+                    RectTransform rect = klonIlac.GetComponent<RectTransform>();
+                    if (rect != null)
+                    {
+                        rect.anchoredPosition = Vector2.zero; // Masanın ortasına konumlandırır
+                        rect.localScale = Vector3.one;
+                    }
+
+                    Debug.Log(ilac.gameObject.name + " başarıyla 1:1 orijinal boyutunda masada klonlandı!");
+                }
+                else
+                {
+                    Debug.LogWarning("HATA: Masa İlacı Prefab'ı boş veya sahnede Canvas bulunamadı!");
+                }
+
+                ilac.SecimiKaldir();
+            }
+        }
+        seciliIlaclar.Clear();
+        satisModuAktif = false;
     }
 }

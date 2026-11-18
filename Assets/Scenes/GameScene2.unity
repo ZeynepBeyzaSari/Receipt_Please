@@ -172,8 +172,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1656465601}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &18937799
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1198,8 +1199,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1978490071}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &125134603
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1740,8 +1742,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1350844661}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &239676217
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2364,8 +2367,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 693931938}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &297411067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2673,8 +2677,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 686420865}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &314929807
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2967,8 +2972,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1582986022}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &392891335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3612,8 +3618,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 582281970}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &467447099
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4706,8 +4713,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1665886438}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &614268707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5368,8 +5376,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1768969630}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &696589486
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5982,8 +5991,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1636353882}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &779273609
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7304,8 +7314,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 958441143}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &952210817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8623,8 +8634,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 27419487}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1139016602
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8826,8 +8838,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1744066299}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1168218931
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9061,8 +9074,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1946072576}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1201714333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10184,8 +10198,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 587349926}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1331148722
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10763,8 +10778,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 288443705}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1385682385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12246,7 +12262,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1617820751
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13943,8 +13959,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 302878901}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1816545962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14252,8 +14269,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
   stok: 5
   txtStok: {fileID: 1550906572}
-  parlakIsaret: {fileID: 0}
-  masaIlaciPrefab: {fileID: 2532038523108251517, guid: b342d460ef506ea42a4960f0fbeab8d8, type: 3}
+  masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
+  normalRenk: {r: 1, g: 1, b: 1, a: 1}
+  seciliRenk: {r: 1, g: 1, b: 0.5, a: 1}
 --- !u!114 &1880196462
 MonoBehaviour:
   m_ObjectHideFlags: 0
