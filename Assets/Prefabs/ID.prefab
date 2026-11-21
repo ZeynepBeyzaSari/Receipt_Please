@@ -505,7 +505,7 @@ MonoBehaviour:
   kimlikNo: 1234
   adSoyad: xxx
   dogumTarihi: xxx
-  kimlikFoto: {fileID: -6161070754210539384, guid: 25cea47c94e21504aa0900f8a08742c5, type: 3}
+  kimlikFoto: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
   txtKartKimlikNo: {fileID: 7540206802091800021}
   txtKartAdSoyad: {fileID: 5144098294724814387}
   txtKartDogumTarihi: {fileID: 2930222100633298812}

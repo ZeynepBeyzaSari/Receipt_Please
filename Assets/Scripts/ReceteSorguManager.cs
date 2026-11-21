@@ -193,7 +193,7 @@ public class ReceteSorguManager : MonoBehaviour
 
         if (string.IsNullOrEmpty(girilenNo))
         {
-            HataGoster("Lutfen bir recete numarasi girin!");
+            HataGoster("Please enter a recipe number!");
             return;
         }
 
@@ -224,7 +224,7 @@ public class ReceteSorguManager : MonoBehaviour
         }
         else
         {
-            HataGoster("KAYIT BULUNAMADI!\nGecersiz recete numarasi!");
+            HataGoster("NO RECORD FOUND!\nInvalid recipe number!");
         }
     }
 

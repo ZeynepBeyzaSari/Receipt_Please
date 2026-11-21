@@ -384,7 +384,7 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
 
         if (masadakiKimlik == null)
         {
-            DurumYazdir("MASADA KIMLIK BULUNAMADI!", Color.red);
+            DurumYazdir("No ID found on desk!", Color.red);
             return;
         }
 
@@ -395,7 +395,7 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
     {
         taramaYapiliyor = true;
         TumKirmiziKutulariKapat();
-        DurumYazdir("KAYIT KARSILASTIRILIYOR...", Color.black);
+        DurumYazdir("Comparing record...", Color.black);
 
         yield return new WaitForSeconds(taramaSuresi);
 
@@ -427,9 +427,9 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
         }
 
         if (hataVarMi)
-            DurumYazdir("UYUSMAZLIK! Hatali alanlar isaretlendi.", Color.red);
+            DurumYazdir("MISMATCH! Invalid fields highlighted.", Color.red);
         else
-            DurumYazdir("ESLESTI: Kimlik dogrulandi.", new Color(0f, 0.65f, 0.1f));
+            DurumYazdir("MATCH: Identity verified.", new Color(0f, 0.65f, 0.1f));
 
         taramaYapiliyor = false;
     }
