@@ -195,9 +195,11 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
     public Color normalRenk = Color.white;
     public Color seciliRenk = new Color(1f, 1f, 0.5f, 1f);
     private bool secildiMi = false;
+    private GameObject masadakiKlon;
 
     public static bool satisModuAktif = false;
     public static List<RafIlaci> seciliIlaclar = new List<RafIlaci>();
+    public static List<GameObject> aktifMasaKlonlari = new List<GameObject>();
 
     private void Awake()
     {
@@ -219,12 +221,66 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
         {
             if (!seciliIlaclar.Contains(this))
                 seciliIlaclar.Add(this);
+
             if (imgIlac != null)
                 imgIlac.color = seciliRenk;
+
+            MasayaKlonOlustur();
         }
         else
         {
             SecimiKaldir();
+        }
+    }
+
+    private void MasayaKlonOlustur()
+    {
+        if (masaIlaciPrefab == null || masadakiKlon != null) return;
+
+        Canvas[] tumCanvaslar = Object.FindObjectsByType<Canvas>(FindObjectsSortMode.None);
+        Canvas hedefCanvas = null;
+        foreach (var c in tumCanvaslar)
+        {
+            if (c != null && c.gameObject.activeInHierarchy)
+            {
+                hedefCanvas = c;
+                break;
+            }
+        }
+
+        Transform parentT = hedefCanvas != null ? hedefCanvas.transform : null;
+        masadakiKlon = parentT != null
+            ? Instantiate(masaIlaciPrefab, parentT, false)
+            : Instantiate(masaIlaciPrefab);
+
+        masadakiKlon.SetActive(true);
+        masadakiKlon.transform.SetAsLastSibling();
+        masadakiKlon.transform.localScale = Vector3.one;
+
+        Image kopyaResim = masadakiKlon.GetComponent<Image>();
+        if (kopyaResim != null)
+        {
+            if (imgIlac != null && imgIlac.sprite != null)
+                kopyaResim.sprite = imgIlac.sprite;
+
+            kopyaResim.color = Color.white;
+        }
+
+        aktifMasaKlonlari.Add(masadakiKlon);
+        KlonlariHizala();
+    }
+
+    public static void KlonlariHizala()
+    {
+        GameObject spawnObj = GameObject.Find("Ilac_SpawnPoint");
+        if (spawnObj == null) return;
+
+        aktifMasaKlonlari.RemoveAll(k => k == null);
+        for (int i = 0; i < aktifMasaKlonlari.Count; i++)
+        {
+            aktifMasaKlonlari[i].transform.rotation = Quaternion.identity;
+            aktifMasaKlonlari[i].transform.localScale = Vector3.one;
+            aktifMasaKlonlari[i].transform.position = spawnObj.transform.position + new Vector3(i * 1.2f, 0f, 0f);
         }
     }
 
@@ -233,8 +289,17 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
         secildiMi = false;
         if (seciliIlaclar.Contains(this))
             seciliIlaclar.Remove(this);
-        if (imgIlac != null)
+
+        if (imgIlac != null && stok > 0)
             imgIlac.color = normalRenk;
+
+        if (masadakiKlon != null)
+        {
+            aktifMasaKlonlari.Remove(masadakiKlon);
+            Destroy(masadakiKlon);
+            masadakiKlon = null;
+            KlonlariHizala();
+        }
     }
 
     public void GorseliGuncelle()
@@ -244,6 +309,8 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
 
         if (stok <= 0 && imgIlac != null)
             imgIlac.color = new Color(1f, 1f, 1f, 0f);
+        else if (imgIlac != null && !secildiMi)
+            imgIlac.color = normalRenk;
     }
 
     public static void SatisModunuAc()
@@ -264,57 +331,26 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
 
     public static void SeciliIlaclariSat()
     {
-        Debug.Log("SATIS GIRIS - Secili sayi: " + seciliIlaclar.Count);
-
-        GameObject spawnNoktasi = GameObject.Find("Ilac_SpawnPoint");
-        Canvas anaCanvasObj = Object.FindObjectOfType<Canvas>();
-
-        int index = 0;
         foreach (var ilac in new List<RafIlaci>(seciliIlaclar))
         {
             if (ilac == null) continue;
 
             ilac.stok--;
+            ilac.secildiMi = false;
+            ilac.masadakiKlon = null;
             ilac.GorseliGuncelle();
-
-            if (ilac.masaIlaciPrefab != null)
-            {
-                Transform parentHedef = anaCanvasObj != null ? anaCanvasObj.transform : null;
-                GameObject klon = parentHedef != null
-                    ? Instantiate(ilac.masaIlaciPrefab, parentHedef, false)
-                    : Instantiate(ilac.masaIlaciPrefab);
-
-                klon.SetActive(true);
-                klon.transform.SetAsLastSibling();
-
-                Image kopyaResim = klon.GetComponent<Image>();
-                if (kopyaResim != null)
-                {
-                    if (ilac.imgIlac != null && ilac.imgIlac.sprite != null)
-                        kopyaResim.sprite = ilac.imgIlac.sprite;
-                    kopyaResim.color = Color.white;
-                    if (kopyaResim.sprite != null)
-                        kopyaResim.SetNativeSize();
-                }
-
-                if (spawnNoktasi != null)
-                {
-                    klon.transform.position = spawnNoktasi.transform.position + new Vector3(index * 0.6f, 0f, 0f);
-                }
-                klon.transform.localScale = Vector3.one;
-
-                Debug.Log($"[RafIlaci] Klonlandi: {klon.name} | Parent: {(klon.transform.parent ? klon.transform.parent.name : "ROOT")}");
-                index++;
-            }
-            else
-            {
-                Debug.LogWarning($"[RafIlaci] {ilac.name} uzerinde masaIlaciPrefab BOS!");
-            }
-
-            ilac.SecimiKaldir();
         }
 
         seciliIlaclar.Clear();
         satisModuAktif = false;
+    }
+
+    public static void MasadakiIlaclariTemizle()
+    {
+        foreach (var klon in aktifMasaKlonlari)
+        {
+            if (klon != null) Destroy(klon);
+        }
+        aktifMasaKlonlari.Clear();
     }
 }

@@ -435,5 +435,6 @@ public class CustomerManager : MonoBehaviour
     {
         if (currentID != null) Destroy(currentID);
         if (currentRecete != null) Destroy(currentRecete);
+        RafIlaci.MasadakiIlaclariTemizle();
     }
 }
