@@ -1338,18 +1338,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KimlikKarsilastirmaManager
   pcVeritabani:
-  - kimlikNo: 1234
-    adSoyad: xxx
+  - kimlikNo: 62393907183
+    adSoyad: Sule Ozdemir
     dogumTarihi: xxx
     foto: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
-  - kimlikNo: 1234
-    adSoyad: Kaan
-    dogumTarihi: www
-    foto: {fileID: 5947919811582683673, guid: 490a8e3be82a9ce41a4be0fabfd9da1d, type: 3}
-  - kimlikNo: 1212
-    adSoyad: qqqq
-    dogumTarihi: qqqq
-    foto: {fileID: -855298285791758126, guid: 7aa0c1fbaeb58ed4988621b713e51fd0, type: 3}
+  - kimlikNo: 98326045345
+    adSoyad: Zeynep Sari
+    dogumTarihi: xxx
+    foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+  - kimlikNo: 98237498023
+    adSoyad: Ahmet Something
+    dogumTarihi: xxx
+    foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+  - kimlikNo: 98734598345
+    adSoyad: Kaan Something
+    dogumTarihi: xxx
+    foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -9594,7 +9598,43 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerManager
   customerSprite: {fileID: 1248368613}
-  musteriListesi: []
+  musteriListesi:
+  - musteriNotu: customer1_sell
+    musteriGorseli: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+    kimlikVerisi:
+      kimlikNo: 62393907183
+      adSoyad: Sule Ozdemir
+      dogumTarihi: xxx
+      foto: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer2_dontSell
+    musteriGorseli: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+    kimlikVerisi:
+      kimlikNo: 98326045346
+      adSoyad: Zeynep Sari
+      dogumTarihi: xxx
+      foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer3_dontSell
+    musteriGorseli: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+    kimlikVerisi:
+      kimlikNo: 98237498023
+      adSoyad: Ahmet Something
+      dogumTarihi: xxxx
+      foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer4_sell
+    musteriGorseli: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+    kimlikVerisi:
+      kimlikNo: 98734598345
+      adSoyad: Kaan Something
+      dogumTarihi: xxx
+      foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
   sonrakiMusteriBeklemeSuresi: 1.5
   idSpawnPoint: {fileID: 447184349}
   receteSpawnPoint: {fileID: 600820842}
@@ -12262,7 +12302,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1617820751
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14946,7 +14986,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1954388837
 RectTransform:
   m_ObjectHideFlags: 0
