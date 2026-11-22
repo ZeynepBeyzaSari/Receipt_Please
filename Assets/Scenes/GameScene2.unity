@@ -170,6 +170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: kahve
   stok: 5
   txtStok: {fileID: 1656465601}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -1197,6 +1198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: ilac3
   stok: 5
   txtStok: {fileID: 1978490071}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -1222,7 +1224,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: -1672067883919162423, guid: 62b62b8be2fe84dd98bf5f662073d17d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1744,6 +1746,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1350844661}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -1769,7 +1772,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 1708141900530535132, guid: 4f9e04cd1dd4548e2a8eebe25a6e19c6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2369,6 +2372,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 693931938}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -2394,7 +2398,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: -8471532484696407613, guid: bb931d62281634e9db942a0ec64922c9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2679,6 +2683,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 686420865}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -2704,7 +2709,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: -2507418935330783864, guid: 23eb2b8ba3c804396b9fddc4315c1c71, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2974,6 +2979,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1582986022}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -2999,7 +3005,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 2450708202969876798, guid: ff1785a8012854d3db916a4ae65f827b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3432,6 +3438,145 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.5, y: 0.53333336}
   m_EdgeRadius: 0
+--- !u!1 &459775615
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 459775616}
+  - component: {fileID: 459775618}
+  - component: {fileID: 459775617}
+  m_Layer: 0
+  m_Name: money_update
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &459775616
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459775615}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1655477180}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1.9727, y: 6.2433}
+  m_SizeDelta: {x: 1.9668, y: 0.3165}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &459775617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459775615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: '-40
+
+'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 0.4
+  m_fontSizeBase: 0.4
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0.00000020857658, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &459775618
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459775615}
+  m_CullTransparentMesh: 1
 --- !u!1 &460479749
 GameObject:
   m_ObjectHideFlags: 0
@@ -3622,6 +3767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 582281970}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -3647,7 +3793,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 8982652330240798638, guid: 376bd0bb395714810a9123c49aa6499d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4717,6 +4863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1665886438}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -4742,7 +4889,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 7232748329181079804, guid: b055f384e68114ef4b4e483004e6f5d0, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5380,6 +5527,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1768969630}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -5405,7 +5553,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 699742988220537437, guid: 812bc1bfa17174d08b6486712f602cf6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5995,6 +6143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1636353882}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -6020,7 +6169,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 6240649592010973758, guid: 67baf220b81634db08dbba58f93edb14, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6645,6 +6794,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1278728959}
+  - {fileID: 1655477180}
   m_Father: {fileID: 941857135}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -7318,6 +7468,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 958441143}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -7343,7 +7494,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 4027088242758944487, guid: 99229d83c70df439ebf8d46257168386, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8638,6 +8789,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: ilac2
   stok: 5
   txtStok: {fileID: 27419487}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -8663,7 +8815,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: -2278440341621924931, guid: 7e389868b16264800b8f7cb4eed9f139, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8842,6 +8994,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 1744066299}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -8867,7 +9020,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 2869580775176698672, guid: eefd733ad246a4d1a998e3cf149c5a08, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9078,6 +9231,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: ilac4
   stok: 5
   txtStok: {fileID: 1946072576}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -9103,7 +9257,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: -4520775617678411216, guid: 79f8c4dbb999843168bdadf4db88a0a6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9554,6 +9708,7 @@ GameObject:
   - component: {fileID: 1267349479}
   - component: {fileID: 1267349478}
   - component: {fileID: 1267349477}
+  - component: {fileID: 1267349480}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -9606,6 +9761,7 @@ MonoBehaviour:
       adSoyad: Sule Ozdemir
       dogumTarihi: xxx
       foto: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+    receteKodu: Tq0nfY8
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer2_dontSell
@@ -9615,6 +9771,7 @@ MonoBehaviour:
       adSoyad: Zeynep Sari
       dogumTarihi: xxx
       foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+    receteKodu: 
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer3_dontSell
@@ -9624,6 +9781,7 @@ MonoBehaviour:
       adSoyad: Ahmet Something
       dogumTarihi: xxxx
       foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+    receteKodu: 
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer4_sell
@@ -9633,6 +9791,7 @@ MonoBehaviour:
       adSoyad: Kaan Something
       dogumTarihi: xxx
       foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+    receteKodu: 
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   sonrakiMusteriBeklemeSuresi: 1.5
@@ -9642,6 +9801,8 @@ MonoBehaviour:
   recetePrefab: {fileID: 1374560350214321434, guid: e90912099c8f84f618b8f1bda8a44373, type: 3}
   dialogueManager: {fileID: 1267349477}
   kimlikKarsilastirmaManager: {fileID: 129837645}
+  receteSorguManager: {fileID: 1954388840}
+  paraVeIlacManager: {fileID: 1267349480}
   ilkDiyalogDosyasi: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
   kararPaneli: {fileID: 207188749}
   btnSoruSor: {fileID: 0}
@@ -9665,6 +9826,41 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1267349480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267349476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcad9f4c26eca4fb08066ae5d37b5566, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParaVeIlacManager
+  mevcutPara: 100
+  yanlisSatisCezasi: 30
+  txtMevcutPara: {fileID: 1658579626}
+  txtParaDegisimBildirimi: {fileID: 459775617}
+  ilacFiyatListesi:
+  - ilacAdi: kahve
+    satisFiyati: 20
+    alisFiyati: 15
+  - ilacAdi: ilac1
+    satisFiyati: 30
+    alisFiyati: 20
+  - ilacAdi: ilac2
+    satisFiyati: 30
+    alisFiyati: 20
+  - ilacAdi: ilac3
+    satisFiyati: 40
+    alisFiyati: 30
+  - ilacAdi: ilac4
+    satisFiyati: 15
+    alisFiyati: 10
+  - ilacAdi: ilac5
+    satisFiyati: 20
+    alisFiyati: 25
 --- !u!1001 &1270229807
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10238,6 +10434,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: ilac5
   stok: 5
   txtStok: {fileID: 587349926}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -10263,7 +10460,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 7775967760938375176, guid: bfda351863a0047a9b90fedbcc84bf72, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10818,6 +11015,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 288443705}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -10843,7 +11041,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 534960623560536297, guid: 7fc7079f9e31c45e0897b25daa800364, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13154,6 +13352,43 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1651343526}
   m_CullTransparentMesh: 1
+--- !u!1 &1655477179
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1655477180}
+  m_Layer: 0
+  m_Name: moneyPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1655477180
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1655477179}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1658579625}
+  - {fileID: 459775616}
+  m_Father: {fileID: 855880890}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1656465599
 GameObject:
   m_ObjectHideFlags: 0
@@ -13290,6 +13525,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1656465599}
+  m_CullTransparentMesh: 1
+--- !u!1 &1658579624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1658579625}
+  - component: {fileID: 1658579627}
+  - component: {fileID: 1658579626}
+  m_Layer: 0
+  m_Name: money
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1658579625
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658579624}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1655477180}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1.7454, y: 6.657398}
+  m_SizeDelta: {x: 2.4215, y: 0.5117}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1658579626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658579624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 587
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 0.6
+  m_fontSizeBase: 0.6
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1658579627
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658579624}
   m_CullTransparentMesh: 1
 --- !u!1 &1665886436
 GameObject:
@@ -13997,6 +14369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: 
   stok: 5
   txtStok: {fileID: 302878901}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -14022,7 +14395,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 8334976595455615866, guid: cc57b1e223e904f5a8ede5e769a82889, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14307,6 +14680,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee6406578d713144cae28c384abd5f04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RafIlaci
+  ilacAdi: ilac1
   stok: 5
   txtStok: {fileID: 1550906572}
   masaIlaciPrefab: {fileID: 1249867776278867505, guid: 76a8df178758f3d48ae8b662ee7a23b7, type: 3}
@@ -14332,7 +14706,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+  m_Sprite: {fileID: 1009049853055315898, guid: 7835429f288594e5cb2dcff4b35cf61d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15070,30 +15444,32 @@ MonoBehaviour:
   hataPaneli: {fileID: 1007947249}
   txtHataMesaji: {fileID: 1007947251}
   receteListesi:
-  - receteNo: 100
+  - receteNo: Tq0nfY8
     doktorAdi: "Doktor ismi: Zeynep Beyza Sar\u0131"
     hastaBelirtileri: "Belirtiler: Ba\u015F d\xF6nmesi, stres "
-    ilacAdi: "\u0130la\xE7: Yeditepeyi bitirmek"
+    gerekliIlaclar:
+    - ilac1
+    - kahve
     ilacGorseli: {fileID: 7878097678816865410, guid: 77a6b64e5ace341d7840db6fddec8b79, type: 3}
   - receteNo: 101
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    ilacAdi: "\u0130la\xE7:"
+    gerekliIlaclar: []
     ilacGorseli: {fileID: 1185575976151200507, guid: cb02762cb506d93499c11beeac6018c7, type: 3}
   - receteNo: 102
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    ilacAdi: "\u0130la\xE7:"
+    gerekliIlaclar: []
     ilacGorseli: {fileID: 8735148480858032327, guid: 443ecd40b7976a94b9f827a71652009f, type: 3}
   - receteNo: 103
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    ilacAdi: "\u0130la\xE7:"
+    gerekliIlaclar: []
     ilacGorseli: {fileID: -2529506999314258319, guid: 43835bbb657af4150b46ed68a1c5264f, type: 3}
   - receteNo: 104
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    ilacAdi: "\u0130la\xE7:"
+    gerekliIlaclar: []
     ilacGorseli: {fileID: -146309593775845794, guid: c38757aeaaf07d34a9d076c1ce2b251b, type: 3}
 --- !u!224 &1975746405 stripped
 RectTransform:
