@@ -237,18 +237,23 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
     {
         if (masaIlaciPrefab == null || masadakiKlon != null) return;
 
-        Canvas[] tumCanvaslar = Object.FindObjectsByType<Canvas>(FindObjectsSortMode.None);
-        Canvas hedefCanvas = null;
-        foreach (var c in tumCanvaslar)
+        // Rastgele Canvas secmek yerine dogrudan WorldSpace olan EnvanterCanvas'i hedefle
+        GameObject envanterCanvasObj = GameObject.Find("EnvanterCanvas");
+        Transform parentT = envanterCanvasObj != null ? envanterCanvasObj.transform : null;
+
+        if (parentT == null)
         {
-            if (c != null && c.gameObject.activeInHierarchy)
+            Canvas[] tumCanvaslar = Object.FindObjectsByType<Canvas>(FindObjectsSortMode.None);
+            foreach (var c in tumCanvaslar)
             {
-                hedefCanvas = c;
-                break;
+                if (c != null && c.gameObject.activeInHierarchy && c.renderMode == RenderMode.WorldSpace)
+                {
+                    parentT = c.transform;
+                    break;
+                }
             }
         }
 
-        Transform parentT = hedefCanvas != null ? hedefCanvas.transform : null;
         masadakiKlon = parentT != null
             ? Instantiate(masaIlaciPrefab, parentT, false)
             : Instantiate(masaIlaciPrefab);
