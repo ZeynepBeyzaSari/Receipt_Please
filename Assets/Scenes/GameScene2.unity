@@ -10963,6 +10963,7 @@ GameObject:
   - component: {fileID: 1267349478}
   - component: {fileID: 1267349477}
   - component: {fileID: 1267349480}
+  - component: {fileID: 1267349481}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -11119,6 +11120,22 @@ MonoBehaviour:
   - ilacAdi: ilac5
     satisFiyati: 20
     alisFiyati: 25
+--- !u!114 &1267349481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267349476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4c4110b7dca05646ac20ebc9374f148, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CursorManager
+  pcMouseSprite: {fileID: -1999872317180175556, guid: a888347e177ce564286a091b5b635134, type: 3}
+  elImleciSprite: {fileID: -613884107585591897, guid: c5d3697c89a08a241b297bb58881188d, type: 3}
+  pcTiklamaNoktasi: {x: 0, y: 0}
+  elTiklamaNoktasi: {x: 0, y: 0}
 --- !u!1001 &1270229807
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11248,6 +11265,7 @@ GameObject:
   - component: {fileID: 1278728959}
   - component: {fileID: 1278728961}
   - component: {fileID: 1278728960}
+  - component: {fileID: 1278728962}
   m_Layer: 0
   m_Name: SorgulamaPaneli
   m_TagString: Untagged
@@ -11315,6 +11333,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1278728958}
   m_CullTransparentMesh: 1
+--- !u!114 &1278728962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278728958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5babe556107c7d543a4db9c59ef36a41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PcImlecAlani
 --- !u!224 &1281193507 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
