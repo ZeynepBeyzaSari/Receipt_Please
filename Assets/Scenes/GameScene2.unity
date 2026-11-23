@@ -1404,7 +1404,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &129837642
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2512,6 +2512,81 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
   m_PrefabInstance: {fileID: 1888446275}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &274342653
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 274342654}
+  - component: {fileID: 274342656}
+  - component: {fileID: 274342655}
+  m_Layer: 0
+  m_Name: MedicineImage_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &274342654
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274342653}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1079158392}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0.64, y: 0.0000011213}
+  m_SizeDelta: {x: 0.7508, y: 0.77505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &274342655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274342653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -6382476563962139051, guid: bbe7ca8aa25854676bb6237686ed7d19, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &274342656
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274342653}
+  m_CullTransparentMesh: 1
 --- !u!1 &287472057
 GameObject:
   m_ObjectHideFlags: 0
@@ -4187,7 +4262,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.9727, y: 6.2433}
+  m_AnchoredPosition: {x: 13.4173, y: 2.535902}
   m_SizeDelta: {x: 1.9668, y: 0.3165}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &459775617
@@ -5134,7 +5209,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &594570782
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6751,7 +6826,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000000059605, y: 0.0000011213}
+  m_AnchoredPosition: {x: -0.6, y: 0.0000011213}
   m_SizeDelta: {x: 0.7508, y: 0.77505}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &748995840
@@ -9747,12 +9822,13 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 748995839}
+  - {fileID: 274342654}
   m_Father: {fileID: 308337772}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.2636, y: -0.36375}
-  m_SizeDelta: {x: 1.2562, y: 0.87521}
+  m_AnchoredPosition: {x: -0.6028, y: -0.36375}
+  m_SizeDelta: {x: 2.5779, y: 0.8752}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1079158393
 MonoBehaviour:
@@ -10750,7 +10826,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &1248368614
 SpriteRenderer:
   serializedVersion: 2
@@ -10819,8 +10895,8 @@ Transform:
   m_GameObject: {fileID: 1248368613}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.88, y: 1.65, z: 0}
-  m_LocalScale: {x: 0.3, y: 0.3, z: 1}
+  m_LocalPosition: {x: -5.74, y: 2.35, z: 0}
+  m_LocalScale: {x: 0.35692295, y: 0.33612, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -10933,6 +11009,7 @@ MonoBehaviour:
   customerSprite: {fileID: 1248368613}
   musteriListesi:
   - musteriNotu: customer1_sell
+    satisYapilabilirMi: 1
     musteriGorseli: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
     kimlikVerisi:
       kimlikNo: 62393907183
@@ -10943,33 +11020,36 @@ MonoBehaviour:
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer2_dontSell
+    satisYapilabilirMi: 0
     musteriGorseli: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
     kimlikVerisi:
       kimlikNo: 98326045346
       adSoyad: Zeynep Sari
       dogumTarihi: xxx
       foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
-    receteKodu: 
+    receteKodu: hrM7v3
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer3_dontSell
+    satisYapilabilirMi: 0
     musteriGorseli: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
     kimlikVerisi:
       kimlikNo: 98237498023
       adSoyad: Ahmet Something
       dogumTarihi: xxxx
       foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
-    receteKodu: 
+    receteKodu: h34Il9
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer4_sell
+    satisYapilabilirMi: 1
     musteriGorseli: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
     kimlikVerisi:
       kimlikNo: 98734598345
       adSoyad: Kaan Something
       dogumTarihi: xxx
       foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
-    receteKodu: 
+    receteKodu: pLmc5G
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   sonrakiMusteriBeklemeSuresi: 1.5
@@ -15453,7 +15533,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.7454, y: 6.657398}
+  m_AnchoredPosition: {x: 13.19, y: 2.95}
   m_SizeDelta: {x: 2.4215, y: 0.5117}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1658579626
@@ -17264,7 +17344,7 @@ Transform:
   m_GameObject: {fileID: 1905560426}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5, y: 0.5, z: 0}
+  m_LocalPosition: {x: -1.99, y: 0.26, z: 0}
   m_LocalScale: {x: 2.97879, y: 0.99293, z: 0.99293}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17705,8 +17785,9 @@ MonoBehaviour:
   sonucPaneli: {fileID: 308337771}
   txtDrName: {fileID: 1205119994}
   txtIllnessName: {fileID: 1297946011}
-  txtMedicineName: {fileID: 594570783}
-  medicineImage: {fileID: 748995840}
+  medicineImages:
+  - {fileID: 748995840}
+  - {fileID: 274342655}
   hataPaneli: {fileID: 1007947249}
   txtHataMesaji: {fileID: 1007947251}
   receteListesi:
@@ -17714,29 +17795,36 @@ MonoBehaviour:
     doktorAdi: "Doktor ismi: Zeynep Beyza Sar\u0131"
     hastaBelirtileri: "Belirtiler: Ba\u015F d\xF6nmesi, stres "
     gerekliIlaclar:
-    - ilac1
-    - kahve
-    ilacGorseli: {fileID: 7878097678816865410, guid: 77a6b64e5ace341d7840db6fddec8b79, type: 3}
-  - receteNo: 101
+    - ilacAdi: kahve
+      ilacGorseli: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+    - ilacAdi: ilac1
+      ilacGorseli: {fileID: 1009049853055315898, guid: 7835429f288594e5cb2dcff4b35cf61d, type: 3}
+  - receteNo: hrM7v3
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    gerekliIlaclar: []
-    ilacGorseli: {fileID: 1185575976151200507, guid: cb02762cb506d93499c11beeac6018c7, type: 3}
-  - receteNo: 102
+    gerekliIlaclar:
+    - ilacAdi: ilac5
+      ilacGorseli: {fileID: 7775967760938375176, guid: bfda351863a0047a9b90fedbcc84bf72, type: 3}
+  - receteNo: h34Il9
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    gerekliIlaclar: []
-    ilacGorseli: {fileID: 8735148480858032327, guid: 443ecd40b7976a94b9f827a71652009f, type: 3}
-  - receteNo: 103
+    gerekliIlaclar:
+    - ilacAdi: kahve
+      ilacGorseli: {fileID: -3402747824650815227, guid: e5e78708929a34987875ac6976c45801, type: 3}
+    - ilacAdi: ilac2
+      ilacGorseli: {fileID: -2278440341621924931, guid: 7e389868b16264800b8f7cb4eed9f139, type: 3}
+  - receteNo: pLmc5G
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    gerekliIlaclar: []
-    ilacGorseli: {fileID: -2529506999314258319, guid: 43835bbb657af4150b46ed68a1c5264f, type: 3}
+    gerekliIlaclar:
+    - ilacAdi: ilac4
+      ilacGorseli: {fileID: -4520775617678411216, guid: 79f8c4dbb999843168bdadf4db88a0a6, type: 3}
+    - ilacAdi: ilac2
+      ilacGorseli: {fileID: -2278440341621924931, guid: 7e389868b16264800b8f7cb4eed9f139, type: 3}
   - receteNo: 104
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar: []
-    ilacGorseli: {fileID: -146309593775845794, guid: c38757aeaaf07d34a9d076c1ce2b251b, type: 3}
 --- !u!224 &1975746405 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
