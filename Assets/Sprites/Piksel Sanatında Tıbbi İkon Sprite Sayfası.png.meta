@@ -1,0 +1,753 @@
+fileFormatVersion: 2
+guid: 16241ebc4538683418c8b88d5c4c2617
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3523147406447429969
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_0"
+  - first:
+      213: 1224546082371320425
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_1"
+  - first:
+      213: -4582976735730719813
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_2"
+  - first:
+      213: 2689784398881800921
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_3"
+  - first:
+      213: -4327066817105025682
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_4"
+  - first:
+      213: 4059320866468594623
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_5"
+  - first:
+      213: 695136177222496752
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_6"
+  - first:
+      213: -372161068304939535
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_7"
+  - first:
+      213: 4784198454043355007
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_8"
+  - first:
+      213: -7482576709645328494
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_9"
+  - first:
+      213: 8304954515233894708
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_10"
+  - first:
+      213: -3601967450436270251
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_11"
+  - first:
+      213: -2462277012453735827
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_12"
+  - first:
+      213: -388584391562521530
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_13"
+  - first:
+      213: -6736748051209732710
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_14"
+  - first:
+      213: 2291124353946466554
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_15"
+  - first:
+      213: 3739546455714001760
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_16"
+  - first:
+      213: 5018559011574659657
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_17"
+  - first:
+      213: 2852589003348681495
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_18"
+  - first:
+      213: 2938858615897118368
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_19"
+  - first:
+      213: -7882262368426704719
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_20"
+  - first:
+      213: 4574437646291634833
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_21"
+  - first:
+      213: 4135143981711164054
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_22"
+  - first:
+      213: 8556506318065106810
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_23"
+  - first:
+      213: -644149958995129099
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_24"
+  - first:
+      213: -5448938038619713854
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_25"
+  - first:
+      213: 1929087558032889627
+    second: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_26"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 725
+        width: 197
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15943a456ebb4e030800000000000000
+      internalID: 3523147406447429969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 703
+        width: 204
+        height: 232
+      alignment: 9
+      pivot: {x: 0.380382, y: 0.49999943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ab6da8c267ef010800000000000000
+      internalID: 1224546082371320425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 483
+        width: 147
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb324e4c0fef560c0800000000000000
+      internalID: -4582976735730719813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 688
+        width: 222
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2ccb1e8a8045520800000000000000
+      internalID: 2689784398881800921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 708
+        width: 185
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e652317d7ab23f3c0800000000000000
+      internalID: -4327066817105025682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 704
+        width: 161
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3013322da955830800000000000000
+      internalID: 4059320866468594623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 705
+        width: 253
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1bed19bae95a900800000000000000
+      internalID: 695136177222496752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 294
+        width: 196
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5447cea71d5daf0800000000000000
+      internalID: -372161068304939535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 491
+        width: 206
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f772a3c6523e46240800000000000000
+      internalID: 4784198454043355007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 274
+        width: 199
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431fa4c4120214370800000000000000
+      internalID: 8304954515233894708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 500
+        width: 230
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5570a3810bd330ec0800000000000000
+      internalID: -3601967450436270251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 272
+        width: 133
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62c5165a1c34ddd0800000000000000
+      internalID: -2462277012453735827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 514
+        width: 200
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64497affd887b9af0800000000000000
+      internalID: -388584391562521530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 273
+        width: 152
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8b9350675bbcf10800000000000000
+      internalID: 2291124353946466554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 492
+        width: 142
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06377e140b985e330800000000000000
+      internalID: 3739546455714001760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 274
+        width: 115
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a3e31e4d085a540800000000000000
+      internalID: 5018559011574659657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 511
+        width: 201
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713a8cab59e669720800000000000000
+      internalID: 2852589003348681495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 274
+        width: 122
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6d4a5275ce8c820800000000000000
+      internalID: 2938858615897118368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 64
+        width: 207
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b04f7f43249c9290800000000000000
+      internalID: -7882262368426704719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 76
+        width: 248
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6920dfcda8bf26930800000000000000
+      internalID: 4135143981711164054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 27
+        width: 160
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ff7a67921deb670800000000000000
+      internalID: 8556506318065106810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 19
+        width: 219
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc430076058f07f0800000000000000
+      internalID: -644149958995129099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 72
+        width: 227
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce45fc39bb7164b0800000000000000
+      internalID: -5448938038619713854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 61
+        width: 194
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b171d2dc9ee75ca10800000000000000
+      internalID: 1929087558032889627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8f346868196528744bde95d05d9987a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_0": 3523147406447429969
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_1": 1224546082371320425
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_10": 8304954515233894708
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_11": -3601967450436270251
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_12": -2462277012453735827
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_13": -388584391562521530
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_14": -6736748051209732710
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_15": 2291124353946466554
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_16": 3739546455714001760
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_17": 5018559011574659657
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_18": 2852589003348681495
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_19": 2938858615897118368
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_2": -4582976735730719813
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_20": -7882262368426704719
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_21": 4574437646291634833
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_22": 4135143981711164054
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_23": 8556506318065106810
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_24": -644149958995129099
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_25": -5448938038619713854
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_26": 1929087558032889627
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_3": 2689784398881800921
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_4": -4327066817105025682
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_5": 4059320866468594623
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_6": 695136177222496752
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_7": -372161068304939535
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_8": 4784198454043355007
+      "Piksel Sanat\u0131nda T\u0131bbi \u0130kon Sprite Sayfas\u0131_9": -7482576709645328494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

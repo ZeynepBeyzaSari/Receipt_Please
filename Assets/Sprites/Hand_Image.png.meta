@@ -1,25 +1,25 @@
 fileFormatVersion: 2
-guid: c4ace9dbd51f84a64b30f06328bc514e
+guid: afd9b53f4733aad43b773ff13308294d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6554736390298987251
-    second: cursor_0
+      213: 8294602309007251704
+    second: Hand_Image_0
   - first:
-      213: -577436947000661451
-    second: cursor_1
+      213: 7598286756062788268
+    second: Hand_Image_1
   - first:
-      213: 8344927208098896504
-    second: cursor_2
+      213: 3366526273912704247
+    second: Hand_Image_2
   - first:
-      213: -6306539692163049295
-    second: cursor_3
+      213: -4921184427816571260
+    second: Hand_Image_3
   - first:
-      213: 6656404200787586026
-    second: cursor_4
+      213: -3593747266283055426
+    second: Hand_Image_4
   - first:
-      213: -8516679405267233847
-    second: cursor_5
+      213: 1525331503507599168
+    second: Hand_Image_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -39,7 +39,7 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
-  isReadable: 0
+  isReadable: 1
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
@@ -52,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -66,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 15
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,10 +87,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: cursor_0
+      name: Hand_Image_0
       rect:
         serializedVersion: 2
-        x: 93
-        y: 828
-        width: 557
-        height: 563
+        x: 101
+        y: 814
+        width: 540
+        height: 591
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,20 +130,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3fae81cb40a17fa50800000000000000
-      internalID: 6554736390298987251
+      spriteID: 8f813857ad85c1370800000000000000
+      internalID: 8294602309007251704
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cursor_1
+      name: Hand_Image_1
       rect:
         serializedVersion: 2
-        x: 757
-        y: 780
-        width: 513
-        height: 632
+        x: 767
+        y: 789
+        width: 514
+        height: 617
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +152,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 53ae6d5f7288cf7f0800000000000000
-      internalID: -577436947000661451
+      spriteID: caa7da41c89827960800000000000000
+      internalID: 7598286756062788268
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cursor_2
+      name: Hand_Image_2
       rect:
         serializedVersion: 2
-        x: 1425
-        y: 780
-        width: 534
-        height: 629
+        x: 1432
+        y: 789
+        width: 515
+        height: 616
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 87a1a3b15132fc370800000000000000
-      internalID: 8344927208098896504
+      spriteID: 7fc069b3fcd48be20800000000000000
+      internalID: 3366526273912704247
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cursor_3
+      name: Hand_Image_3
       rect:
         serializedVersion: 2
-        x: 93
+        x: 101
         y: 46
-        width: 537
-        height: 649
+        width: 540
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,20 +196,42 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1b858be309baa78a0800000000000000
-      internalID: -6306539692163049295
+      spriteID: 48e2fc126d074bbb0800000000000000
+      internalID: -4921184427816571260
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cursor_4
+      name: Hand_Image_4
       rect:
         serializedVersion: 2
-        x: 757
-        y: 40
+        x: 767
+        y: 46
+        width: 540
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6daacd6e1702ec0800000000000000
+      internalID: -3593747266283055426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hand_Image_5
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 46
         width: 541
-        height: 679
+        height: 669
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,30 +240,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aebac5d7a5c406c50800000000000000
-      internalID: 6656404200787586026
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: cursor_5
-      rect:
-        serializedVersion: 2
-        x: 1425
-        y: 43
-        width: 534
-        height: 652
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9c35927443daec980800000000000000
-      internalID: -8516679405267233847
+      spriteID: 04f684fbbe01b2510800000000000000
+      internalID: 1525331503507599168
       vertices: []
       indices: 
       edges: []
@@ -260,12 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cursor_0: 6554736390298987251
-      cursor_1: -577436947000661451
-      cursor_2: 8344927208098896504
-      cursor_3: -6306539692163049295
-      cursor_4: 6656404200787586026
-      cursor_5: -8516679405267233847
+      Hand_Image_0: 8294602309007251704
+      Hand_Image_1: 7598286756062788268
+      Hand_Image_2: 3366526273912704247
+      Hand_Image_3: -4921184427816571260
+      Hand_Image_4: -3593747266283055426
+      Hand_Image_5: 1525331503507599168
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
