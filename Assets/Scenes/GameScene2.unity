@@ -4656,6 +4656,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DraggableItem
   masaTagAdi: Table
+  minScaleCarpan: 0.8
+  maxScaleCarpan: 2
+  buyutmeHizi: 0.15
+  scaleModuRengi: {r: 0.85, g: 0.95, b: 1, a: 1}
 --- !u!61 &454170148
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -12914,8 +12918,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.16517639, y: 0}
-  m_Size: {x: 8.257885, y: 14.789999}
+  m_Offset: {x: 0.03162154, y: 0.086085744}
+  m_Size: {x: 2.279453, y: 9.333637}
   m_Direction: 0
 --- !u!114 &1248368617
 MonoBehaviour:
@@ -12967,7 +12971,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &1258388928
 SpriteRenderer:
   serializedVersion: 2
@@ -20378,7 +20382,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1845451421
 Transform:
   m_ObjectHideFlags: 0
@@ -20432,7 +20436,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1848177369
 MonoBehaviour:
   m_ObjectHideFlags: 0
