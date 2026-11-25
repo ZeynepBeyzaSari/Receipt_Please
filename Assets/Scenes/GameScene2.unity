@@ -742,7 +742,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 536.1963, y: -215}
+  m_AnchoredPosition: {x: 545, y: -281}
   m_SizeDelta: {x: 477.2121, y: 76.8368}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &48508622
@@ -2072,7 +2072,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &207188750
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7868,7 +7868,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1170.9423, y: -799}
+  m_AnchoredPosition: {x: 1170.9423, y: -867.6092}
   m_SizeDelta: {x: 477.101, y: 82.8502}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &731255951
@@ -9517,7 +9517,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 536.1963, y: -313}
+  m_AnchoredPosition: {x: 545, y: -379}
   m_SizeDelta: {x: 477.2121, y: 76.8368}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &914351633
@@ -9638,7 +9638,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1170.9423, y: -607.3908}
+  m_AnchoredPosition: {x: 1170.9423, y: -676}
   m_SizeDelta: {x: 477.101, y: 82.8502}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &938989010
@@ -9946,7 +9946,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 536.1963, y: -121}
+  m_AnchoredPosition: {x: 545, y: -187}
   m_SizeDelta: {x: 477.2121, y: 76.8368}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &955266106
@@ -11357,7 +11357,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1170.9423, y: -702}
+  m_AnchoredPosition: {x: 1170.9423, y: -770.6092}
   m_SizeDelta: {x: 477.101, y: 82.8502}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1078336487
@@ -12798,6 +12798,7 @@ GameObject:
   - component: {fileID: 1248368614}
   - component: {fileID: 1248368617}
   - component: {fileID: 1248368616}
+  - component: {fileID: 1248368618}
   m_Layer: 0
   m_Name: Customer
   m_TagString: Untagged
@@ -12852,9 +12853,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -2
+  m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+  m_Sprite: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12873,8 +12874,8 @@ Transform:
   m_GameObject: {fileID: 1248368613}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.74, y: 2.35, z: 0}
-  m_LocalScale: {x: 0.35692295, y: 0.33612, z: 1}
+  m_LocalPosition: {x: -5.6281, y: 2.6761, z: 0}
+  m_LocalScale: {x: 0.74383426, y: 0.575789, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -12929,6 +12930,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerClickHandler
   customerManager: {fileID: 1267349478}
+--- !u!114 &1248368618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248368613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 171df7b5ff64f45368766419a1d6f844, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerAnimasyon
+  gelisSuresi: 1.5
+  baslangicXOfset: -3.5
+  adimSayisi: 4
+  ziplamaYuksekligi: 0.15
+  siluetRengi: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+  idleNefesHizi: 3
+  idleEsnemeMiktari: 0.02
 --- !u!1 &1258388927
 GameObject:
   m_ObjectHideFlags: 0
@@ -12947,7 +12967,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &1258388928
 SpriteRenderer:
   serializedVersion: 2
@@ -13141,12 +13161,12 @@ MonoBehaviour:
   musteriListesi:
   - musteriNotu: customer1_sell
     satisYapilabilirMi: 1
-    musteriGorseli: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+    musteriGorseli: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
     kimlikVerisi:
       kimlikNo: 62393907183
       adSoyad: Sule Ozdemir
       dogumTarihi: xxx
-      foto: {fileID: 7993246749637494670, guid: be88506116c254be6921e5e011b4a236, type: 3}
+      foto: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
     receteKodu: Tq0nfY8
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -20356,7 +20376,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1845451421
 Transform:
   m_ObjectHideFlags: 0
@@ -20410,7 +20430,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1848177369
 MonoBehaviour:
   m_ObjectHideFlags: 0

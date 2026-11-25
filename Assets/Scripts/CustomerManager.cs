@@ -764,7 +764,7 @@ public class CustomerManager : MonoBehaviour
         MusteriyiCagir();
     }
 
-    public void MusteriyiCagir()
+    /*public void MusteriyiCagir()
     {
         EvraklariTemizle();
         satisOnayBekliyor = false;
@@ -795,6 +795,51 @@ public class CustomerManager : MonoBehaviour
         if (dialogueManager != null && baslangicNode != null)
         {
             dialogueManager.StartDialogue(baslangicNode);
+        }
+        
+    }*/
+    public void MusteriyiCagir()
+    {
+        EvraklariTemizle();
+        satisOnayBekliyor = false;
+        RafIlaci.SatisModunuKapat();
+        if (kararPaneli != null) kararPaneli.SetActive(false);
+        if (kimlikKarsilastirmaManager != null) kimlikKarsilastirmaManager.EkraniSifirla();
+
+        musteriSahnede = true;
+        MusteriSenaryosu aktifSenaryo = AktifSenaryoyuGetir();
+
+        DialogueNode baslangicNode = (aktifSenaryo != null && aktifSenaryo.ilkDiyalog != null)
+            ? aktifSenaryo.ilkDiyalog
+            : ilkDiyalogDosyasi;
+
+        if (customerSprite != null)
+        {
+            if (aktifSenaryo != null && aktifSenaryo.musteriGorseli != null)
+            {
+                SpriteRenderer sr = customerSprite.GetComponent<SpriteRenderer>();
+                if (sr != null) sr.sprite = aktifSenaryo.musteriGorseli;
+
+                Image uiImg = customerSprite.GetComponent<Image>();
+                if (uiImg != null) uiImg.sprite = aktifSenaryo.musteriGorseli;
+            }
+
+            customerSprite.SetActive(true);
+
+            // Yurume animasyonu varsa once yurut, yerine ulasinca konusmayi baslat
+            CustomerAnimasyon anim = customerSprite.GetComponent<CustomerAnimasyon>();
+            if (anim != null)
+            {
+                anim.GelisAnimasyonunuBaslat(() =>
+                {
+                    if (dialogueManager != null && baslangicNode != null)
+                        dialogueManager.StartDialogue(baslangicNode);
+                });
+            }
+            else if (dialogueManager != null && baslangicNode != null)
+            {
+                dialogueManager.StartDialogue(baslangicNode);
+            }
         }
     }
 
