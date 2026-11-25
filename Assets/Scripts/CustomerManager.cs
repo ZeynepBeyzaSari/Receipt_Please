@@ -1015,4 +1015,31 @@ public class CustomerManager : MonoBehaviour
         if (currentRecete != null) Destroy(currentRecete);
         RafIlaci.MasadakiIlaclariTemizle();
     }
+    public void YeniGuneHazirlan()
+    {
+        StopAllCoroutines();
+
+        aktifMusteriIndex = 0;
+        musteriSahnede = false;
+        satisOnayBekliyor = false;
+
+        EvraklariTemizle();
+        RafIlaci.SatisModunuKapat();
+
+        if (customerSprite != null)
+            customerSprite.SetActive(false);
+
+        if (kararPaneli != null)
+            kararPaneli.SetActive(false);
+
+        if (dialogueManager != null)
+            dialogueManager.EndDialogue();
+
+        if (kimlikKarsilastirmaManager != null)
+            kimlikKarsilastirmaManager.EkraniSifirla();
+
+        Debug.Log("Musteri sistemi yeni gune hazir!");
+        SiradakiMusteriyiCagir();
+    }
+  
 }

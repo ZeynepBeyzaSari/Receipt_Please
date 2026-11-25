@@ -446,6 +446,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PCClick
   menuController: {fileID: 1196028055}
+  timeManager: {fileID: 0}
 --- !u!1 &60288858
 GameObject:
   m_ObjectHideFlags: 0
@@ -2633,11 +2634,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerManager
   customerSprite: {fileID: 117704692}
-  idPrefab: {fileID: 6033464163598393102, guid: 05cf25e82f75e43f3a052aad7e7f2bd9, type: 3}
-  recetePrefab: {fileID: 1374560350214321434, guid: e90912099c8f84f618b8f1bda8a44373, type: 3}
+  musteriListesi: []
+  sonrakiMusteriBeklemeSuresi: 1.5
   idSpawnPoint: {fileID: 444217163}
   receteSpawnPoint: {fileID: 223501697}
+  idPrefab: {fileID: 6033464163598393102, guid: 05cf25e82f75e43f3a052aad7e7f2bd9, type: 3}
+  recetePrefab: {fileID: 1374560350214321434, guid: e90912099c8f84f618b8f1bda8a44373, type: 3}
+  dialogueManager: {fileID: 0}
+  kimlikKarsilastirmaManager: {fileID: 0}
+  receteSorguManager: {fileID: 0}
+  paraVeIlacManager: {fileID: 0}
   ilkDiyalogDosyasi: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+  kararPaneli: {fileID: 0}
+  btnSoruSor: {fileID: 0}
+  btnSat: {fileID: 0}
+  btnSatma: {fileID: 0}
+  btnYenidenGozdenGecir: {fileID: 0}
+  txtSatButonu: {fileID: 0}
+  txtKararBilgi: {fileID: 0}
 --- !u!114 &1104727103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2660,6 +2674,8 @@ MonoBehaviour:
   - {fileID: 1760690561}
   - {fileID: 1118428458}
   - {fileID: 1039494463}
+  yazmaHizi: 0.04
+  harfSesi: {fileID: 0}
 --- !u!1 &1118428456
 GameObject:
   m_ObjectHideFlags: 0
@@ -5573,7 +5589,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 145d7b79baf216c469211566c4875fc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  computerPage: {fileID: 0}
+  btnRecete: {fileID: 0}
+  btnKimlik: {fileID: 0}
+  btnIzin: {fileID: 0}
+  btnImza: {fileID: 0}
+  pageRecete: {fileID: 0}
+  pageKimlik: {fileID: 0}
+  pageIzin: {fileID: 0}
+  pageImza: {fileID: 0}
 --- !u!1 &2130183960
 GameObject:
   m_ObjectHideFlags: 0
