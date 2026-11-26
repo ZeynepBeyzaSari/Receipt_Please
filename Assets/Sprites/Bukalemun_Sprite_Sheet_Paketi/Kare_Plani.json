@@ -1,0 +1,144 @@
+{
+  "hucre_piksel": [
+    512,
+    512
+  ],
+  "yerlesim": "Soldan sağa, üstten alta. Kare indeksleri sıfırdan başlar.",
+  "koordinat_sistemi": "Sol üst köşe başlangıçtır.",
+  "hizalama_referansi_px": {
+    "x": 187,
+    "y": 414
+  },
+  "animasyonlar": [
+    {
+      "gif": "Bukalemun_Bekleme.gif",
+      "sprite_sheet": "Bukalemun_Bekleme_SpriteSheet.png",
+      "sutun": 3,
+      "satir": 1,
+      "kare_sayisi": 3,
+      "kare_sureleri_ms": [
+        1780,
+        240,
+        1080
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Bukalemun_Konusma.gif",
+      "sprite_sheet": "Bukalemun_Konusma_SpriteSheet.png",
+      "sutun": 5,
+      "satir": 1,
+      "kare_sayisi": 5,
+      "kare_sureleri_ms": [
+        110,
+        160,
+        90,
+        140,
+        120
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Bukalemun_Jest.gif",
+      "sprite_sheet": "Bukalemun_Jest_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 2,
+      "kare_sayisi": 7,
+      "kare_sureleri_ms": [
+        450,
+        130,
+        100,
+        650,
+        100,
+        110,
+        530
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [
+        7
+      ],
+      "oyun_oynatma": "tek sefer"
+    },
+    {
+      "gif": "Bukalemun_Giris_Cikis.gif",
+      "sprite_sheet": "Bukalemun_Giris_Cikis_SpriteSheet.png",
+      "sutun": 7,
+      "satir": 5,
+      "kare_sayisi": 33,
+      "kare_sureleri_ms": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        720,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        420
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [
+        0,
+        1,
+        2,
+        29,
+        30,
+        31,
+        32
+      ],
+      "yer_dolgu_hucreleri": [
+        33,
+        34
+      ],
+      "asamalar": {
+        "giris": [
+          0,
+          15
+        ],
+        "bekleme": [
+          16,
+          16
+        ],
+        "cikis": [
+          17,
+          31
+        ],
+        "bos_bitis": [
+          32,
+          32
+        ]
+      }
+    }
+  ]
+}

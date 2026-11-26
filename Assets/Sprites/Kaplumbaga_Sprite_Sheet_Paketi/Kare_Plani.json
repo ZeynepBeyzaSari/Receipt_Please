@@ -1,0 +1,141 @@
+{
+  "hucre_piksel": [
+    512,
+    512
+  ],
+  "yerlesim": "Soldan sağa, üstten alta. Kare indeksleri sıfırdan başlar.",
+  "koordinat_sistemi": "Sol üst köşe başlangıçtır.",
+  "hizalama_referansi_px": {
+    "x": 187,
+    "y": 414
+  },
+  "animasyonlar": [
+    {
+      "gif": "Kaplumbaga_Bekleme.gif",
+      "sprite_sheet": "Kaplumbaga_Bekleme_SpriteSheet.png",
+      "sutun": 3,
+      "satir": 1,
+      "kare_sayisi": 3,
+      "kare_sureleri_ms": [
+        2790,
+        140,
+        170
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Kaplumbaga_Konusma.gif",
+      "sprite_sheet": "Kaplumbaga_Konusma_SpriteSheet.png",
+      "sutun": 5,
+      "satir": 1,
+      "kare_sayisi": 5,
+      "kare_sureleri_ms": [
+        120,
+        260,
+        140,
+        220,
+        180
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Kaplumbaga_Jest.gif",
+      "sprite_sheet": "Kaplumbaga_Jest_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 2,
+      "kare_sayisi": 8,
+      "kare_sureleri_ms": [
+        420,
+        240,
+        80,
+        80,
+        160,
+        370,
+        160,
+        660
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "oyun_oynatma": "tek sefer"
+    },
+    {
+      "gif": "Kaplumbaga_Giris_Cikis.gif",
+      "sprite_sheet": "Kaplumbaga_Giris_Cikis_SpriteSheet.png",
+      "sutun": 7,
+      "satir": 5,
+      "kare_sayisi": 33,
+      "kare_sureleri_ms": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        840,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        440
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [
+        0,
+        1,
+        30,
+        31,
+        32
+      ],
+      "yer_dolgu_hucreleri": [
+        33,
+        34
+      ],
+      "asamalar": {
+        "giris": [
+          0,
+          15
+        ],
+        "bekleme": [
+          16,
+          16
+        ],
+        "cikis": [
+          17,
+          31
+        ],
+        "bos_bitis": [
+          32,
+          32
+        ]
+      }
+    }
+  ]
+}

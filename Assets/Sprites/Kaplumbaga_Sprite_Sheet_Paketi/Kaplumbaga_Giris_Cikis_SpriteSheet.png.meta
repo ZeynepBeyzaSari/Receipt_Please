@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 6f05a99db03564b5b81e70d28effa499
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8147335008938315988
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_0
+  - first:
+      213: 6822908125204146559
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_1
+  - first:
+      213: 2232624243875036481
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_2
+  - first:
+      213: -5296633237001139456
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_3
+  - first:
+      213: -5329629375344338248
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_4
+  - first:
+      213: 3132910241630272232
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_5
+  - first:
+      213: -5450733639969552450
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_6
+  - first:
+      213: -6177309642313054568
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_7
+  - first:
+      213: -6604692295727808479
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_8
+  - first:
+      213: 439206112990341970
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_9
+  - first:
+      213: -3776317216004015005
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_10
+  - first:
+      213: -7321715720086382403
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_11
+  - first:
+      213: 1539729211886259438
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_12
+  - first:
+      213: 7363043656589104951
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_13
+  - first:
+      213: 3781713237626451423
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_14
+  - first:
+      213: 5291443151184520139
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_15
+  - first:
+      213: -4409438760950098975
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_16
+  - first:
+      213: -5410649039457133349
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_17
+  - first:
+      213: 6264241682832353960
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_18
+  - first:
+      213: -7021089122178057540
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_19
+  - first:
+      213: -8598352651092748666
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_20
+  - first:
+      213: -5548175349087710626
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_21
+  - first:
+      213: 3100053531900975782
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_22
+  - first:
+      213: 5366999418440581466
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_23
+  - first:
+      213: -5368590760376864490
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_24
+  - first:
+      213: 4851182926489599997
+    second: Kaplumbaga_Giris_Cikis_SpriteSheet_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1634
+        width: 235
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d05fd13606211170800000000000000
+      internalID: 8147335008938315988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2147
+        width: 26
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f796be16ac6dfae50800000000000000
+      internalID: 6822908125204146559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2147
+        width: 54
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db81dbbefdbfe10800000000000000
+      internalID: 2232624243875036481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2146
+        width: 86
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b050b32249e76b0800000000000000
+      internalID: -5296633237001139456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 2146
+        width: 122
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba1d1a125a5906b0800000000000000
+      internalID: -5329629375344338248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1633
+        width: 158
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea3e8114455a7b20800000000000000
+      internalID: 3132910241630272232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1633
+        width: 198
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7c75832aa1b54b0800000000000000
+      internalID: -5450733639969552450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1634
+        width: 271
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896c55eeb99c54aa0800000000000000
+      internalID: -6177309642313054568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1634
+        width: 303
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1208266a95b6754a0800000000000000
+      internalID: -6604692295727808479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1634
+        width: 331
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b28fbf1af581600800000000000000
+      internalID: 439206112990341970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1634
+        width: 352
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c73e4ff73d79bc0800000000000000
+      internalID: -3776317216004015005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1122
+        width: 365
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db89bdd385a046a90800000000000000
+      internalID: -7321715720086382403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1121
+        width: 366
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecc5c47f873e5510800000000000000
+      internalID: 1539729211886259438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1121
+        width: 366
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737dfa0d139ce2660800000000000000
+      internalID: 7363043656589104951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1122
+        width: 366
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5fd1b37285b7430800000000000000
+      internalID: 3781713237626451423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1122
+        width: 352
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e68fb28bfe6940800000000000000
+      internalID: 5291443151184520139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1122
+        width: 331
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e31bb22fc68ec2c0800000000000000
+      internalID: -4409438760950098975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1122
+        width: 303
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc59de8d5389e4b0800000000000000
+      internalID: -5410649039457133349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 610
+        width: 270
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaea640f9e0fe650800000000000000
+      internalID: 6264241682832353960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 610
+        width: 235
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbab73884a4109e90800000000000000
+      internalID: -7021089122178057540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 609
+        width: 198
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6861412e1d38ca880800000000000000
+      internalID: -8598352651092748666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 609
+        width: 159
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e525c0e5aebe003b0800000000000000
+      internalID: -5548175349087710626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 610
+        width: 122
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa17a1334a950b20800000000000000
+      internalID: 3100053531900975782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 610
+        width: 86
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5101e519896b7a40800000000000000
+      internalID: 5366999418440581466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 611
+        width: 54
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611fa4fb52fee75b0800000000000000
+      internalID: -5368590760376864490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kaplumbaga_Giris_Cikis_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 516
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff3ad14b2dd25340800000000000000
+      internalID: 4851182926489599997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kaplumbaga_Giris_Cikis_SpriteSheet_0: 8147335008938315988
+      Kaplumbaga_Giris_Cikis_SpriteSheet_1: 6822908125204146559
+      Kaplumbaga_Giris_Cikis_SpriteSheet_10: -3776317216004015005
+      Kaplumbaga_Giris_Cikis_SpriteSheet_11: -7321715720086382403
+      Kaplumbaga_Giris_Cikis_SpriteSheet_12: 1539729211886259438
+      Kaplumbaga_Giris_Cikis_SpriteSheet_13: 7363043656589104951
+      Kaplumbaga_Giris_Cikis_SpriteSheet_14: 3781713237626451423
+      Kaplumbaga_Giris_Cikis_SpriteSheet_15: 5291443151184520139
+      Kaplumbaga_Giris_Cikis_SpriteSheet_16: -4409438760950098975
+      Kaplumbaga_Giris_Cikis_SpriteSheet_17: -5410649039457133349
+      Kaplumbaga_Giris_Cikis_SpriteSheet_18: 6264241682832353960
+      Kaplumbaga_Giris_Cikis_SpriteSheet_19: -7021089122178057540
+      Kaplumbaga_Giris_Cikis_SpriteSheet_2: 2232624243875036481
+      Kaplumbaga_Giris_Cikis_SpriteSheet_20: -8598352651092748666
+      Kaplumbaga_Giris_Cikis_SpriteSheet_21: -5548175349087710626
+      Kaplumbaga_Giris_Cikis_SpriteSheet_22: 3100053531900975782
+      Kaplumbaga_Giris_Cikis_SpriteSheet_23: 5366999418440581466
+      Kaplumbaga_Giris_Cikis_SpriteSheet_24: -5368590760376864490
+      Kaplumbaga_Giris_Cikis_SpriteSheet_25: 4851182926489599997
+      Kaplumbaga_Giris_Cikis_SpriteSheet_3: -5296633237001139456
+      Kaplumbaga_Giris_Cikis_SpriteSheet_4: -5329629375344338248
+      Kaplumbaga_Giris_Cikis_SpriteSheet_5: 3132910241630272232
+      Kaplumbaga_Giris_Cikis_SpriteSheet_6: -5450733639969552450
+      Kaplumbaga_Giris_Cikis_SpriteSheet_7: -6177309642313054568
+      Kaplumbaga_Giris_Cikis_SpriteSheet_8: -6604692295727808479
+      Kaplumbaga_Giris_Cikis_SpriteSheet_9: 439206112990341970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

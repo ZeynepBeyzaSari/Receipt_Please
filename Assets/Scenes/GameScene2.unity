@@ -12954,7 +12954,7 @@ MonoBehaviour:
   siluetRengi: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   idleNefesHizi: 3
   idleEsnemeMiktari: 0.02
-  ozelHareketAraligi: 6
+  ozelHareketAraligi: 4
 --- !u!95 &1248368619
 Animator:
   serializedVersion: 7
@@ -13173,6 +13173,8 @@ MonoBehaviour:
   - {fileID: 1979759669}
   yazmaHizi: 0.04
   harfSesi: {fileID: 0}
+  customerAnimasyon: {fileID: 1248368618}
+  sadeceYaziAkarkenKonus: 1
 --- !u!114 &1267349478
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13202,7 +13204,7 @@ MonoBehaviour:
   - musteriNotu: customer2_dontSell
     satisYapilabilirMi: 0
     musteriGorseli: {fileID: -4411163218829930891, guid: db5b3731ab5c04fd199e244bf9618fee, type: 3}
-    ozelAnimator: {fileID: 9100000, guid: a3d4c23bc579f4a748cd8b4635d73c12, type: 2}
+    ozelAnimator: {fileID: 9100000, guid: 26182ac75d1654222810b908d4f8d75f, type: 2}
     kimlikVerisi:
       kimlikNo: 98326045345
       adSoyad: Victor Snapper
