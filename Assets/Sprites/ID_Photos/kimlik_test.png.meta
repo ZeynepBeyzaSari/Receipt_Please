@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 972195fad9680c6419edf8bbf16aa3a0
+guid: 5273b6107dbc24fbaa31a53ec8855040
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 534667828179739042
-    second: KlavyeMouse_0
-  - first:
-      213: -105921393713396094
-    second: KlavyeMouse_1
+      213: -699851551453515506
+    second: kimlik_test_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: KlavyeMouse_0
+      name: kimlik_test_0
       rect:
         serializedVersion: 2
-        x: 99
-        y: 297
-        width: 991
-        height: 595
+        x: 84
+        y: 85
+        width: 1081
+        height: 691
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,30 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2a1ab739e858b6700800000000000000
-      internalID: 534667828179739042
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: KlavyeMouse_1
-      rect:
-        serializedVersion: 2
-        x: 1187
-        y: 491
-        width: 314
-        height: 268
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2864999bd01b78ef0800000000000000
-      internalID: -105921393713396094
+      spriteID: e017b10d8b0a946f0800000000000000
+      internalID: -699851551453515506
       vertices: []
       indices: 
       edges: []
@@ -160,8 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      KlavyeMouse_0: 534667828179739042
-      KlavyeMouse_1: -105921393713396094
+      kimlik_test_0: -699851551453515506
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
