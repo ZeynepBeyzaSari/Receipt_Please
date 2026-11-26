@@ -1,0 +1,149 @@
+{
+  "hucre_piksel": [
+    512,
+    512
+  ],
+  "yerlesim": "Soldan sağa, üstten alta. Kare indeksleri sıfırdan başlar.",
+  "koordinat_sistemi": "Sol üst köşe başlangıçtır.",
+  "hizalama_referansi_px": {
+    "x": 187,
+    "y": 414
+  },
+  "olcek": "Orijinal şeffaf PNG pozları 512 × 512 piksele en yakın komşuyla ölçeklendi. Giriş ve çıkış konumları ile süreler GIF akışından doğrulandı.",
+  "animasyonlar": [
+    {
+      "gif": "Timsah_Bekleme.gif",
+      "sprite_sheet": "Timsah_Bekleme_SpriteSheet.png",
+      "sutun": 2,
+      "satir": 1,
+      "kare_sayisi": 2,
+      "kare_sureleri_ms": [
+        2900,
+        100
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "kaynak_pozlar": [
+        "Timsah_Bekle.png",
+        "Timsah_GozKirp.png"
+      ],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Timsah_Konusma.gif",
+      "sprite_sheet": "Timsah_Konusma_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 1,
+      "kare_sayisi": 4,
+      "kare_sureleri_ms": [
+        160,
+        160,
+        160,
+        160
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "kaynak_pozlar": [
+        "Timsah_Bekle.png",
+        "Timsah_Konus_AzAcik.png",
+        "Timsah_Konus_Acik.png",
+        "Timsah_Konus_AzAcik.png"
+      ],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "gif": "Timsah_Jest.gif",
+      "sprite_sheet": "Timsah_Jest_SpriteSheet.png",
+      "sutun": 3,
+      "satir": 1,
+      "kare_sayisi": 3,
+      "kare_sureleri_ms": [
+        400,
+        500,
+        700
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [],
+      "kaynak_pozlar": [
+        "Timsah_Bekle.png",
+        "Timsah_Jest.png",
+        "Timsah_Bekle.png"
+      ],
+      "oyun_oynatma": "tek sefer"
+    },
+    {
+      "gif": "Timsah_Giris_Cikis.gif",
+      "sprite_sheet": "Timsah_Giris_Cikis_SpriteSheet.png",
+      "sutun": 8,
+      "satir": 5,
+      "kare_sayisi": 39,
+      "kare_sureleri_ms": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        750,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        400
+      ],
+      "gif_onizleme_dongusu": true,
+      "bos_animasyon_kareleri": [],
+      "yer_dolgu_hucreleri": [
+        39
+      ],
+      "asamalar": {
+        "giris": [
+          0,
+          18
+        ],
+        "bekleme": [
+          19,
+          19
+        ],
+        "cikis": [
+          20,
+          37
+        ],
+        "bos_bitis": [
+          38,
+          38
+        ]
+      }
+    }
+  ]
+}

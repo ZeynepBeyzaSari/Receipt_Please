@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 248596cf02ed4479e9511213fe591ba8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2641001381549659024
+    second: Timsah_Giris_Cikis_SpriteSheet_0
+  - first:
+      213: -5897757751512099896
+    second: Timsah_Giris_Cikis_SpriteSheet_1
+  - first:
+      213: -8689986207946627152
+    second: Timsah_Giris_Cikis_SpriteSheet_2
+  - first:
+      213: -6781027610220946467
+    second: Timsah_Giris_Cikis_SpriteSheet_3
+  - first:
+      213: -8704558779734356653
+    second: Timsah_Giris_Cikis_SpriteSheet_4
+  - first:
+      213: -5129599222035779771
+    second: Timsah_Giris_Cikis_SpriteSheet_5
+  - first:
+      213: 8651589688045697069
+    second: Timsah_Giris_Cikis_SpriteSheet_6
+  - first:
+      213: 2715919177345815756
+    second: Timsah_Giris_Cikis_SpriteSheet_7
+  - first:
+      213: 5337233527438420066
+    second: Timsah_Giris_Cikis_SpriteSheet_8
+  - first:
+      213: -929842233215529528
+    second: Timsah_Giris_Cikis_SpriteSheet_9
+  - first:
+      213: 5919452348591309247
+    second: Timsah_Giris_Cikis_SpriteSheet_10
+  - first:
+      213: 4440748045584913145
+    second: Timsah_Giris_Cikis_SpriteSheet_11
+  - first:
+      213: 2836685755111306865
+    second: Timsah_Giris_Cikis_SpriteSheet_12
+  - first:
+      213: 3048213090877739445
+    second: Timsah_Giris_Cikis_SpriteSheet_13
+  - first:
+      213: -6917085852435925129
+    second: Timsah_Giris_Cikis_SpriteSheet_14
+  - first:
+      213: -3859582367635838002
+    second: Timsah_Giris_Cikis_SpriteSheet_15
+  - first:
+      213: -7550252492993893636
+    second: Timsah_Giris_Cikis_SpriteSheet_16
+  - first:
+      213: 7763393878150905804
+    second: Timsah_Giris_Cikis_SpriteSheet_17
+  - first:
+      213: 5880390781926921388
+    second: Timsah_Giris_Cikis_SpriteSheet_18
+  - first:
+      213: -4122740793655932166
+    second: Timsah_Giris_Cikis_SpriteSheet_19
+  - first:
+      213: -6157709988183679946
+    second: Timsah_Giris_Cikis_SpriteSheet_20
+  - first:
+      213: 3018204456706242806
+    second: Timsah_Giris_Cikis_SpriteSheet_21
+  - first:
+      213: -580802618480432150
+    second: Timsah_Giris_Cikis_SpriteSheet_22
+  - first:
+      213: 3972846915125323110
+    second: Timsah_Giris_Cikis_SpriteSheet_23
+  - first:
+      213: -6485859241944981343
+    second: Timsah_Giris_Cikis_SpriteSheet_24
+  - first:
+      213: 3101210555564375307
+    second: Timsah_Giris_Cikis_SpriteSheet_25
+  - first:
+      213: -3419505655042729678
+    second: Timsah_Giris_Cikis_SpriteSheet_26
+  - first:
+      213: 6733323904766713136
+    second: Timsah_Giris_Cikis_SpriteSheet_27
+  - first:
+      213: -6805091667962521282
+    second: Timsah_Giris_Cikis_SpriteSheet_28
+  - first:
+      213: -4390604978084616962
+    second: Timsah_Giris_Cikis_SpriteSheet_29
+  - first:
+      213: -677409178093073713
+    second: Timsah_Giris_Cikis_SpriteSheet_30
+  - first:
+      213: -8880220230520726120
+    second: Timsah_Giris_Cikis_SpriteSheet_31
+  - first:
+      213: 3945725508803835979
+    second: Timsah_Giris_Cikis_SpriteSheet_32
+  - first:
+      213: 6185712112686006763
+    second: Timsah_Giris_Cikis_SpriteSheet_33
+  - first:
+      213: 4012466863330551379
+    second: Timsah_Giris_Cikis_SpriteSheet_34
+  - first:
+      213: -6880267498108291111
+    second: Timsah_Giris_Cikis_SpriteSheet_35
+  - first:
+      213: 5457299652793401068
+    second: Timsah_Giris_Cikis_SpriteSheet_36
+  - first:
+      213: 8273144779953567461
+    second: Timsah_Giris_Cikis_SpriteSheet_37
+  - first:
+      213: 1557723396316379392
+    second: Timsah_Giris_Cikis_SpriteSheet_38
+  - first:
+      213: 7785231389501105848
+    second: Timsah_Giris_Cikis_SpriteSheet_39
+  - first:
+      213: 3695975058226353151
+    second: Timsah_Giris_Cikis_SpriteSheet_40
+  - first:
+      213: 3059956827640452243
+    second: Timsah_Giris_Cikis_SpriteSheet_41
+  - first:
+      213: -6064022099297312317
+    second: Timsah_Giris_Cikis_SpriteSheet_42
+  - first:
+      213: 6110083825608914793
+    second: Timsah_Giris_Cikis_SpriteSheet_43
+  - first:
+      213: 9028992442090690226
+    second: Timsah_Giris_Cikis_SpriteSheet_44
+  - first:
+      213: 9107483659736965587
+    second: Timsah_Giris_Cikis_SpriteSheet_45
+  - first:
+      213: 2679067952882320176
+    second: Timsah_Giris_Cikis_SpriteSheet_46
+  - first:
+      213: -6744535831504592410
+    second: Timsah_Giris_Cikis_SpriteSheet_47
+  - first:
+      213: 7573979263067710865
+    second: Timsah_Giris_Cikis_SpriteSheet_48
+  - first:
+      213: 7789763883736343418
+    second: Timsah_Giris_Cikis_SpriteSheet_49
+  - first:
+      213: -3010925165275257090
+    second: Timsah_Giris_Cikis_SpriteSheet_50
+  - first:
+      213: -2732419071972076775
+    second: Timsah_Giris_Cikis_SpriteSheet_51
+  - first:
+      213: 4396162994208711807
+    second: Timsah_Giris_Cikis_SpriteSheet_52
+  - first:
+      213: 838363658171732419
+    second: Timsah_Giris_Cikis_SpriteSheet_53
+  - first:
+      213: -1661296540940195574
+    second: Timsah_Giris_Cikis_SpriteSheet_54
+  - first:
+      213: 8270968803987942952
+    second: Timsah_Giris_Cikis_SpriteSheet_55
+  - first:
+      213: -8472046802403898854
+    second: Timsah_Giris_Cikis_SpriteSheet_56
+  - first:
+      213: 5152664402456943128
+    second: Timsah_Giris_Cikis_SpriteSheet_57
+  - first:
+      213: 5652020494470457527
+    second: Timsah_Giris_Cikis_SpriteSheet_58
+  - first:
+      213: 6539369895546340067
+    second: Timsah_Giris_Cikis_SpriteSheet_59
+  - first:
+      213: 1848248063124496662
+    second: Timsah_Giris_Cikis_SpriteSheet_60
+  - first:
+      213: -954204875835226754
+    second: Timsah_Giris_Cikis_SpriteSheet_61
+  - first:
+      213: -6286464716565625741
+    second: Timsah_Giris_Cikis_SpriteSheet_62
+  - first:
+      213: -4074155499149738075
+    second: Timsah_Giris_Cikis_SpriteSheet_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 2224
+        width: 114
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093559e83c8b6a420800000000000000
+      internalID: 2641001381549659024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 3589
+        y: 2464
+        width: 55
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c390d99294f62ea0800000000000000
+      internalID: -5897757751512099896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1528
+        width: 285
+        height: 915
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b72c4cd597f66780800000000000000
+      internalID: -8689986207946627152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2411
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb1aa0e053f4e1a0800000000000000
+      internalID: -6781027610220946467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2087
+        width: 66
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d0d6798e1333780800000000000000
+      internalID: -8704558779734356653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2085
+        width: 96
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fef627fa000d8b0800000000000000
+      internalID: -5129599222035779771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 3583
+        y: 2225
+        width: 151
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d287562bbfe901870800000000000000
+      internalID: 8651589688045697069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1952
+        width: 98
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc45e5c2a12e0b520800000000000000
+      internalID: 2715919177345815756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1529
+        width: 277
+        height: 584
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268a5468d99a11a40800000000000000
+      internalID: 5337233527438420066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2087
+        width: 41
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd48085a698813f0800000000000000
+      internalID: -929842233215529528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 2080
+        width: 124
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb103a66c8e162250800000000000000
+      internalID: 5919452348591309247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3583
+        y: 2146
+        width: 7
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f25912c1d4b0ad30800000000000000
+      internalID: 4440748045584913145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 3586
+        y: 2081
+        width: 163
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176f1d43aaeed5720800000000000000
+      internalID: 2836685755111306865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1715
+        width: 189
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b19671f7ad6d4a20800000000000000
+      internalID: 3048213090877739445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1636
+        width: 45
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7773da4c0139100a0800000000000000
+      internalID: -6917085852435925129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1531
+        width: 223
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb64bb1942007ac0800000000000000
+      internalID: -3859582367635838002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1492
+        width: 380
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa679e4c5d183790800000000000000
+      internalID: -7550252492993893636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1493
+        width: 376
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf70a6999d1dbb60800000000000000
+      internalID: 7763393878150905804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1495
+        width: 394
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca45c31b2485b9150800000000000000
+      internalID: 5880390781926921388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1495
+        width: 424
+        height: 551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa4025671519c6c0800000000000000
+      internalID: -4122740793655932166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 3588
+        y: 1495
+        width: 444
+        height: 551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cdf64046b6b8aa0800000000000000
+      internalID: -6157709988183679946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1578
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8f97556f0d2e920800000000000000
+      internalID: 3018204456706242806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1577
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb6bd0881390f7f0800000000000000
+      internalID: -580802618480432150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 1579
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6652d036833622730800000000000000
+      internalID: 3972846915125323110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3187
+        y: 1580
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a06fac02699df5a0800000000000000
+      internalID: -6485859241944981343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3724
+        y: 1580
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d3b12c196b90b20800000000000000
+      internalID: 3101210555564375307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 982
+        width: 462
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2391dbb59b97b80d0800000000000000
+      internalID: -3419505655042729678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1068
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d144daa62917d50800000000000000
+      internalID: 6733323904766713136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 980
+        width: 462
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e399f13de257f81a0800000000000000
+      internalID: -6805091667962521282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1066
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4643ce8007113c0800000000000000
+      internalID: -4390604978084616962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 981
+        width: 462
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca4c2c01fb5996f0800000000000000
+      internalID: -677409178093073713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1065
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d1390ffbe13c480800000000000000
+      internalID: -8880220230520726120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 983
+        width: 462
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b483375e17802c630800000000000000
+      internalID: 3945725508803835979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 1065
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be10b77a46018d550800000000000000
+      internalID: 6185712112686006763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 983
+        width: 462
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356e7dd6a552fa730800000000000000
+      internalID: 4012466863330551379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 1066
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7f697e9216480a0800000000000000
+      internalID: -6880267498108291111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 1007
+        width: 462
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceefc95ce193cbb40800000000000000
+      internalID: 5457299652793401068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 1068
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e67288285d10d270800000000000000
+      internalID: 8273144779953567461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 1005
+        width: 444
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009b0cffc252e9510800000000000000
+      internalID: 1557723396316379392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 3212
+        y: 1068
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b62f6963b2ba0c60800000000000000
+      internalID: 7785231389501105848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 3583
+        y: 1007
+        width: 424
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3194cbbbdba4330800000000000000
+      internalID: 3695975058226353151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 3699
+        y: 1068
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3945a8bb586277a20800000000000000
+      internalID: 3059956827640452243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 517
+        width: 393
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1e34d770448dba0800000000000000
+      internalID: -6064022099297312317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 537
+        width: 361
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9677745edd06bc450800000000000000
+      internalID: 6110083825608914793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 538
+        width: 324
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b69086d9cc6d4d70800000000000000
+      internalID: 9028992442090690226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 62
+        width: 521
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1eb409228446e70800000000000000
+      internalID: 9107483659736965587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 547
+        width: 245
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0330facdb16fd2520800000000000000
+      internalID: 2679067952882320176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 691
+        width: 190
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1664435689662a0800000000000000
+      internalID: -6744535831504592410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 930
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1956357d20e2c1960800000000000000
+      internalID: 7573979263067710865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 928
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73a546fafcca1c60800000000000000
+      internalID: 7789763883736343418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 3583
+        y: 688
+        width: 114
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6eb76c38b0736d0800000000000000
+      internalID: -3010925165275257090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 612
+        width: 46
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9131a9db45f741ad0800000000000000
+      internalID: -2732419071972076775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 61
+        width: 203
+        height: 631
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74278c83fe420d30800000000000000
+      internalID: 4396162994208711807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 689
+        width: 151
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c15ce52e4772ab00800000000000000
+      internalID: 838363658171732419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 3073
+        y: 61
+        width: 164
+        height: 629
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09aca21993e1f8e0800000000000000
+      internalID: -1661296540940195574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 3588
+        y: 544
+        width: 124
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ee9064e4268c270800000000000000
+      internalID: 8270968803987942952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 610
+        width: 7
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a4b3ee15e3d6a80800000000000000
+      internalID: -8472046802403898854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 555
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a1f3b59f0f18740800000000000000
+      internalID: 5152664402456943128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 553
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8a32ca1b2007e40800000000000000
+      internalID: 5652020494470457527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 554
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e24ceed54280ca50800000000000000
+      internalID: 6539369895546340067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 95
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611e65b22db46a910800000000000000
+      internalID: 1848248063124496662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 39
+        width: 66
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7545e498bbf1c2f0800000000000000
+      internalID: -954204875835226754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 363
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374441cb5adf1c8a0800000000000000
+      internalID: -6286464716565625741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Giris_Cikis_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 39
+        width: 41
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afb979c821b577c0800000000000000
+      internalID: -4074155499149738075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Timsah_Giris_Cikis_SpriteSheet_0: 2641001381549659024
+      Timsah_Giris_Cikis_SpriteSheet_1: -5897757751512099896
+      Timsah_Giris_Cikis_SpriteSheet_10: 5919452348591309247
+      Timsah_Giris_Cikis_SpriteSheet_11: 4440748045584913145
+      Timsah_Giris_Cikis_SpriteSheet_12: 2836685755111306865
+      Timsah_Giris_Cikis_SpriteSheet_13: 3048213090877739445
+      Timsah_Giris_Cikis_SpriteSheet_14: -6917085852435925129
+      Timsah_Giris_Cikis_SpriteSheet_15: -3859582367635838002
+      Timsah_Giris_Cikis_SpriteSheet_16: -7550252492993893636
+      Timsah_Giris_Cikis_SpriteSheet_17: 7763393878150905804
+      Timsah_Giris_Cikis_SpriteSheet_18: 5880390781926921388
+      Timsah_Giris_Cikis_SpriteSheet_19: -4122740793655932166
+      Timsah_Giris_Cikis_SpriteSheet_2: -8689986207946627152
+      Timsah_Giris_Cikis_SpriteSheet_20: -6157709988183679946
+      Timsah_Giris_Cikis_SpriteSheet_21: 3018204456706242806
+      Timsah_Giris_Cikis_SpriteSheet_22: -580802618480432150
+      Timsah_Giris_Cikis_SpriteSheet_23: 3972846915125323110
+      Timsah_Giris_Cikis_SpriteSheet_24: -6485859241944981343
+      Timsah_Giris_Cikis_SpriteSheet_25: 3101210555564375307
+      Timsah_Giris_Cikis_SpriteSheet_26: -3419505655042729678
+      Timsah_Giris_Cikis_SpriteSheet_27: 6733323904766713136
+      Timsah_Giris_Cikis_SpriteSheet_28: -6805091667962521282
+      Timsah_Giris_Cikis_SpriteSheet_29: -4390604978084616962
+      Timsah_Giris_Cikis_SpriteSheet_3: -6781027610220946467
+      Timsah_Giris_Cikis_SpriteSheet_30: -677409178093073713
+      Timsah_Giris_Cikis_SpriteSheet_31: -8880220230520726120
+      Timsah_Giris_Cikis_SpriteSheet_32: 3945725508803835979
+      Timsah_Giris_Cikis_SpriteSheet_33: 6185712112686006763
+      Timsah_Giris_Cikis_SpriteSheet_34: 4012466863330551379
+      Timsah_Giris_Cikis_SpriteSheet_35: -6880267498108291111
+      Timsah_Giris_Cikis_SpriteSheet_36: 5457299652793401068
+      Timsah_Giris_Cikis_SpriteSheet_37: 8273144779953567461
+      Timsah_Giris_Cikis_SpriteSheet_38: 1557723396316379392
+      Timsah_Giris_Cikis_SpriteSheet_39: 7785231389501105848
+      Timsah_Giris_Cikis_SpriteSheet_4: -8704558779734356653
+      Timsah_Giris_Cikis_SpriteSheet_40: 3695975058226353151
+      Timsah_Giris_Cikis_SpriteSheet_41: 3059956827640452243
+      Timsah_Giris_Cikis_SpriteSheet_42: -6064022099297312317
+      Timsah_Giris_Cikis_SpriteSheet_43: 6110083825608914793
+      Timsah_Giris_Cikis_SpriteSheet_44: 9028992442090690226
+      Timsah_Giris_Cikis_SpriteSheet_45: 9107483659736965587
+      Timsah_Giris_Cikis_SpriteSheet_46: 2679067952882320176
+      Timsah_Giris_Cikis_SpriteSheet_47: -6744535831504592410
+      Timsah_Giris_Cikis_SpriteSheet_48: 7573979263067710865
+      Timsah_Giris_Cikis_SpriteSheet_49: 7789763883736343418
+      Timsah_Giris_Cikis_SpriteSheet_5: -5129599222035779771
+      Timsah_Giris_Cikis_SpriteSheet_50: -3010925165275257090
+      Timsah_Giris_Cikis_SpriteSheet_51: -2732419071972076775
+      Timsah_Giris_Cikis_SpriteSheet_52: 4396162994208711807
+      Timsah_Giris_Cikis_SpriteSheet_53: 838363658171732419
+      Timsah_Giris_Cikis_SpriteSheet_54: -1661296540940195574
+      Timsah_Giris_Cikis_SpriteSheet_55: 8270968803987942952
+      Timsah_Giris_Cikis_SpriteSheet_56: -8472046802403898854
+      Timsah_Giris_Cikis_SpriteSheet_57: 5152664402456943128
+      Timsah_Giris_Cikis_SpriteSheet_58: 5652020494470457527
+      Timsah_Giris_Cikis_SpriteSheet_59: 6539369895546340067
+      Timsah_Giris_Cikis_SpriteSheet_6: 8651589688045697069
+      Timsah_Giris_Cikis_SpriteSheet_60: 1848248063124496662
+      Timsah_Giris_Cikis_SpriteSheet_61: -954204875835226754
+      Timsah_Giris_Cikis_SpriteSheet_62: -6286464716565625741
+      Timsah_Giris_Cikis_SpriteSheet_63: -4074155499149738075
+      Timsah_Giris_Cikis_SpriteSheet_7: 2715919177345815756
+      Timsah_Giris_Cikis_SpriteSheet_8: 5337233527438420066
+      Timsah_Giris_Cikis_SpriteSheet_9: -929842233215529528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
