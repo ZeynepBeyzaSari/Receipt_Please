@@ -20655,9 +20655,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
   gunBittiPanel: {fileID: 1386774742}
   saatText: {fileID: 249875123}
-  mesaiSuresiDakika: 0.2
+  mesaiSuresiDakika: 2.2
   baslangicSaati: 9
-  bitisSaati: 17
+  bitisSaati: 18
   gecenSure: 0
   gunBitti: 0
   mevcutGun: 1
