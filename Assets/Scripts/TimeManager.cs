@@ -8,15 +8,22 @@ public class TimeManager : MonoBehaviour
     public GameObject gunBittiPanel;
     public TMP_Text saatText;
 
-    [Header("Saat Ayarlari")]
-    public float gunSuresi = 120f;
-    public float kalanSure;
+    [Header("Mesai Saati Ayarlari")]
+    [Min(0.1f)]
+    public float mesaiSuresiDakika = 20f;
+
+    public int baslangicSaati = 9;
+    public int bitisSaati = 17;
+
+    [Header("Anlik Durum")]
+    public float gecenSure = 0f;
     public bool gunBitti = false;
 
     [Header("Gun Ayarlari")]
     public int mevcutGun = 1;
     public TMP_Text calenderText;
     public CustomerManager customerManager;
+
     void Start()
     {
         YeniGunuBaslat();
@@ -26,12 +33,14 @@ public class TimeManager : MonoBehaviour
     {
         if (gunBitti) return;
 
-        kalanSure -= Time.deltaTime;
-        kalanSure = Mathf.Max(0, kalanSure);
+        float toplamSure = Mathf.Max(0.1f, mesaiSuresiDakika) * 60f;
+
+        gecenSure += Time.deltaTime;
+        gecenSure = Mathf.Min(gecenSure, toplamSure);
 
         SaatiGuncelle();
 
-        if (kalanSure <= 0)
+        if (gecenSure >= toplamSure)
         {
             gunBitti = true;
 
@@ -54,12 +63,23 @@ public class TimeManager : MonoBehaviour
 
     void SaatiGuncelle()
     {
-        int dakika = Mathf.FloorToInt(kalanSure / 60);
-        int saniye = Mathf.FloorToInt(kalanSure % 60);
+        float toplamSure = Mathf.Max(0.1f, mesaiSuresiDakika) * 60f;
+
+        float ilerleme = Mathf.Clamp01(gecenSure / toplamSure);
+
+        int baslangicDakika = baslangicSaati * 60;
+        int bitisDakika = bitisSaati * 60;
+
+        int oyunDakikasi = Mathf.FloorToInt(
+            Mathf.Lerp(baslangicDakika, bitisDakika, ilerleme)
+        );
+
+        int saat = oyunDakikasi / 60;
+        int dakika = oyunDakikasi % 60;
 
         if (saatText != null)
         {
-            saatText.text = $"{dakika:00}:{saniye:00}";
+            saatText.text = $"{saat:00}:{dakika:00}";
         }
     }
 
@@ -79,7 +99,7 @@ public class TimeManager : MonoBehaviour
 
     void YeniGunuBaslat()
     {
-        kalanSure = gunSuresi;
+        gecenSure = 0f;
         gunBitti = false;
 
         if (gunBittiPanel != null)
@@ -95,4 +115,3 @@ public class TimeManager : MonoBehaviour
         SaatiGuncelle();
     }
 }
-

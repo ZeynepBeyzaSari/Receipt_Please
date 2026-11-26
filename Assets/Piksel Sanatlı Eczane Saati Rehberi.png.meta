@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 53961cf97f23df44293da4d3f36b4657
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5419326674494642310
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_0"
+  - first:
+      213: -2062777255397848176
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_1"
+  - first:
+      213: 103432809251021119
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_2"
+  - first:
+      213: -2366992297637607044
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_3"
+  - first:
+      213: -6114274001233480570
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_4"
+  - first:
+      213: 2010826929179485641
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_5"
+  - first:
+      213: 605675268565362329
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_6"
+  - first:
+      213: -8469413423272039888
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_7"
+  - first:
+      213: 7158577715560262040
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_8"
+  - first:
+      213: -3432903391500333929
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_9"
+  - first:
+      213: 3234135473823638220
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_10"
+  - first:
+      213: 1614210994873174091
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_11"
+  - first:
+      213: -3120252735780019724
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_12"
+  - first:
+      213: 6383344881163325665
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_13"
+  - first:
+      213: 4208024951791866166
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_14"
+  - first:
+      213: -4139974649344265536
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_15"
+  - first:
+      213: 7536311878073294741
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_16"
+  - first:
+      213: 5907302163484098093
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_17"
+  - first:
+      213: -5487229444293858102
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_18"
+  - first:
+      213: -1643329149788947393
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_19"
+  - first:
+      213: 5710772419772862809
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_20"
+  - first:
+      213: 7601714154305075721
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_21"
+  - first:
+      213: -2387142356511074
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_22"
+  - first:
+      213: -2771970596774164032
+    second: "Piksel Sanatl\u0131 Eczane Saati Rehberi_23"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 1527
+        height: 902
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77a2f43a1faac4b0800000000000000
+      internalID: -5419326674494642310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_1"
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 720
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b8149e30b8f53e0800000000000000
+      internalID: -2062777255397848176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_2"
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 599
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31278d87977f6100800000000000000
+      internalID: 103432809251021119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_3"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 512
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798931db01c62fd0800000000000000
+      internalID: -2366992297637607044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_4"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 550
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6847211d03cb52ba0800000000000000
+      internalID: -6114274001233480570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_5"
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 503
+        width: 128
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c568823074e7eb10800000000000000
+      internalID: 2010826929179485641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_6"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 418
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996e310a27ac76800800000000000000
+      internalID: 605675268565362329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_7"
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 360
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ae1f94d59967a80800000000000000
+      internalID: -8469413423272039888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8992ff82180685360800000000000000
+      internalID: 7158577715560262040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_9"
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 183
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c8361cd80eb50d0800000000000000
+      internalID: -3432903391500333929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_10"
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 187
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc26fb80415f1ec20800000000000000
+      internalID: 3234135473823638220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_11"
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 161
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4802fde854d66610800000000000000
+      internalID: 1614210994873174091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_12"
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 157
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1246a2ba2a2b4d0800000000000000
+      internalID: -3120252735780019724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_13"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 163
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e05c885952369850800000000000000
+      internalID: 6383344881163325665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_14"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 161
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631d8890668e56a30800000000000000
+      internalID: 4208024951791866166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_15"
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 145
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c276beadfadb86c0800000000000000
+      internalID: -4139974649344265536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_16"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 149
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f9d1959bb569860800000000000000
+      internalID: 7536311878073294741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_17"
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 131
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ebd5bf404faf150800000000000000
+      internalID: 5907302163484098093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_18"
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 120
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acceccb94e179d3b0800000000000000
+      internalID: -5487229444293858102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_19"
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 116
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cf8c158d8b139e0800000000000000
+      internalID: -1643329149788947393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_20"
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 129
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951d8a1424db04f40800000000000000
+      internalID: 5710772419772862809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_21"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ab96b6fb6be7960800000000000000
+      internalID: 7601714154305075721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_22"
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 114
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96dfcb18e487fff0800000000000000
+      internalID: -2387142356511074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Piksel Sanatl\u0131 Eczane Saati Rehberi_23"
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 39
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9c273cd6bf789d0800000000000000
+      internalID: -2771970596774164032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_0": -5419326674494642310
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_1": -2062777255397848176
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_10": 3234135473823638220
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_11": 1614210994873174091
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_12": -3120252735780019724
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_13": 6383344881163325665
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_14": 4208024951791866166
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_15": -4139974649344265536
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_16": 7536311878073294741
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_17": 5907302163484098093
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_18": -5487229444293858102
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_19": -1643329149788947393
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_2": 103432809251021119
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_20": 5710772419772862809
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_21": 7601714154305075721
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_22": -2387142356511074
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_23": -2771970596774164032
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_3": -2366992297637607044
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_4": -6114274001233480570
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_5": 2010826929179485641
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_6": 605675268565362329
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_7": -8469413423272039888
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_8": 7158577715560262040
+      "Piksel Sanatl\u0131 Eczane Saati Rehberi_9": -3432903391500333929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
