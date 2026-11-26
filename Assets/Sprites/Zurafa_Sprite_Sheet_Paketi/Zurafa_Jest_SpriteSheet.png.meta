@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: a805e64dbd73645c686a40ed65550f4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5382086797238488096
+    second: Zurafa_Jest_SpriteSheet_0
+  - first:
+      213: -3546686310533491709
+    second: Zurafa_Jest_SpriteSheet_1
+  - first:
+      213: -7843042731659272699
+    second: Zurafa_Jest_SpriteSheet_2
+  - first:
+      213: -8568343648811998304
+    second: Zurafa_Jest_SpriteSheet_3
+  - first:
+      213: 2574076976618694827
+    second: Zurafa_Jest_SpriteSheet_4
+  - first:
+      213: -7217627786756494736
+    second: Zurafa_Jest_SpriteSheet_5
+  - first:
+      213: 2444206062558021757
+    second: Zurafa_Jest_SpriteSheet_6
+  - first:
+      213: 2723498577470848240
+    second: Zurafa_Jest_SpriteSheet_7
+  - first:
+      213: -5273065765224860334
+    second: Zurafa_Jest_SpriteSheet_8
+  - first:
+      213: 1789463467374349965
+    second: Zurafa_Jest_SpriteSheet_9
+  - first:
+      213: -7645484652480577410
+    second: Zurafa_Jest_SpriteSheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1121
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c48b33d6301ba40800000000000000
+      internalID: 5382086797238488096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1121
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30419ea7793a7cec0800000000000000
+      internalID: -3546686310533491709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1121
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e5d35903ae72390800000000000000
+      internalID: -7843042731659272699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1121
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3261339d0271980800000000000000
+      internalID: -8568343648811998304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 609
+        width: 121
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba86ed74f55f8b320800000000000000
+      internalID: 2574076976618694827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 609
+        width: 130
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae361c4c5d5db90800000000000000
+      internalID: -7217627786756494736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 609
+        width: 121
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7880a4c6709be120800000000000000
+      internalID: 2444206062558021757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 609
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc7e68c68fcbc520800000000000000
+      internalID: 2723498577470848240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255bf7adf9e42d6b0800000000000000
+      internalID: -5273065765224860334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e0367ea8375d810800000000000000
+      internalID: 1789463467374349965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Jest_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70c1315738c5e590800000000000000
+      internalID: -7645484652480577410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zurafa_Jest_SpriteSheet_0: 5382086797238488096
+      Zurafa_Jest_SpriteSheet_1: -3546686310533491709
+      Zurafa_Jest_SpriteSheet_10: -7645484652480577410
+      Zurafa_Jest_SpriteSheet_2: -7843042731659272699
+      Zurafa_Jest_SpriteSheet_3: -8568343648811998304
+      Zurafa_Jest_SpriteSheet_4: 2574076976618694827
+      Zurafa_Jest_SpriteSheet_5: -7217627786756494736
+      Zurafa_Jest_SpriteSheet_6: 2444206062558021757
+      Zurafa_Jest_SpriteSheet_7: 2723498577470848240
+      Zurafa_Jest_SpriteSheet_8: -5273065765224860334
+      Zurafa_Jest_SpriteSheet_9: 1789463467374349965
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1606,13 +1606,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KimlikKarsilastirmaManager
   pcVeritabani:
   - kimlikNo: 62393907183
-    adSoyad: Sule Ozdemir
-    dogumTarihi: xxx
+    adSoyad: Lucius Longneck
+    dogumTarihi: 24.02.2005
     foto: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
   - kimlikNo: 98326045345
-    adSoyad: Zeynep Sari
-    dogumTarihi: xxx
-    foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+    adSoyad: Victor Snapper
+    dogumTarihi: 06.11.2004
+    foto: {fileID: -3518492531176228232, guid: 23f97ea43d1384f6aa1fd501576539bd, type: 3}
   - kimlikNo: 98237498023
     adSoyad: Ahmet Something
     dogumTarihi: xxx
@@ -13193,8 +13193,8 @@ MonoBehaviour:
     ozelAnimator: {fileID: 0}
     kimlikVerisi:
       kimlikNo: 62393907183
-      adSoyad: Sule Ozdemir
-      dogumTarihi: xxx
+      adSoyad: Lucius Longneck
+      dogumTarihi: 24.02.2005
       foto: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
     receteKodu: Tq0nfY8
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
@@ -13204,10 +13204,10 @@ MonoBehaviour:
     musteriGorseli: {fileID: -4411163218829930891, guid: db5b3731ab5c04fd199e244bf9618fee, type: 3}
     ozelAnimator: {fileID: 9100000, guid: a3d4c23bc579f4a748cd8b4635d73c12, type: 2}
     kimlikVerisi:
-      kimlikNo: 98326045346
-      adSoyad: Zeynep Sari
-      dogumTarihi: xxx
-      foto: {fileID: -4411163218829930891, guid: db5b3731ab5c04fd199e244bf9618fee, type: 3}
+      kimlikNo: 98326045345
+      adSoyad: Victor Snapper
+      dogumTarihi: 06.11.2004
+      foto: {fileID: -3518492531176228232, guid: 23f97ea43d1384f6aa1fd501576539bd, type: 3}
     receteKodu: hrM7v3
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -17368,8 +17368,8 @@ Transform:
   m_GameObject: {fileID: 1587371959}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.1, y: -2, z: 0}
-  m_LocalScale: {x: 11.777481, y: 6.0312004, z: 1}
+  m_LocalPosition: {x: 3.247, y: -2.6173, z: 0}
+  m_LocalScale: {x: 11.48324, y: 4.7966137, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}

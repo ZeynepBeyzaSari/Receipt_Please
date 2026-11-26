@@ -155,6 +155,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DraggableItem
   masaTagAdi: Table
+  minScaleCarpan: 0.8
+  maxScaleCarpan: 3
+  buyutmeHizi: 0.15
+  scaleModuRengi: {r: 0.85, g: 0.95, b: 1, a: 1}
 --- !u!114 &2110434523105817210
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: b2de02a167a0b4004ba6995ec3558d86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1620514749709806686
+    second: Zurafa_Konusma_SpriteSheet_0
+  - first:
+      213: 1886745823846498034
+    second: Zurafa_Konusma_SpriteSheet_1
+  - first:
+      213: -8518880723006005683
+    second: Zurafa_Konusma_SpriteSheet_2
+  - first:
+      213: 6962985627471325076
+    second: Zurafa_Konusma_SpriteSheet_3
+  - first:
+      213: 413435425514269352
+    second: Zurafa_Konusma_SpriteSheet_4
+  - first:
+      213: 4103656577170498169
+    second: Zurafa_Konusma_SpriteSheet_5
+  - first:
+      213: -401057603310194189
+    second: Zurafa_Konusma_SpriteSheet_6
+  - first:
+      213: 298784320133039800
+    second: Zurafa_Konusma_SpriteSheet_7
+  - first:
+      213: -1372136865314179687
+    second: Zurafa_Konusma_SpriteSheet_8
+  - first:
+      213: -766948861121963259
+    second: Zurafa_Konusma_SpriteSheet_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 609
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31446cb66c289e0800000000000000
+      internalID: -1620514749709806686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 609
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe72d394511f2a10800000000000000
+      internalID: 1886745823846498034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 609
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4edd4d0e1bd6c980800000000000000
+      internalID: -8518880723006005683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 609
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4972495698e71a060800000000000000
+      internalID: 6962985627471325076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 609
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa275b3451dcb500800000000000000
+      internalID: 413435425514269352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97261723aed13f830800000000000000
+      internalID: 4103656577170498169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1f9341c382f6af0800000000000000
+      internalID: -401057603310194189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b68cf191ce752400800000000000000
+      internalID: 298784320133039800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995fab77ac035fce0800000000000000
+      internalID: -1372136865314179687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Konusma_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 97
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b5fe303104b55f0800000000000000
+      internalID: -766948861121963259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zurafa_Konusma_SpriteSheet_0: -1620514749709806686
+      Zurafa_Konusma_SpriteSheet_1: 1886745823846498034
+      Zurafa_Konusma_SpriteSheet_2: -8518880723006005683
+      Zurafa_Konusma_SpriteSheet_3: 6962985627471325076
+      Zurafa_Konusma_SpriteSheet_4: 413435425514269352
+      Zurafa_Konusma_SpriteSheet_5: 4103656577170498169
+      Zurafa_Konusma_SpriteSheet_6: -401057603310194189
+      Zurafa_Konusma_SpriteSheet_7: 298784320133039800
+      Zurafa_Konusma_SpriteSheet_8: -1372136865314179687
+      Zurafa_Konusma_SpriteSheet_9: -766948861121963259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

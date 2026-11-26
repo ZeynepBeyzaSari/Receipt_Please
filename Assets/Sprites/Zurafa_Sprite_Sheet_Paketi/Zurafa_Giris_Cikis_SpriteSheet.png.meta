@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 067e6e00f5ebe43e1a8f77c2531c4283
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -404732755890932161
+    second: Zurafa_Giris_Cikis_SpriteSheet_0
+  - first:
+      213: -8559156907423494425
+    second: Zurafa_Giris_Cikis_SpriteSheet_1
+  - first:
+      213: 3434799206388725664
+    second: Zurafa_Giris_Cikis_SpriteSheet_2
+  - first:
+      213: -2691865919344555191
+    second: Zurafa_Giris_Cikis_SpriteSheet_3
+  - first:
+      213: -4506404676109944116
+    second: Zurafa_Giris_Cikis_SpriteSheet_4
+  - first:
+      213: 765478302993007393
+    second: Zurafa_Giris_Cikis_SpriteSheet_5
+  - first:
+      213: 8850919907425861695
+    second: Zurafa_Giris_Cikis_SpriteSheet_6
+  - first:
+      213: 8703523695103906188
+    second: Zurafa_Giris_Cikis_SpriteSheet_7
+  - first:
+      213: -3814154899538385058
+    second: Zurafa_Giris_Cikis_SpriteSheet_8
+  - first:
+      213: 8343237689860899449
+    second: Zurafa_Giris_Cikis_SpriteSheet_9
+  - first:
+      213: -8615236770174296459
+    second: Zurafa_Giris_Cikis_SpriteSheet_10
+  - first:
+      213: 6652620134634271084
+    second: Zurafa_Giris_Cikis_SpriteSheet_11
+  - first:
+      213: -7660907477740006939
+    second: Zurafa_Giris_Cikis_SpriteSheet_12
+  - first:
+      213: 7492661256160366839
+    second: Zurafa_Giris_Cikis_SpriteSheet_13
+  - first:
+      213: 3154589671930937625
+    second: Zurafa_Giris_Cikis_SpriteSheet_14
+  - first:
+      213: 2658593744933727739
+    second: Zurafa_Giris_Cikis_SpriteSheet_15
+  - first:
+      213: -5551342789398232686
+    second: Zurafa_Giris_Cikis_SpriteSheet_16
+  - first:
+      213: 1358883445714063827
+    second: Zurafa_Giris_Cikis_SpriteSheet_17
+  - first:
+      213: -290036280405271402
+    second: Zurafa_Giris_Cikis_SpriteSheet_18
+  - first:
+      213: 2467450865414675813
+    second: Zurafa_Giris_Cikis_SpriteSheet_19
+  - first:
+      213: 660628671867561824
+    second: Zurafa_Giris_Cikis_SpriteSheet_20
+  - first:
+      213: -2331267380789677064
+    second: Zurafa_Giris_Cikis_SpriteSheet_21
+  - first:
+      213: -3589141563173650464
+    second: Zurafa_Giris_Cikis_SpriteSheet_22
+  - first:
+      213: -3904929128422625106
+    second: Zurafa_Giris_Cikis_SpriteSheet_23
+  - first:
+      213: -9065592692514703671
+    second: Zurafa_Giris_Cikis_SpriteSheet_24
+  - first:
+      213: 302187979912483885
+    second: Zurafa_Giris_Cikis_SpriteSheet_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2147
+        width: 15
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36f720f3b9126af0800000000000000
+      internalID: -404732755890932161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2146
+        width: 33
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee013c1424c73980800000000000000
+      internalID: -8559156907423494425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2145
+        width: 55
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7f79b0eabdaaf20800000000000000
+      internalID: 3434799206388725664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 2146
+        width: 79
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bcc7e553294aad0800000000000000
+      internalID: -2691865919344555191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 103
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccabe42b2d80671c0800000000000000
+      internalID: -4506404676109944116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1635
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123ca2df5768f9a00800000000000000
+      internalID: 765478302993007393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1634
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f304d89f2c8c4da70800000000000000
+      internalID: 8850919907425861695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1633
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c811ddcffa029c870800000000000000
+      internalID: 8703523695103906188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 1634
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57e2beb356611bc0800000000000000
+      internalID: -3814154899538385058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 1635
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9724fcc797229c370800000000000000
+      internalID: 8343237689860899449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3188
+        y: 1635
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e90e19dc7807880800000000000000
+      internalID: -8615236770174296459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1122
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61bc7ee3cad25c50800000000000000
+      internalID: 6652620134634271084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1121
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e15c2cfc3dfea590800000000000000
+      internalID: -7660907477740006939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1121
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f055c3f6b74bf760800000000000000
+      internalID: 7492661256160366839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 1122
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9114f87c79a57cb20800000000000000
+      internalID: 3154589671930937625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 2164
+        y: 1123
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfda9d8dce835e420800000000000000
+      internalID: 2658593744933727739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 1123
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2910e73352ba5f2b0800000000000000
+      internalID: -5551342789398232686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 3156
+        y: 1122
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d112f05b49bbd210800000000000000
+      internalID: 1358883445714063827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 609
+        width: 116
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cd7762a8599fbf0800000000000000
+      internalID: -290036280405271402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 610
+        width: 116
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d95cd2d752e3220800000000000000
+      internalID: 2467450865414675813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 611
+        width: 116
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067aa13e6460b2900800000000000000
+      internalID: 660628671867561824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 611
+        width: 104
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f373933baca5afd0800000000000000
+      internalID: -2331267380789677064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 610
+        width: 79
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efb17ea3cec03ec0800000000000000
+      internalID: -3589141563173650464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 609
+        width: 55
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea03b4b95a7eec9c0800000000000000
+      internalID: -3904929128422625106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 610
+        width: 33
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6b84c4a7b803280800000000000000
+      internalID: -9065592692514703671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zurafa_Giris_Cikis_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 14
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24931edd56913400800000000000000
+      internalID: 302187979912483885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zurafa_Giris_Cikis_SpriteSheet_0: -404732755890932161
+      Zurafa_Giris_Cikis_SpriteSheet_1: -8559156907423494425
+      Zurafa_Giris_Cikis_SpriteSheet_10: -8615236770174296459
+      Zurafa_Giris_Cikis_SpriteSheet_11: 6652620134634271084
+      Zurafa_Giris_Cikis_SpriteSheet_12: -7660907477740006939
+      Zurafa_Giris_Cikis_SpriteSheet_13: 7492661256160366839
+      Zurafa_Giris_Cikis_SpriteSheet_14: 3154589671930937625
+      Zurafa_Giris_Cikis_SpriteSheet_15: 2658593744933727739
+      Zurafa_Giris_Cikis_SpriteSheet_16: -5551342789398232686
+      Zurafa_Giris_Cikis_SpriteSheet_17: 1358883445714063827
+      Zurafa_Giris_Cikis_SpriteSheet_18: -290036280405271402
+      Zurafa_Giris_Cikis_SpriteSheet_19: 2467450865414675813
+      Zurafa_Giris_Cikis_SpriteSheet_2: 3434799206388725664
+      Zurafa_Giris_Cikis_SpriteSheet_20: 660628671867561824
+      Zurafa_Giris_Cikis_SpriteSheet_21: -2331267380789677064
+      Zurafa_Giris_Cikis_SpriteSheet_22: -3589141563173650464
+      Zurafa_Giris_Cikis_SpriteSheet_23: -3904929128422625106
+      Zurafa_Giris_Cikis_SpriteSheet_24: -9065592692514703671
+      Zurafa_Giris_Cikis_SpriteSheet_25: 302187979912483885
+      Zurafa_Giris_Cikis_SpriteSheet_3: -2691865919344555191
+      Zurafa_Giris_Cikis_SpriteSheet_4: -4506404676109944116
+      Zurafa_Giris_Cikis_SpriteSheet_5: 765478302993007393
+      Zurafa_Giris_Cikis_SpriteSheet_6: 8850919907425861695
+      Zurafa_Giris_Cikis_SpriteSheet_7: 8703523695103906188
+      Zurafa_Giris_Cikis_SpriteSheet_8: -3814154899538385058
+      Zurafa_Giris_Cikis_SpriteSheet_9: 8343237689860899449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
