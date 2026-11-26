@@ -666,6 +666,7 @@ public class MusteriSenaryosu
     public string musteriNotu;
     public bool satisYapilabilirMi = true; // Tikli = Gecerli musteri | Tiksiz = Satilmamasi gereken musteri (satilirsa ceza yer)
     public Sprite musteriGorseli;
+    public RuntimeAnimatorController ozelAnimator; // Sadece ozel animasyonu olan karakterlere surukle
     public VatandasKaydi kimlikVerisi;
     public string receteKodu;
     public DialogueNode ilkDiyalog;
@@ -764,40 +765,6 @@ public class CustomerManager : MonoBehaviour
         MusteriyiCagir();
     }
 
-    /*public void MusteriyiCagir()
-    {
-        EvraklariTemizle();
-        satisOnayBekliyor = false;
-        RafIlaci.SatisModunuKapat();
-        if (kararPaneli != null) kararPaneli.SetActive(false);
-        if (kimlikKarsilastirmaManager != null) kimlikKarsilastirmaManager.EkraniSifirla();
-
-        musteriSahnede = true;
-        MusteriSenaryosu aktifSenaryo = AktifSenaryoyuGetir();
-
-        if (customerSprite != null)
-        {
-            if (aktifSenaryo != null && aktifSenaryo.musteriGorseli != null)
-            {
-                SpriteRenderer sr = customerSprite.GetComponent<SpriteRenderer>();
-                if (sr != null) sr.sprite = aktifSenaryo.musteriGorseli;
-
-                Image uiImg = customerSprite.GetComponent<Image>();
-                if (uiImg != null) uiImg.sprite = aktifSenaryo.musteriGorseli;
-            }
-            customerSprite.SetActive(true);
-        }
-
-        DialogueNode baslangicNode = (aktifSenaryo != null && aktifSenaryo.ilkDiyalog != null)
-            ? aktifSenaryo.ilkDiyalog
-            : ilkDiyalogDosyasi;
-
-        if (dialogueManager != null && baslangicNode != null)
-        {
-            dialogueManager.StartDialogue(baslangicNode);
-        }
-        
-    }*/
     public void MusteriyiCagir()
     {
         EvraklariTemizle();
@@ -813,7 +780,7 @@ public class CustomerManager : MonoBehaviour
             ? aktifSenaryo.ilkDiyalog
             : ilkDiyalogDosyasi;
 
-        if (customerSprite != null)
+        /*if (customerSprite != null)
         {
             if (aktifSenaryo != null && aktifSenaryo.musteriGorseli != null)
             {
@@ -840,8 +807,52 @@ public class CustomerManager : MonoBehaviour
             {
                 dialogueManager.StartDialogue(baslangicNode);
             }
+        }*/
+        if (customerSprite != null)
+        {
+            // Once Animator varsa kontrol et: Sadece bu musterinin ozelAnimator'u varsa aktif et
+            Animator animController = customerSprite.GetComponent<Animator>();
+            if (animController != null)
+            {
+                if (aktifSenaryo != null && aktifSenaryo.ozelAnimator != null)
+                {
+                    animController.runtimeAnimatorController = aktifSenaryo.ozelAnimator;
+                    animController.enabled = true;
+                }
+                else
+                {
+                    animController.runtimeAnimatorController = null;
+                    animController.enabled = false;
+                }
+            }
+
+            if (aktifSenaryo != null && aktifSenaryo.musteriGorseli != null)
+            {
+                SpriteRenderer sr = customerSprite.GetComponent<SpriteRenderer>();
+                if (sr != null) sr.sprite = aktifSenaryo.musteriGorseli;
+
+                Image uiImg = customerSprite.GetComponent<Image>();
+                if (uiImg != null) uiImg.sprite = aktifSenaryo.musteriGorseli;
+            }
+
+            customerSprite.SetActive(true);
+
+            CustomerAnimasyon anim = customerSprite.GetComponent<CustomerAnimasyon>();
+            if (anim != null)
+            {
+                anim.GelisAnimasyonunuBaslat(() =>
+                {
+                    if (dialogueManager != null && baslangicNode != null)
+                        dialogueManager.StartDialogue(baslangicNode);
+                });
+            }
+            else if (dialogueManager != null && baslangicNode != null)
+            {
+                dialogueManager.StartDialogue(baslangicNode);
+            }
         }
     }
+    
 
     private MusteriSenaryosu AktifSenaryoyuGetir()
     {

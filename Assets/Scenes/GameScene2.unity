@@ -1616,11 +1616,11 @@ MonoBehaviour:
   - kimlikNo: 98237498023
     adSoyad: Ahmet Something
     dogumTarihi: xxx
-    foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+    foto: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
   - kimlikNo: 98734598345
     adSoyad: Kaan Something
     dogumTarihi: xxx
-    foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+    foto: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -12803,6 +12803,7 @@ GameObject:
   - component: {fileID: 1248368617}
   - component: {fileID: 1248368616}
   - component: {fileID: 1248368618}
+  - component: {fileID: 1248368619}
   m_Layer: 0
   m_Name: Customer
   m_TagString: Untagged
@@ -12859,7 +12860,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
+  m_Sprite: {fileID: -5772852654884887336, guid: 85231ba729c6340dab572ec94cf3d923, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12878,8 +12879,8 @@ Transform:
   m_GameObject: {fileID: 1248368613}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.6281, y: 2.6761, z: 0}
-  m_LocalScale: {x: 0.74383426, y: 0.575789, z: 1}
+  m_LocalPosition: {x: -5.61, y: 2.86, z: 0}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -12918,8 +12919,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.03162154, y: 0.086085744}
-  m_Size: {x: 2.279453, y: 9.333637}
+  m_Offset: {x: 0.025970891, y: 0.033603303}
+  m_Size: {x: 2.6375313, y: 8.601584}
   m_Direction: 0
 --- !u!114 &1248368617
 MonoBehaviour:
@@ -12953,6 +12954,29 @@ MonoBehaviour:
   siluetRengi: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   idleNefesHizi: 3
   idleEsnemeMiktari: 0.02
+  ozelHareketAraligi: 6
+--- !u!95 &1248368619
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248368613}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a3d4c23bc579f4a748cd8b4635d73c12, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1258388927
 GameObject:
   m_ObjectHideFlags: 0
@@ -13166,6 +13190,7 @@ MonoBehaviour:
   - musteriNotu: customer1_sell
     satisYapilabilirMi: 1
     musteriGorseli: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
+    ozelAnimator: {fileID: 0}
     kimlikVerisi:
       kimlikNo: 62393907183
       adSoyad: Sule Ozdemir
@@ -13176,34 +13201,37 @@ MonoBehaviour:
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer2_dontSell
     satisYapilabilirMi: 0
-    musteriGorseli: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+    musteriGorseli: {fileID: -4411163218829930891, guid: db5b3731ab5c04fd199e244bf9618fee, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: a3d4c23bc579f4a748cd8b4635d73c12, type: 2}
     kimlikVerisi:
       kimlikNo: 98326045346
       adSoyad: Zeynep Sari
       dogumTarihi: xxx
-      foto: {fileID: 1032039262693989627, guid: dc8bc8a8e44364fbdb5548b353c5c79d, type: 3}
+      foto: {fileID: -4411163218829930891, guid: db5b3731ab5c04fd199e244bf9618fee, type: 3}
     receteKodu: hrM7v3
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer3_dontSell
     satisYapilabilirMi: 0
-    musteriGorseli: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+    musteriGorseli: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
+    ozelAnimator: {fileID: 0}
     kimlikVerisi:
       kimlikNo: 98237498023
       adSoyad: Ahmet Something
       dogumTarihi: xxxx
-      foto: {fileID: 2269904117286576182, guid: 667ecd75e929546d38bd5fd094bc7ff9, type: 3}
+      foto: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
     receteKodu: h34Il9
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer4_sell
     satisYapilabilirMi: 1
-    musteriGorseli: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+    musteriGorseli: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
+    ozelAnimator: {fileID: 0}
     kimlikVerisi:
       kimlikNo: 98734598345
       adSoyad: Kaan Something
       dogumTarihi: xxx
-      foto: {fileID: -1988972787485932318, guid: 88cf925ca67604980aa1b3bee9a68da1, type: 3}
+      foto: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
     receteKodu: pLmc5G
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}

@@ -17,6 +17,11 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
     public float idleNefesHizi = 4.5f;        // Nefes alma / esneme hizi
     public float idleEsnemeMiktari = 0.04f;   // Boyut degisim orani
 
+    [Header("Ozel Karakter Animasyonu (El Kaldirma vb.)")]
+    public float ozelHareketAraligi = 4.0f; // Kac saniyede bir hareketi tekrarlasin
+    private float hareketSayaci = 0f;
+    private Animator karakterAnimator;
+
     private Vector3 hedefLocalPos;
     private Vector3 orijinalScale;
     private SpriteRenderer spriteRenderer;
@@ -41,6 +46,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         spriteRenderer = GetComponent<SpriteRenderer>();
         uiImage = GetComponent<Image>();
         baslangicKaydedildi = true;
+        karakterAnimator = GetComponent<Animator>();
     }
 
     public void GelisAnimasyonunuBaslat(Action varisTamamlandi = null)
@@ -98,6 +104,24 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
     private void Update()
     {
         if (yuruyorMu) return;
+
+        // Karakterin ozel Animator'u aktifse belirli araliklarla "Hareket" trigger'ini calistir
+        if (karakterAnimator != null && karakterAnimator.enabled && karakterAnimator.runtimeAnimatorController != null)
+        {
+            hareketSayaci += Time.deltaTime;
+            if (hareketSayaci >= ozelHareketAraligi)
+            {
+                hareketSayaci = 0f;
+                foreach (AnimatorControllerParameter param in karakterAnimator.parameters)
+                {
+                    if (param.name == "Hareket" && param.type == AnimatorControllerParameterType.Trigger)
+                    {
+                        karakterAnimator.SetTrigger("Hareket");
+                        break;
+                    }
+                }
+            }
+        }
 
         if (fareUzerindeMi)
         {
