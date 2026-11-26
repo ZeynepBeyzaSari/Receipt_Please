@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 61351448930062547aa1ad30256550a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 699343461737923641
+    second: Kirpi_Giris_Cikis_SpriteSheet_0
+  - first:
+      213: -7954004754129551116
+    second: Kirpi_Giris_Cikis_SpriteSheet_1
+  - first:
+      213: -2639802850385733786
+    second: Kirpi_Giris_Cikis_SpriteSheet_2
+  - first:
+      213: 8215906579417769754
+    second: Kirpi_Giris_Cikis_SpriteSheet_3
+  - first:
+      213: 4777537057831698325
+    second: Kirpi_Giris_Cikis_SpriteSheet_4
+  - first:
+      213: 7416280886273531836
+    second: Kirpi_Giris_Cikis_SpriteSheet_5
+  - first:
+      213: -5905558985473827123
+    second: Kirpi_Giris_Cikis_SpriteSheet_6
+  - first:
+      213: -5223527002218715894
+    second: Kirpi_Giris_Cikis_SpriteSheet_7
+  - first:
+      213: 3734832787195868804
+    second: Kirpi_Giris_Cikis_SpriteSheet_8
+  - first:
+      213: 7984922565933574457
+    second: Kirpi_Giris_Cikis_SpriteSheet_9
+  - first:
+      213: 5765810234767005002
+    second: Kirpi_Giris_Cikis_SpriteSheet_10
+  - first:
+      213: 231136325277247991
+    second: Kirpi_Giris_Cikis_SpriteSheet_11
+  - first:
+      213: -2260144488429809213
+    second: Kirpi_Giris_Cikis_SpriteSheet_12
+  - first:
+      213: -6483101709670155758
+    second: Kirpi_Giris_Cikis_SpriteSheet_13
+  - first:
+      213: 6448231602283335702
+    second: Kirpi_Giris_Cikis_SpriteSheet_14
+  - first:
+      213: -614231394834834902
+    second: Kirpi_Giris_Cikis_SpriteSheet_15
+  - first:
+      213: -4344370061940088258
+    second: Kirpi_Giris_Cikis_SpriteSheet_16
+  - first:
+      213: 169740468316026961
+    second: Kirpi_Giris_Cikis_SpriteSheet_17
+  - first:
+      213: -3087839542490949874
+    second: Kirpi_Giris_Cikis_SpriteSheet_18
+  - first:
+      213: 6487719322629197980
+    second: Kirpi_Giris_Cikis_SpriteSheet_19
+  - first:
+      213: 2853828984193339521
+    second: Kirpi_Giris_Cikis_SpriteSheet_20
+  - first:
+      213: 2229080162190631064
+    second: Kirpi_Giris_Cikis_SpriteSheet_21
+  - first:
+      213: 9011761517565309603
+    second: Kirpi_Giris_Cikis_SpriteSheet_22
+  - first:
+      213: -4661313830429249063
+    second: Kirpi_Giris_Cikis_SpriteSheet_23
+  - first:
+      213: -3591171584175076654
+    second: Kirpi_Giris_Cikis_SpriteSheet_24
+  - first:
+      213: -4343729593641835629
+    second: Kirpi_Giris_Cikis_SpriteSheet_25
+  - first:
+      213: -4152557355094643105
+    second: Kirpi_Giris_Cikis_SpriteSheet_26
+  - first:
+      213: -8027314325016798269
+    second: Kirpi_Giris_Cikis_SpriteSheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1634
+        width: 218
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93481e45c2194b900800000000000000
+      internalID: 699343461737923641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2294
+        width: 23
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0075871d2bd9190800000000000000
+      internalID: -7954004754129551116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2274
+        width: 49
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667d1b93b498d5bd0800000000000000
+      internalID: -2639802850385733786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2145
+        width: 79
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17adf51183c40270800000000000000
+      internalID: 8215906579417769754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 2146
+        width: 112
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fb25144a83d4240800000000000000
+      internalID: 4777537057831698325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2146
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf5ad44c2cebe660800000000000000
+      internalID: 7416280886273531836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 146
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce57b6446d3b0ea0800000000000000
+      internalID: -5905558985473827123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1635
+        width: 183
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05a71eeddd4287b0800000000000000
+      internalID: -5223527002218715894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1633
+        width: 251
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486ba48c1aac4d330800000000000000
+      internalID: 3734832787195868804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1634
+        width: 281
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939a87d84c420de60800000000000000
+      internalID: 7984922565933574457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1635
+        width: 307
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4559952cd5440050800000000000000
+      internalID: 5765810234767005002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 1635
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9e6d26349253300800000000000000
+      internalID: 231136325277247991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1122
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c19512009a52a0e0800000000000000
+      internalID: -2260144488429809213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1121
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21af16018556706a0800000000000000
+      internalID: -6483101709670155758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 1121
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610db836a78bc7950800000000000000
+      internalID: 6448231602283335702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1122
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a1afcfccfc977f0800000000000000
+      internalID: -614231394834834902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 1123
+        width: 312
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3228353272b5b3c0800000000000000
+      internalID: -4344370061940088258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1123
+        width: 307
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1583cfd7e0a0b5200800000000000000
+      internalID: 169740468316026961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1122
+        width: 281
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e071c62db4ac525d0800000000000000
+      internalID: -3087839542490949874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 609
+        width: 250
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9050cbb952090a50800000000000000
+      internalID: 6487719322629197980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 266
+        width: 218
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180de844756da9720800000000000000
+      internalID: 2853828984193339521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 611
+        width: 183
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8902e3be8984fee10800000000000000
+      internalID: 2229080162190631064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 611
+        width: 147
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2f3079a55301d70800000000000000
+      internalID: 9011761517565309603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 610
+        width: 112
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d136a694cfaf4fb0800000000000000
+      internalID: -4661313830429249063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 609
+        width: 79
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da84c59878992ec0800000000000000
+      internalID: -3591171584175076654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 738
+        width: 49
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39360aad2f8f7b3c0800000000000000
+      internalID: -4343729593641835629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 610
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee52436172f56c0800000000000000
+      internalID: -4152557355094643105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirpi_Giris_Cikis_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 246
+        width: 22
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb18f4e620499090800000000000000
+      internalID: -8027314325016798269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kirpi_Giris_Cikis_SpriteSheet_0: 699343461737923641
+      Kirpi_Giris_Cikis_SpriteSheet_1: -7954004754129551116
+      Kirpi_Giris_Cikis_SpriteSheet_10: 5765810234767005002
+      Kirpi_Giris_Cikis_SpriteSheet_11: 231136325277247991
+      Kirpi_Giris_Cikis_SpriteSheet_12: -2260144488429809213
+      Kirpi_Giris_Cikis_SpriteSheet_13: -6483101709670155758
+      Kirpi_Giris_Cikis_SpriteSheet_14: 6448231602283335702
+      Kirpi_Giris_Cikis_SpriteSheet_15: -614231394834834902
+      Kirpi_Giris_Cikis_SpriteSheet_16: -4344370061940088258
+      Kirpi_Giris_Cikis_SpriteSheet_17: 169740468316026961
+      Kirpi_Giris_Cikis_SpriteSheet_18: -3087839542490949874
+      Kirpi_Giris_Cikis_SpriteSheet_19: 6487719322629197980
+      Kirpi_Giris_Cikis_SpriteSheet_2: -2639802850385733786
+      Kirpi_Giris_Cikis_SpriteSheet_20: 2853828984193339521
+      Kirpi_Giris_Cikis_SpriteSheet_21: 2229080162190631064
+      Kirpi_Giris_Cikis_SpriteSheet_22: 9011761517565309603
+      Kirpi_Giris_Cikis_SpriteSheet_23: -4661313830429249063
+      Kirpi_Giris_Cikis_SpriteSheet_24: -3591171584175076654
+      Kirpi_Giris_Cikis_SpriteSheet_25: -4343729593641835629
+      Kirpi_Giris_Cikis_SpriteSheet_26: -4152557355094643105
+      Kirpi_Giris_Cikis_SpriteSheet_27: -8027314325016798269
+      Kirpi_Giris_Cikis_SpriteSheet_3: 8215906579417769754
+      Kirpi_Giris_Cikis_SpriteSheet_4: 4777537057831698325
+      Kirpi_Giris_Cikis_SpriteSheet_5: 7416280886273531836
+      Kirpi_Giris_Cikis_SpriteSheet_6: -5905558985473827123
+      Kirpi_Giris_Cikis_SpriteSheet_7: -5223527002218715894
+      Kirpi_Giris_Cikis_SpriteSheet_8: 3734832787195868804
+      Kirpi_Giris_Cikis_SpriteSheet_9: 7984922565933574457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

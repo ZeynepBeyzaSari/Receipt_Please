@@ -1608,7 +1608,7 @@ MonoBehaviour:
   - kimlikNo: 62393907183
     adSoyad: Lucius Longneck
     dogumTarihi: 24.02.2005
-    foto: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
+    foto: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
   - kimlikNo: 98326045345
     adSoyad: Victor Snapper
     dogumTarihi: 06.11.2004
@@ -1620,7 +1620,7 @@ MonoBehaviour:
   - kimlikNo: 98734598345
     adSoyad: Kaan Something
     dogumTarihi: xxx
-    foto: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
+    foto: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -6411,7 +6411,7 @@ Transform:
   m_GameObject: {fileID: 600820841}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.05, y: -2.04, z: 0}
+  m_LocalPosition: {x: 1.05, y: -2.62, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13225,13 +13225,13 @@ MonoBehaviour:
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer4_sell
     satisYapilabilirMi: 1
-    musteriGorseli: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
-    ozelAnimator: {fileID: 0}
+    musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
     kimlikVerisi:
       kimlikNo: 98734598345
       adSoyad: Kaan Something
       dogumTarihi: xxx
-      foto: {fileID: 2797571404506602480, guid: 9e8f74754ca9a9843a087f53f64724c2, type: 3}
+      foto: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
     receteKodu: pLmc5G
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}

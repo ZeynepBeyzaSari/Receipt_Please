@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 9364e34ccf4835949930aba568121329
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8483202714597471230
+    second: Tavuk_Giris_Cikis_SpriteSheet_0
+  - first:
+      213: 1223467461051645977
+    second: Tavuk_Giris_Cikis_SpriteSheet_1
+  - first:
+      213: -2681149140161774696
+    second: Tavuk_Giris_Cikis_SpriteSheet_2
+  - first:
+      213: 1230061132451453473
+    second: Tavuk_Giris_Cikis_SpriteSheet_3
+  - first:
+      213: 2607014777506053779
+    second: Tavuk_Giris_Cikis_SpriteSheet_4
+  - first:
+      213: -1538158689831328153
+    second: Tavuk_Giris_Cikis_SpriteSheet_5
+  - first:
+      213: 5684451005461866498
+    second: Tavuk_Giris_Cikis_SpriteSheet_6
+  - first:
+      213: 1287842596184665211
+    second: Tavuk_Giris_Cikis_SpriteSheet_7
+  - first:
+      213: -611736360647906182
+    second: Tavuk_Giris_Cikis_SpriteSheet_8
+  - first:
+      213: -5526432374183244661
+    second: Tavuk_Giris_Cikis_SpriteSheet_9
+  - first:
+      213: 9058515673313552901
+    second: Tavuk_Giris_Cikis_SpriteSheet_10
+  - first:
+      213: 3978403804665949480
+    second: Tavuk_Giris_Cikis_SpriteSheet_11
+  - first:
+      213: 8392811998044889449
+    second: Tavuk_Giris_Cikis_SpriteSheet_12
+  - first:
+      213: -7287561539069811064
+    second: Tavuk_Giris_Cikis_SpriteSheet_13
+  - first:
+      213: -3195897948933047939
+    second: Tavuk_Giris_Cikis_SpriteSheet_14
+  - first:
+      213: -1244428056482426824
+    second: Tavuk_Giris_Cikis_SpriteSheet_15
+  - first:
+      213: -6841815847496747422
+    second: Tavuk_Giris_Cikis_SpriteSheet_16
+  - first:
+      213: 9069915213289038470
+    second: Tavuk_Giris_Cikis_SpriteSheet_17
+  - first:
+      213: -897198806435366445
+    second: Tavuk_Giris_Cikis_SpriteSheet_18
+  - first:
+      213: -8375304572396536217
+    second: Tavuk_Giris_Cikis_SpriteSheet_19
+  - first:
+      213: -2808690241401048798
+    second: Tavuk_Giris_Cikis_SpriteSheet_20
+  - first:
+      213: -7924527435415564810
+    second: Tavuk_Giris_Cikis_SpriteSheet_21
+  - first:
+      213: 2633558347201592300
+    second: Tavuk_Giris_Cikis_SpriteSheet_22
+  - first:
+      213: 8509988911873872073
+    second: Tavuk_Giris_Cikis_SpriteSheet_23
+  - first:
+      213: -3265779635581288101
+    second: Tavuk_Giris_Cikis_SpriteSheet_24
+  - first:
+      213: -1977358939132273179
+    second: Tavuk_Giris_Cikis_SpriteSheet_25
+  - first:
+      213: -777917557709262553
+    second: Tavuk_Giris_Cikis_SpriteSheet_26
+  - first:
+      213: -7717579106252173602
+    second: Tavuk_Giris_Cikis_SpriteSheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2335
+        width: 13
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cc9c6b31c954a80800000000000000
+      internalID: -8483202714597471230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 2144
+        width: 107
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9108b327c21aaf010800000000000000
+      internalID: 1223467461051645977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1632
+        width: 209
+        height: 571
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b30d6ff05aacad0800000000000000
+      internalID: -2681149140161774696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2162
+        width: 22
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a98c3351e021110800000000000000
+      internalID: 1230061132451453473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2146
+        width: 46
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e3179a02afd2420800000000000000
+      internalID: 2607014777506053779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2143
+        width: 75
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7666c6432dc57aae0800000000000000
+      internalID: -1538158689831328153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1633
+        width: 140
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208aaab621a33ee40800000000000000
+      internalID: 5684451005461866498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1633
+        width: 175
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c243894065fd110800000000000000
+      internalID: 1287842596184665211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1631
+        width: 241
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c2467650da287f0800000000000000
+      internalID: -611736360647906182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1632
+        width: 270
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cc695390b2e43b0800000000000000
+      internalID: -5526432374183244661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 1633
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aa924c20056bd70800000000000000
+      internalID: 9058515673313552901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 1633
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d2d2e8e21263730800000000000000
+      internalID: 3978403804665949480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1120
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9612a129b02497470800000000000000
+      internalID: 8392811998044889449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1119
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886e1f034616dda90800000000000000
+      internalID: -7287561539069811064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1119
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79327f7fb3e5a3d0800000000000000
+      internalID: -3195897948933047939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 1120
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830d5d0a647eabee0800000000000000
+      internalID: -1244428056482426824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 1121
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26671577cbcfc01a0800000000000000
+      internalID: -6841815847496747422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 1121
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682210ff4dfcedd70800000000000000
+      internalID: 9069915213289038470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1120
+        width: 270
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9f38960728c83f0800000000000000
+      internalID: -897198806435366445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 607
+        width: 240
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e799c9dd0f4cb80800000000000000
+      internalID: -8375304572396536217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 144
+        width: 209
+        height: 805
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2213f254b178509d0800000000000000
+      internalID: -2808690241401048798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 609
+        width: 175
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdc73f884c660290800000000000000
+      internalID: -7924527435415564810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 609
+        width: 141
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb37341d574c8420800000000000000
+      internalID: 2633558347201592300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 608
+        width: 107
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c051c6d3dd891670800000000000000
+      internalID: 8509988911873872073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 799
+        width: 13
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51097a69be9da2d0800000000000000
+      internalID: -3265779635581288101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 607
+        width: 75
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd39775820f84e0800000000000000
+      internalID: -1977358939132273179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 610
+        width: 46
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72133345a184435f0800000000000000
+      internalID: -777917557709262553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tavuk_Giris_Cikis_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 21
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edeccdd31b6a5e490800000000000000
+      internalID: -7717579106252173602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tavuk_Giris_Cikis_SpriteSheet_0: -8483202714597471230
+      Tavuk_Giris_Cikis_SpriteSheet_1: 1223467461051645977
+      Tavuk_Giris_Cikis_SpriteSheet_10: 9058515673313552901
+      Tavuk_Giris_Cikis_SpriteSheet_11: 3978403804665949480
+      Tavuk_Giris_Cikis_SpriteSheet_12: 8392811998044889449
+      Tavuk_Giris_Cikis_SpriteSheet_13: -7287561539069811064
+      Tavuk_Giris_Cikis_SpriteSheet_14: -3195897948933047939
+      Tavuk_Giris_Cikis_SpriteSheet_15: -1244428056482426824
+      Tavuk_Giris_Cikis_SpriteSheet_16: -6841815847496747422
+      Tavuk_Giris_Cikis_SpriteSheet_17: 9069915213289038470
+      Tavuk_Giris_Cikis_SpriteSheet_18: -897198806435366445
+      Tavuk_Giris_Cikis_SpriteSheet_19: -8375304572396536217
+      Tavuk_Giris_Cikis_SpriteSheet_2: -2681149140161774696
+      Tavuk_Giris_Cikis_SpriteSheet_20: -2808690241401048798
+      Tavuk_Giris_Cikis_SpriteSheet_21: -7924527435415564810
+      Tavuk_Giris_Cikis_SpriteSheet_22: 2633558347201592300
+      Tavuk_Giris_Cikis_SpriteSheet_23: 8509988911873872073
+      Tavuk_Giris_Cikis_SpriteSheet_24: -3265779635581288101
+      Tavuk_Giris_Cikis_SpriteSheet_25: -1977358939132273179
+      Tavuk_Giris_Cikis_SpriteSheet_26: -777917557709262553
+      Tavuk_Giris_Cikis_SpriteSheet_27: -7717579106252173602
+      Tavuk_Giris_Cikis_SpriteSheet_3: 1230061132451453473
+      Tavuk_Giris_Cikis_SpriteSheet_4: 2607014777506053779
+      Tavuk_Giris_Cikis_SpriteSheet_5: -1538158689831328153
+      Tavuk_Giris_Cikis_SpriteSheet_6: 5684451005461866498
+      Tavuk_Giris_Cikis_SpriteSheet_7: 1287842596184665211
+      Tavuk_Giris_Cikis_SpriteSheet_8: -611736360647906182
+      Tavuk_Giris_Cikis_SpriteSheet_9: -5526432374183244661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
