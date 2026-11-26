@@ -1616,7 +1616,7 @@ MonoBehaviour:
   - kimlikNo: 98237498023
     adSoyad: Ahmet Something
     dogumTarihi: xxx
-    foto: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
+    foto: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
   - kimlikNo: 98734598345
     adSoyad: Kaan Something
     dogumTarihi: xxx
@@ -13189,13 +13189,13 @@ MonoBehaviour:
   musteriListesi:
   - musteriNotu: customer1_sell
     satisYapilabilirMi: 1
-    musteriGorseli: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
-    ozelAnimator: {fileID: 0}
+    musteriGorseli: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: 5b73d41825d0f604f8e0c17bb939f7f2, type: 2}
     kimlikVerisi:
       kimlikNo: 62393907183
       adSoyad: Lucius Longneck
       dogumTarihi: 24.02.2005
-      foto: {fileID: 5244108446444618033, guid: 5f6d5148da7319249b04741f6286e540, type: 3}
+      foto: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
     receteKodu: Tq0nfY8
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -13213,13 +13213,13 @@ MonoBehaviour:
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer3_dontSell
     satisYapilabilirMi: 0
-    musteriGorseli: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
-    ozelAnimator: {fileID: 0}
+    musteriGorseli: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: 441733c19eca5be49bf6696f97e86a56, type: 2}
     kimlikVerisi:
       kimlikNo: 98237498023
       adSoyad: Ahmet Something
       dogumTarihi: xxxx
-      foto: {fileID: -4971611427149987965, guid: ee24dbbd3f639c243a3b027ef8eca729, type: 3}
+      foto: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
     receteKodu: h34Il9
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -21774,7 +21774,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1954388837
 RectTransform:
   m_ObjectHideFlags: 0
