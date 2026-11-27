@@ -17,5 +17,7 @@ MonoBehaviour:
   choices:
   - choiceText: Give me your ID and prescription
     nextNode: {fileID: 11400000, guid: 5a6eee0d005ba4eb8854464d4da95ba2, type: 2}
+    musteriyiGonder: 0
   - choiceText: The system does'nt work right now. Come back later.
     nextNode: {fileID: 0}
+    musteriyiGonder: 1

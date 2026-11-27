@@ -942,6 +942,10 @@ public class CustomerManager : MonoBehaviour
 
         StartCoroutine(MusteriyiGonderVeSiradakineGec());
     }
+    public void MusteriyiReddetVeGonder()
+    {
+        SatmaSecildi();
+    }
 
     public void SatButonunaBasildi()
     {
@@ -1046,7 +1050,7 @@ public class CustomerManager : MonoBehaviour
         if (txtSatButonu != null) txtSatButonu.text = metin;
     }
 
-    private IEnumerator MusteriyiGonderVeSiradakineGec()
+    /*private IEnumerator MusteriyiGonderVeSiradakineGec()
     {
         musteriSahnede = false;
         EvraklariTemizle();
@@ -1054,6 +1058,35 @@ public class CustomerManager : MonoBehaviour
         if (dialogueManager != null) dialogueManager.EndDialogue();
         if (customerSprite != null) customerSprite.SetActive(false);
         if (kimlikKarsilastirmaManager != null) kimlikKarsilastirmaManager.EkraniSifirla();
+
+        aktifMusteriIndex++;
+
+        yield return new WaitForSeconds(sonrakiMusteriBeklemeSuresi);
+
+        if (musteriListesi != null && aktifMusteriIndex < musteriListesi.Count)
+        {
+            SiradakiMusteriyiCagir();
+        }
+    }*/
+    private IEnumerator MusteriyiGonderVeSiradakineGec()
+    {
+        musteriSahnede = false;
+        EvraklariTemizle();
+
+        if (dialogueManager != null) dialogueManager.EndDialogue();
+        if (kimlikKarsilastirmaManager != null) kimlikKarsilastirmaManager.EkraniSifirla();
+
+        if (customerSprite != null && customerSprite.activeSelf)
+        {
+            CustomerAnimasyon anim = customerSprite.GetComponent<CustomerAnimasyon>();
+            if (anim != null)
+            {
+                bool gidisTamamlandi = false;
+                anim.GidisAnimasyonunuBaslat(() => gidisTamamlandi = true);
+                yield return new WaitUntil(() => gidisTamamlandi);
+            }
+            customerSprite.SetActive(false);
+        }
 
         aktifMusteriIndex++;
 

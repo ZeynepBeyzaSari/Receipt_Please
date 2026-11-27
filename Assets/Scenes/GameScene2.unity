@@ -1608,19 +1608,23 @@ MonoBehaviour:
   - kimlikNo: 62393907183
     adSoyad: Lucius Longneck
     dogumTarihi: 24.02.2005
-    foto: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
+    foto: {fileID: 678313006168677189, guid: ba4a5332b0bc0409e86774eaa1eec045, type: 3}
   - kimlikNo: 98326045345
     adSoyad: Victor Snapper
     dogumTarihi: 06.11.2004
-    foto: {fileID: -3518492531176228232, guid: 23f97ea43d1384f6aa1fd501576539bd, type: 3}
+    foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
   - kimlikNo: 98237498023
-    adSoyad: Ahmet Something
-    dogumTarihi: xxx
-    foto: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
+    adSoyad: Jeff Bull
+    dogumTarihi: 23.09.1999
+    foto: {fileID: -4158388484731640974, guid: 3b9906e0d5d75418687e60f43b1c4e9d, type: 3}
   - kimlikNo: 98734598345
-    adSoyad: Kaan Something
-    dogumTarihi: xxx
-    foto: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+    adSoyad: Britney Chick
+    dogumTarihi: 09.05.1991
+    foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+  - kimlikNo: 84023680367
+    adSoyad: Pedro Pascal
+    dogumTarihi: 21.05.2002
+    foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -13016,7 +13020,7 @@ Transform:
   m_GameObject: {fileID: 1248368613}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.61, y: 2.86, z: 0}
+  m_LocalPosition: {x: -5.61, y: 2.46, z: 0}
   m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13085,6 +13089,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerAnimasyon
   gelisSuresi: 1.5
+  gidisSuresi: 0.9
   baslangicXOfset: -3.5
   adimSayisi: 4
   ziplamaYuksekligi: 0.15
@@ -13309,6 +13314,7 @@ MonoBehaviour:
   - {fileID: 860469951}
   - {fileID: 1979759669}
   yazmaHizi: 0.04
+  otomatikKapanmaSuresi: 1.5
   harfSesi: {fileID: 0}
   customerAnimasyon: {fileID: 1248368618}
   sadeceYaziAkarkenKonus: 1
@@ -13334,7 +13340,7 @@ MonoBehaviour:
       kimlikNo: 62393907183
       adSoyad: Lucius Longneck
       dogumTarihi: 24.02.2005
-      foto: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
+      foto: {fileID: 678313006168677189, guid: ba4a5332b0bc0409e86774eaa1eec045, type: 3}
     receteKodu: Tq0nfY8
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -13346,7 +13352,7 @@ MonoBehaviour:
       kimlikNo: 98326045345
       adSoyad: Victor Snapper
       dogumTarihi: 06.11.2004
-      foto: {fileID: -3518492531176228232, guid: 23f97ea43d1384f6aa1fd501576539bd, type: 3}
+      foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
     receteKodu: hrM7v3
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -13356,9 +13362,9 @@ MonoBehaviour:
     ozelAnimator: {fileID: 9100000, guid: 441733c19eca5be49bf6696f97e86a56, type: 2}
     kimlikVerisi:
       kimlikNo: 98237498023
-      adSoyad: Ahmet Something
-      dogumTarihi: xxxx
-      foto: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
+      adSoyad: Jeff Bull
+      dogumTarihi: 22.09.1999
+      foto: {fileID: -4158388484731640974, guid: 3b9906e0d5d75418687e60f43b1c4e9d, type: 3}
     receteKodu: h34Il9
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
@@ -13368,10 +13374,22 @@ MonoBehaviour:
     ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
     kimlikVerisi:
       kimlikNo: 98734598345
-      adSoyad: Kaan Something
-      dogumTarihi: xxx
-      foto: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+      adSoyad: Britney Chick
+      dogumTarihi: 09.05.1991
+      foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
     receteKodu: pLmc5G
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer5_sell
+    satisYapilabilirMi: 1
+    musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: 487b6f8449024424fb8de4873154efb8, type: 2}
+    kimlikVerisi:
+      kimlikNo: 84023680367
+      adSoyad: Pedro Pascal
+      dogumTarihi: 21.05.2002
+      foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
+    receteKodu: MuVWL9t
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   sonrakiMusteriBeklemeSuresi: 1.5
@@ -22107,10 +22125,12 @@ MonoBehaviour:
       ilacGorseli: {fileID: -388584391562521530, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
     - ilacAdi: ilac2
       ilacGorseli: {fileID: 4059320866468594623, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-  - receteNo: 104
+  - receteNo: MuVWL9t
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
-    gerekliIlaclar: []
+    gerekliIlaclar:
+    - ilacAdi: ilac3
+      ilacGorseli: {fileID: -2462277012453735827, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
 --- !u!224 &1975746405 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
