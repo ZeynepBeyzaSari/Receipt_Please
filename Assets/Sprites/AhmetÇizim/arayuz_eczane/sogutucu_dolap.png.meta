@@ -109,12 +109,12 @@ TextureImporter:
       name: sogutucu_dolap_0
       rect:
         serializedVersion: 2
-        x: 22
-        y: 103
-        width: 75
-        height: 66
+        x: 25
+        y: 105
+        width: 70
+        height: 62
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -131,12 +131,12 @@ TextureImporter:
       name: sogutucu_dolap_1
       rect:
         serializedVersion: 2
-        x: 117
-        y: 103
-        width: 76
-        height: 66
+        x: 118
+        y: 104
+        width: 74
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +153,12 @@ TextureImporter:
       name: sogutucu_dolap_2
       rect:
         serializedVersion: 2
-        x: 209
-        y: 102
-        width: 77
-        height: 67
+        x: 211
+        y: 104
+        width: 74
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -175,7 +175,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0afeeb551af8c45cba257266d61b5078
     internalID: 0
     vertices: []
     indices: 
