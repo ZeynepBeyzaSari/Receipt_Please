@@ -23,6 +23,7 @@ public class TimeManager : MonoBehaviour
     public int mevcutGun = 1;
     public TMP_Text calenderText;
     public CustomerManager customerManager;
+    public TabController tabController;
 
     void Start()
     {
@@ -111,7 +112,21 @@ public class TimeManager : MonoBehaviour
         {
             calenderText.text = mevcutGun.ToString();
         }
+        if (gunBittiPanel != null)
+        {
+            gunBittiPanel.SetActive(false);
+        }
 
+        if (calenderText != null)
+        {
+            calenderText.text = mevcutGun.ToString();
+        }
+
+        // <-- 2. BUNU EKLEYÝN (Her gün baþýnda kilitleri günceller)
+        if (tabController != null)
+        {
+            tabController.KilitDurumunuGuncelle(mevcutGun);
+        }
         SaatiGuncelle();
     }
 }
