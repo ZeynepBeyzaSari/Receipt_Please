@@ -1622,9 +1622,17 @@ MonoBehaviour:
     dogumTarihi: 09.05.1991
     foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
   - kimlikNo: 84023680367
-    adSoyad: Pedro Pascal
+    adSoyad: Pietro Pascal
     dogumTarihi: 21.05.2002
     foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
+  - kimlikNo: 74037639850
+    adSoyad: Joshua Wall
+    dogumTarihi: 18.06.2001
+    foto: {fileID: -4075159307643510884, guid: e8eea7d1a02b2443e8fc866d7ea2d599, type: 3}
+  - kimlikNo: 58943806439
+    adSoyad: John Spikes
+    dogumTarihi: 08.09.1994
+    foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -13022,7 +13030,7 @@ Transform:
   m_GameObject: {fileID: 1248368613}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.61, y: 2.46, z: 0}
+  m_LocalPosition: {x: -5.61, y: 2.14, z: 0}
   m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13109,7 +13117,7 @@ Animator:
   m_GameObject: {fileID: 1248368613}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: a3d4c23bc579f4a748cd8b4635d73c12, type: 2}
+  m_Controller: {fileID: 9100000, guid: 26182ac75d1654222810b908d4f8d75f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -13384,14 +13392,38 @@ MonoBehaviour:
     soruDiyalogu: {fileID: 0}
   - musteriNotu: customer5_sell
     satisYapilabilirMi: 1
-    musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+    musteriGorseli: {fileID: -2445020540104095794, guid: 2eec8398c6797473bbf281f86b56a49e, type: 3}
     ozelAnimator: {fileID: 9100000, guid: 487b6f8449024424fb8de4873154efb8, type: 2}
     kimlikVerisi:
       kimlikNo: 84023680367
-      adSoyad: Pedro Pascal
+      adSoyad: Pietro Pascal
       dogumTarihi: 21.05.2002
       foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
     receteKodu: MuVWL9t
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer6_dontSell
+    satisYapilabilirMi: 0
+    musteriGorseli: {fileID: 6313223830732822270, guid: a477b51269f244e3486c92cdf72b14e1, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: c9bc5a8c4910449d5814cbe5f3c56de7, type: 2}
+    kimlikVerisi:
+      kimlikNo: 74037639350
+      adSoyad: Joshua Wall
+      dogumTarihi: 18.06.2001
+      foto: {fileID: -4075159307643510884, guid: e8eea7d1a02b2443e8fc866d7ea2d599, type: 3}
+    receteKodu: LuE4vK
+    ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+    soruDiyalogu: {fileID: 0}
+  - musteriNotu: customer7_Sell
+    satisYapilabilirMi: 1
+    musteriGorseli: {fileID: 3335458896501562015, guid: 8e421e0fe3a17483f89526e4b5fbcea2, type: 3}
+    ozelAnimator: {fileID: 9100000, guid: 1e5034c1ace7e43198288e718b9a3916, type: 2}
+    kimlikVerisi:
+      kimlikNo: 58943806439
+      adSoyad: John Spikes
+      dogumTarihi: 08.09.1994
+      foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
+    receteKodu: OAr68vM
     ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
     soruDiyalogu: {fileID: 0}
   sonrakiMusteriBeklemeSuresi: 1.5
@@ -13439,7 +13471,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParaVeIlacManager
   mevcutPara: 100
-  yanlisSatisCezasi: 30
+  yanlisSatisCezasi: 50
   txtMevcutPara: {fileID: 1658579626}
   txtParaDegisimBildirimi: {fileID: 459775617}
   ilacFiyatListesi:
@@ -20682,6 +20714,7 @@ MonoBehaviour:
   mevcutGun: 1
   calenderText: {fileID: 736789318}
   customerManager: {fileID: 1267349478}
+  tabController: {fileID: 0}
 --- !u!1 &1848177368
 GameObject:
   m_ObjectHideFlags: 0
@@ -22207,6 +22240,24 @@ MonoBehaviour:
     gerekliIlaclar:
     - ilacAdi: ilac3
       ilacGorseli: {fileID: -2462277012453735827, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+  - receteNo: LuE4vK
+    doktorAdi: 'Doktor ismi:'
+    hastaBelirtileri: 'Belirtiler:'
+    gerekliIlaclar:
+    - ilacAdi: ilac5
+      ilacGorseli: {fileID: 2852589003348681495, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac1
+      ilacGorseli: {fileID: -4582976735730719813, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac4
+      ilacGorseli: {fileID: -388584391562521530, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+  - receteNo: OAr68vM
+    doktorAdi: 'Doktor ismi:'
+    hastaBelirtileri: 'Belirtiler:'
+    gerekliIlaclar:
+    - ilacAdi: kahve
+      ilacGorseli: {fileID: 1224546082371320425, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac4
+      ilacGorseli: {fileID: -388584391562521530, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
 --- !u!224 &1975746405 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
@@ -24001,6 +24052,9 @@ MonoBehaviour:
   pageKimlik: {fileID: 129837641}
   pageIzin: {fileID: 1617820750}
   pageImza: {fileID: 391859497}
+  timeManager: {fileID: 0}
+  kilitIzin: {fileID: 0}
+  kilitImza: {fileID: 0}
 --- !u!1 &2142682154
 GameObject:
   m_ObjectHideFlags: 0
