@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 2eec8398c6797473bbf281f86b56a49e
+guid: 16d40c6bd4da84855af90aafca87d0ab
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2445020540104095794
-    second: Bukalemun_Foto 1_0
+      213: -6895263489626433608
+    second: Timsah_Foto_0
+  - first:
+      213: 7195198322382846519
+    second: Timsah_Foto_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +54,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 45
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -100,13 +103,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Bukalemun_Foto 1_0
+      name: Timsah_Foto_0
       rect:
         serializedVersion: 2
-        x: 21
-        y: 79
-        width: 264
-        height: 404
+        x: 19
+        y: 100
+        width: 460
+        height: 406
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +118,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ec7cf86e5ca811ed0800000000000000
-      internalID: -2445020540104095794
+      spriteID: 8b7981c836a1f40a0800000000000000
+      internalID: -6895263489626433608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Timsah_Foto_1
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 42
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73abd1e90ca7ad360800000000000000
+      internalID: 7195198322382846519
       vertices: []
       indices: 
       edges: []
@@ -125,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 616f22a9fd90342b0b4314b7b672e794
+    spriteID: 62a4691dbaa2a44c480b2c0bc88cf8e9
     internalID: 0
     vertices: []
     indices: 
@@ -133,9 +158,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Bukalemun_Foto 1_0: -2445020540104095794
+      Timsah_Foto_0: -6895263489626433608
+      Timsah_Foto_1: 7195198322382846519
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
