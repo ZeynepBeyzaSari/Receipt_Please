@@ -15591,7 +15591,7 @@ MonoBehaviour:
   - {fileID: 860469951}
   - {fileID: 1979759669}
   yazmaHizi: 0.04
-  otomatikKapanmaSuresi: 1.5
+  otomatikKapanmaSuresi: 1
   harfSesi: {fileID: 0}
   customerAnimasyon: {fileID: 1248368618}
   sadeceYaziAkarkenKonus: 1
