@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
+  m_Name: ZurafaFirst
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  npcText: Hello... Can my voice reach down there? I'm here to pick up Calcium &
+    D3 Supplements for my neck.
+  actionTrigger: 
+  choices:
+  - choiceText: Give me your ID.
+    nextNode: {fileID: 11400000, guid: 45fd6c528db50a84ab983b1ff0120aff, type: 2}
+    musteriyiGonder: 0
+  - choiceText: 'System is down, come back tomorrow. '
+    nextNode: {fileID: 11400000, guid: 407eaabec99580c49909bb23b37729be, type: 2}
+    musteriyiGonder: 1
