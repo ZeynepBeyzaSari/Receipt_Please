@@ -11,7 +11,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - UI2
   - 
   - 
   - 
@@ -55,6 +55,9 @@ TagManager:
     locked: 0
   - name: Esyalar
     uniqueID: 622465041
+    locked: 0
+  - name: UI2
+    uniqueID: 319287567
     locked: 0
   m_RenderingLayers:
   - Default

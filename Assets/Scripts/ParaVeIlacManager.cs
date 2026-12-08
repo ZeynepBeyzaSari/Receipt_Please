@@ -226,20 +226,20 @@ public class ParaVeIlacManager : MonoBehaviour
     {
         mevcutPara += miktar;
         ParaArayuzunuGuncelle();
-        BildirimGoster("+" + miktar + " TL", new Color(0.1f, 0.75f, 0.2f));
+        BildirimGoster("+" + miktar + " ", new Color(0.1f, 0.75f, 0.2f));
     }
 
     public void CezaUygula()
     {
         mevcutPara -= yanlisSatisCezasi;
         ParaArayuzunuGuncelle();
-        BildirimGoster("-" + yanlisSatisCezasi + " TL (Ceza!)", Color.red);
+        BildirimGoster("-" + yanlisSatisCezasi + " (Ceza!)", Color.red);
     }
 
     private void ParaArayuzunuGuncelle()
     {
         if (txtMevcutPara != null)
-            txtMevcutPara.text = mevcutPara + " TL";
+            txtMevcutPara.text = mevcutPara + " ";
     }
 
     private void BildirimGoster(string mesaj, Color renk)

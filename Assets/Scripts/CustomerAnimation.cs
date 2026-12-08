@@ -7,8 +7,9 @@ using UnityEngine.EventSystems;
 
 public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 {
-    [Header("Gelis (Yurume) Animasyonu")]
+    [Header("Gelis ve Gidis (Yurume) Animasyonu")]
     public float gelisSuresi = 0.9f;
+    public float gidisSuresi = 0.9f;
     public float baslangicXOfset = -3.5f;
     public int adimSayisi = 4;
     public float ziplamaYuksekligi = 0.15f;
@@ -19,7 +20,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
     public float idleEsnemeMiktari = 0.04f;
 
     [Header("Ozel Karakter Animasyonlari (Coklu Hareket)")]
-    public float ozelHareketAraligi = 3.0f; // Kac saniyede bir rastgele hareket tetiklensin
+    public float ozelHareketAraligi = 3.0f;
 
     private Vector3 hedefLocalPos;
     private Vector3 orijinalScale;
@@ -27,7 +28,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
     private Image uiImage;
     private Animator karakterAnimator;
 
-    private Coroutine aktifGelisCoroutine;
+    private Coroutine aktifHareketCoroutine;
     private bool yuruyorMu = false;
     private bool fareUzerindeMi = false;
     private bool konusuyorMu = false;
@@ -57,10 +58,23 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         hareketSayaci = 0f;
         KonusmaDurumunuAyarla(false);
 
-        if (aktifGelisCoroutine != null)
-            StopCoroutine(aktifGelisCoroutine);
+        if (aktifHareketCoroutine != null)
+            StopCoroutine(aktifHareketCoroutine);
 
-        aktifGelisCoroutine = StartCoroutine(YurumeSureci(varisTamamlandi));
+        aktifHareketCoroutine = StartCoroutine(YurumeSureci(varisTamamlandi));
+    }
+
+    public void GidisAnimasyonunuBaslat(Action gidisTamamlandi = null)
+    {
+        BaslangicDegerleriniKaydet();
+        hareketSayaci = 0f;
+        fareUzerindeMi = false;
+        KonusmaDurumunuAyarla(false);
+
+        if (aktifHareketCoroutine != null)
+            StopCoroutine(aktifHareketCoroutine);
+
+        aktifHareketCoroutine = StartCoroutine(GidisSureci(gidisTamamlandi));
     }
 
     public void KonusmaDurumunuAyarla(bool durum)
@@ -78,7 +92,6 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
                 }
                 else if (durum && param.type == AnimatorControllerParameterType.Trigger)
                 {
-                    // Konusma baslarken bekleyen jest tetikleyicilerini temizle
                     karakterAnimator.ResetTrigger(param.name);
                 }
             }
@@ -90,7 +103,6 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         if (karakterAnimator == null || !karakterAnimator.enabled || karakterAnimator.runtimeAnimatorController == null)
             return;
 
-        // Animator icindeki tum Trigger parametrelerini (Hareket1, Hareket2, vb.) topla
         List<string> mevcutTriggerlar = new List<string>();
         foreach (AnimatorControllerParameter param in karakterAnimator.parameters)
         {
@@ -144,11 +156,47 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         varisTamamlandi?.Invoke();
     }
 
+    private IEnumerator GidisSureci(Action gidisTamamlandi)
+    {
+        yuruyorMu = true;
+        transform.localScale = orijinalScale;
+
+        Vector3 baslangicPos = hedefLocalPos;
+        Vector3 bitisPos = hedefLocalPos + new Vector3(baslangicXOfset, 0f, 0f);
+        RengiAyarla(Color.white);
+
+        float gecenSure = 0f;
+
+        while (gecenSure < gidisSuresi)
+        {
+            gecenSure += Time.deltaTime;
+            float t = Mathf.Clamp01(gecenSure / gidisSuresi);
+
+            float yatayIlerleme = Mathf.SmoothStep(0f, 1f, t);
+            float mevcutX = Mathf.Lerp(baslangicPos.x, bitisPos.x, yatayIlerleme);
+
+            float dikeySekme = Mathf.Abs(Mathf.Sin(t * Mathf.PI * adimSayisi)) * ziplamaYuksekligi;
+            float mevcutY = hedefLocalPos.y + dikeySekme;
+
+            transform.localPosition = new Vector3(mevcutX, mevcutY, hedefLocalPos.z);
+
+            Color anlikRenk = Color.Lerp(Color.white, siluetRengi, yatayIlerleme);
+            RengiAyarla(anlikRenk);
+
+            yield return null;
+        }
+
+        transform.localPosition = bitisPos;
+        RengiAyarla(siluetRengi);
+        yuruyorMu = false;
+
+        gidisTamamlandi?.Invoke();
+    }
+
     private void Update()
     {
         if (yuruyorMu) return;
 
-        // Musteri konusmuyorken belirlenen araliklarla rastgele bir ozel hareket oynat
         if (!konusuyorMu && karakterAnimator != null && karakterAnimator.enabled && karakterAnimator.runtimeAnimatorController != null)
         {
             hareketSayaci += Time.deltaTime;
@@ -159,7 +207,6 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
             }
         }
 
-        // Fare uzerindeyken nefes alma (idle) efekti
         if (fareUzerindeMi)
         {
             float dalga = Mathf.Sin(Time.time * idleNefesHizi) * idleEsnemeMiktari;
@@ -292,9 +339,25 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
                 {
                     karakterAnimator.SetBool("Konusuyor", durum);
                 }
-                else if (durum && param.type == AnimatorControllerParameterType.Trigger)
+            }
+        }
+    }
+
+    // Soru soruldugunda Animator icindeki ozel trigger'i (Orn: "RenkDegistir") tetikler
+    public void OzelAnimasyonTetikle(string triggerAdi)
+    {
+        BaslangicDegerleriniKaydet();
+        if (string.IsNullOrEmpty(triggerAdi)) return;
+
+        if (karakterAnimator != null && karakterAnimator.enabled && karakterAnimator.runtimeAnimatorController != null)
+        {
+            foreach (AnimatorControllerParameter param in karakterAnimator.parameters)
+            {
+                if (param.name.Equals(triggerAdi.Trim(), StringComparison.OrdinalIgnoreCase) &&
+                    param.type == AnimatorControllerParameterType.Trigger)
                 {
-                    karakterAnimator.ResetTrigger(param.name);
+                    karakterAnimator.SetTrigger(param.name);
+                    break;
                 }
             }
         }
@@ -305,10 +368,12 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         if (karakterAnimator == null || !karakterAnimator.enabled || karakterAnimator.runtimeAnimatorController == null)
             return;
 
+        // Sadece "Hareket" ile baslayan rastgele jestleri sec (Soru trigger'larini karistirma)
         List<string> mevcutTriggerlar = new List<string>();
         foreach (AnimatorControllerParameter param in karakterAnimator.parameters)
         {
-            if (param.type == AnimatorControllerParameterType.Trigger)
+            if (param.type == AnimatorControllerParameterType.Trigger &&
+                param.name.StartsWith("Hareket", StringComparison.OrdinalIgnoreCase))
             {
                 mevcutTriggerlar.Add(param.name);
             }
