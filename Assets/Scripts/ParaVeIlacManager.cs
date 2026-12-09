@@ -260,4 +260,52 @@ public class ParaVeIlacManager : MonoBehaviour
 
         txtParaDegisimBildirimi.gameObject.SetActive(false);
     }
+
+    public List<IlacStokKaydi> TumIlacStoklariniGetir()
+    {
+        List<IlacStokKaydi> liste = new List<IlacStokKaydi>();
+
+        foreach (IlacFiyatBilgisi bilgi in ilacFiyatListesi)
+        {
+            RafIlaci raf = RafBul(bilgi.ilacAdi);
+            int guncelStok = raf != null ? raf.stok : 0;
+
+            liste.Add(new IlacStokKaydi
+            {
+                ilacAdi = bilgi.ilacAdi,
+                stok = guncelStok,
+                acikMi = bilgi.acikMi
+            });
+        }
+
+        return liste;
+    }
+
+    public void KayitliVerileriYukle(int kayitliPara, int kayitliGun, List<IlacStokKaydi> kayitliStoklar)
+    {
+        mevcutPara = kayitliPara;
+        ParaArayuzunuGuncelle();
+
+        if (kayitliStoklar != null)
+        {
+            foreach (IlacStokKaydi kayit in kayitliStoklar)
+            {
+                IlacFiyatBilgisi bilgi = KayitBul(kayit.ilacAdi);
+                if (bilgi != null)
+                {
+                    bilgi.acikMi = kayit.acikMi;
+                }
+
+                RafIlaci raf = RafBul(kayit.ilacAdi);
+                if (raf != null)
+                {
+                    raf.stok = kayit.stok;
+                    raf.gameObject.SetActive(kayit.acikMi);
+                    if (kayit.acikMi) raf.GorseliGuncelle();
+                }
+            }
+        }
+
+        GunBaslangicKilitleriniGuncelle(kayitliGun);
+    }
 }

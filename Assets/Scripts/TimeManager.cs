@@ -221,6 +221,18 @@ public class TimeManager : MonoBehaviour
 
         YeniGunuBaslat();
     }
+    
+    public void KayitliGunuYukle(int kayitliGun)
+    {
+        mevcutGun = Mathf.Max(1, kayitliGun);
+
+        if (customerManager != null)
+        {
+            customerManager.YeniGuneHazirlan(mevcutGun);
+        }
+
+        YeniGunuBaslat();
+    }
 
     void YeniGunuBaslat()
     {

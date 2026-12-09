@@ -704,11 +704,30 @@ public class CustomerManager : MonoBehaviour
         if (btnSatma != null) btnSatma.interactable = aktifMi;
     }
 
-    private void BildirimGuncelle(string mesaj)
+    /*private void BildirimGuncelle(string mesaj)
     {
         if (txtBildirimMesaji != null)
         {
             txtBildirimMesaji.text = mesaj;
+        }
+    }*/
+    private void BildirimGuncelle(string mesaj)
+    {
+        if (txtBildirimMesaji != null)
+        {
+            bool gosterilsinMi = !string.IsNullOrEmpty(mesaj);
+            txtBildirimMesaji.text = mesaj;
+
+            // Bildirim yazisinin icinde bulundugu arka plan panelini (Bildirim) otomatik ac/kapat
+            if (txtBildirimMesaji.transform.parent != null &&
+                txtBildirimMesaji.transform.parent.name.Contains("Bildirim"))
+            {
+                txtBildirimMesaji.transform.parent.gameObject.SetActive(gosterilsinMi);
+            }
+            else
+            {
+                txtBildirimMesaji.gameObject.SetActive(gosterilsinMi);
+            }
         }
     }
 

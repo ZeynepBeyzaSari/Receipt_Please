@@ -38,6 +38,7 @@ public class GunSonuManager : MonoBehaviour
     public TimeManager timeManager;
     public CustomerManager customerManager;
     public ParaVeIlacManager paraVeIlacManager;
+    public SaveManager saveManager;
 
     [Header("Ana Gun Sonu Paneli ve 3 Sayfa")]
     public GameObject gunSonuAnaPanel;
@@ -269,6 +270,16 @@ public class GunSonuManager : MonoBehaviour
         }
     }
 
+    /*private void YeniGuneBaslaTiklandi()
+    {
+        GunlukVerileriSifirla();
+
+        if (gunSonuAnaPanel != null)
+            gunSonuAnaPanel.SetActive(false);
+
+        if (timeManager != null)
+            timeManager.SonrakiGuneGec();
+    }*/
     private void YeniGuneBaslaTiklandi()
     {
         GunlukVerileriSifirla();
@@ -278,5 +289,11 @@ public class GunSonuManager : MonoBehaviour
 
         if (timeManager != null)
             timeManager.SonrakiGuneGec();
+
+        if (saveManager == null)
+            saveManager = FindObjectOfType<SaveManager>();
+
+        if (saveManager != null)
+            saveManager.OyunuKaydet();
     }
 }
