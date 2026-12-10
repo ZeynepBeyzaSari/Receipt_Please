@@ -10737,6 +10737,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77802a32b9df6d443a072a7d438b0f6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SogutucuKapak
+  timeManager: {fileID: 1845451422}
+  acilmaGunu: 7
+  kilitGorseli: {fileID: 637154793}
   kapaliKapakObjesi: {fileID: 198979451}
   icRafCanvasGroup: {fileID: 1065598598}
   btnKulpAc: {fileID: 236443835}
@@ -11862,12 +11865,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 911dbf44623f46d42afb7bc80d90b52f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PCPowerController
-  gucButonu: {fileID: 477936777}
-  siyahEkranObjesi: {fileID: 107574474}
-  ekranIcerikleri:
-  - {fileID: 1278728958}
-  - {fileID: 2113009012}
-  - {fileID: 1983455081}
+  customerManager: {fileID: 0}
+  timeManager: {fileID: 0}
+  siyahEkran: {fileID: 107574474}
+  btnPcGuc: {fileID: 477936777}
+  icEkranGruplari: []
 --- !u!1 &860469949
 GameObject:
   m_ObjectHideFlags: 0
@@ -16932,6 +16934,7 @@ MonoBehaviour:
   paraVeIlacManager: {fileID: 1267349480}
   gunSonuManager: {fileID: 1267349482}
   timeManager: {fileID: 1845451422}
+  pcPowerController: {fileID: 855880894}
   ilkDiyalogDosyasi: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
   btnSat: {fileID: 684744256}
   btnSatma: {fileID: 1216527303}
@@ -25527,16 +25530,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
   gunBittiPanel: {fileID: 1386774742}
   saatText: {fileID: 249875123}
-  mesaiSuresiDakika: 4.5
+  mesaiSuresiDakika: 4
   baslangicSaati: 9
   bitisSaati: 18
   gecenSure: 0
+  mesaiBasladi: 0
   gunBitti: 0
   mevcutGun: 1
   calenderText: {fileID: 736789318}
   customerManager: {fileID: 1267349478}
   tabController: {fileID: 2113009019}
-  paraVeIlacManager: {fileID: 0}
+  paraVeIlacManager: {fileID: 1267349480}
+  pcPowerController: {fileID: 855880894}
 --- !u!1 &1848177368
 GameObject:
   m_ObjectHideFlags: 0
@@ -28917,17 +28922,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 145d7b79baf216c469211566c4875fc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TabController
-  btnRecete: {fileID: 1080413946}
   btnKimlik: {fileID: 2051477555}
+  btnRecete: {fileID: 1080413946}
   btnIzin: {fileID: 2100289811}
   btnImza: {fileID: 1497319106}
-  pageRecete: {fileID: 1954388836}
   pageKimlik: {fileID: 129837641}
+  pageRecete: {fileID: 1954388836}
   pageIzin: {fileID: 1617820750}
   pageImza: {fileID: 391859497}
   timeManager: {fileID: 1845451422}
+  receteAcilisGunu: 2
   izinAcilisGunu: 3
   imzaAcilisGunu: 5
+  kilitRecete: {fileID: 0}
   kilitIzin: {fileID: 0}
   kilitImza: {fileID: 0}
 --- !u!1 &2130228292

@@ -102,23 +102,27 @@ using UnityEngine.UI;
 public class TabController : MonoBehaviour
 {
     [Header("Sol Menu Sekme Butonlari")]
-    public Button btnRecete;
-    public Button btnKimlik;
-    public Button btnIzin;
-    public Button btnImza;
+    public Button btnKimlik;   // ID - Her zaman acik
+    public Button btnRecete;   // Recete No - 2. gun acilir
+    public Button btnIzin;     // Izin - 3. gun acilir
+    public Button btnImza;     // Imza - 5. gun acilir
 
     [Header("Acilacak Icerik Sayfalari")]
-    public GameObject pageRecete;
     public GameObject pageKimlik;
+    public GameObject pageRecete;
     public GameObject pageIzin;
     public GameObject pageImza;
 
     [Header("Gun ve Kilit Ayarlari")]
     public TimeManager timeManager;
+    public int receteAcilisGunu = 2;
     public int izinAcilisGunu = 3;
     public int imzaAcilisGunu = 5;
-    public GameObject kilitIzin; // Opsiyonel: Kilit ikonu objesi varsa
-    public GameObject kilitImza; // Opsiyonel: Kilit ikonu objesi varsa
+
+    [Header("Opsiyonel Kilit Ikonlari")]
+    public GameObject kilitRecete;
+    public GameObject kilitIzin;
+    public GameObject kilitImza;
 
     private int aktifGun = 1;
 
@@ -126,22 +130,22 @@ public class TabController : MonoBehaviour
     {
         if (timeManager == null)
         {
-            timeManager = FindFirstObjectByType<TimeManager>();
+            timeManager = FindFirstObjectByType<TimeManager>(FindObjectsInactive.Include);
         }
     }
 
     private void Start()
     {
-        if (btnRecete != null)
-        {
-            btnRecete.onClick.RemoveAllListeners();
-            btnRecete.onClick.AddListener(() => SayfaAc(pageRecete));
-        }
-
         if (btnKimlik != null)
         {
             btnKimlik.onClick.RemoveAllListeners();
             btnKimlik.onClick.AddListener(() => SayfaAc(pageKimlik));
+        }
+
+        if (btnRecete != null)
+        {
+            btnRecete.onClick.RemoveAllListeners();
+            btnRecete.onClick.AddListener(() => SayfaAc(pageRecete));
         }
 
         if (btnIzin != null)
@@ -157,7 +161,7 @@ public class TabController : MonoBehaviour
         }
 
         GunuKontrolEt();
-        SayfaAc(pageRecete);
+        SayfaAc(aktifGun >= receteAcilisGunu ? pageRecete : pageKimlik);
     }
 
     private void OnEnable()
@@ -167,33 +171,46 @@ public class TabController : MonoBehaviour
 
     private void GunuKontrolEt()
     {
-        if (timeManager != null)
+        if (timeManager == null)
         {
-            KilitDurumunuGuncelle(timeManager.mevcutGun);
+            timeManager = FindFirstObjectByType<TimeManager>(FindObjectsInactive.Include);
         }
+
+        int gun = (timeManager != null) ? timeManager.mevcutGun : aktifGun;
+        KilitDurumunuGuncelle(gun);
     }
 
     public void KilitDurumunuGuncelle(int gun)
     {
-        aktifGun = gun;
+        aktifGun = Mathf.Max(1, gun);
 
-        bool izinAcikMi = aktifGun >= izinAcilisGunu; // 3. gün ve sonrası açık
-        bool imzaAcikMi = aktifGun >= imzaAcilisGunu; // 5. gün ve sonrası açık
+        bool receteAcikMi = aktifGun >= receteAcilisGunu; // 2. gun ve sonrasi
+        bool izinAcikMi = aktifGun >= izinAcilisGunu;     // 3. gun ve sonrasi
+        bool imzaAcikMi = aktifGun >= imzaAcilisGunu;     // 5. gun ve sonrasi
 
+        if (btnKimlik != null) btnKimlik.interactable = true; // ID hep acik
+        if (btnRecete != null) btnRecete.interactable = receteAcikMi;
         if (btnIzin != null) btnIzin.interactable = izinAcikMi;
         if (btnImza != null) btnImza.interactable = imzaAcikMi;
 
+        if (kilitRecete != null) kilitRecete.SetActive(!receteAcikMi);
         if (kilitIzin != null) kilitIzin.SetActive(!izinAcikMi);
         if (kilitImza != null) kilitImza.SetActive(!imzaAcikMi);
+
+        // Kilitli bir sayfa acik kaldiysa otomatik ID (Kimlik) sayfasina don
+        if (!receteAcikMi && pageRecete != null && pageRecete.activeSelf) SayfaAc(pageKimlik);
+        if (!izinAcikMi && pageIzin != null && pageIzin.activeSelf) SayfaAc(pageKimlik);
+        if (!imzaAcikMi && pageImza != null && pageImza.activeSelf) SayfaAc(pageKimlik);
     }
 
     public void SayfaAc(GameObject hedefSayfa)
     {
+        if (hedefSayfa == pageRecete && aktifGun < receteAcilisGunu) return;
         if (hedefSayfa == pageIzin && aktifGun < izinAcilisGunu) return;
         if (hedefSayfa == pageImza && aktifGun < imzaAcilisGunu) return;
 
-        if (pageRecete != null) pageRecete.SetActive(pageRecete == hedefSayfa);
         if (pageKimlik != null) pageKimlik.SetActive(pageKimlik == hedefSayfa);
+        if (pageRecete != null) pageRecete.SetActive(pageRecete == hedefSayfa);
         if (pageIzin != null) pageIzin.SetActive(pageIzin == hedefSayfa);
         if (pageImza != null) pageImza.SetActive(pageImza == hedefSayfa);
     }
