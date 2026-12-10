@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: d473e0f040e727e458f8bff56f49c04b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2504627568988042310
+    second: medicine2_zeynep_0
+  - first:
+      213: 6916455979453887287
+    second: medicine2_zeynep_1
+  - first:
+      213: -1922699162785872690
+    second: medicine2_zeynep_2
+  - first:
+      213: 7142728947666137142
+    second: medicine2_zeynep_3
+  - first:
+      213: 8016880576076098315
+    second: medicine2_zeynep_4
+  - first:
+      213: 6583159561788191094
+    second: medicine2_zeynep_5
+  - first:
+      213: 5767522746233823476
+    second: medicine2_zeynep_6
+  - first:
+      213: -3489725452031866270
+    second: medicine2_zeynep_7
+  - first:
+      213: -8155320343484076570
+    second: medicine2_zeynep_8
+  - first:
+      213: -338393813442165281
+    second: medicine2_zeynep_9
+  - first:
+      213: 505417963499580504
+    second: medicine2_zeynep_10
+  - first:
+      213: -1987151144260105814
+    second: medicine2_zeynep_11
+  - first:
+      213: -2055373037030126415
+    second: medicine2_zeynep_12
+  - first:
+      213: -4129694760964652953
+    second: medicine2_zeynep_13
+  - first:
+      213: 683167473408593174
+    second: medicine2_zeynep_14
+  - first:
+      213: 136237784319818830
+    second: medicine2_zeynep_15
+  - first:
+      213: -3371176251513075383
+    second: medicine2_zeynep_16
+  - first:
+      213: 8221993100099437443
+    second: medicine2_zeynep_17
+  - first:
+      213: 969141265259618555
+    second: medicine2_zeynep_18
+  - first:
+      213: -872089332925294763
+    second: medicine2_zeynep_19
+  - first:
+      213: 5010428255198553616
+    second: medicine2_zeynep_20
+  - first:
+      213: 2619805570506209938
+    second: medicine2_zeynep_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: medicine2_zeynep_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 533
+        width: 94
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644be20018932c220800000000000000
+      internalID: 2504627568988042310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 532
+        width: 100
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733b9ff71103cff50800000000000000
+      internalID: 6916455979453887287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 533
+        width: 90
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec405306c433155e0800000000000000
+      internalID: -1922699162785872690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_3
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 533
+        width: 97
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6303a845222102360800000000000000
+      internalID: 7142728947666137142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_4
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 533
+        width: 100
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0baebf986ea14f60800000000000000
+      internalID: 8016880576076098315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_5
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 533
+        width: 118
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671f91c0eb41c5b50800000000000000
+      internalID: 6583159561788191094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_6
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 533
+        width: 95
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0a04b416b5a0050800000000000000
+      internalID: 5767522746233823476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_7
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 301
+        width: 119
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a4004d031029fc0800000000000000
+      internalID: -3489725452031866270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 288
+        width: 102
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed6d193b5b72de80800000000000000
+      internalID: -8155320343484076570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 323
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5079b9e98cd4bf0800000000000000
+      internalID: -338393813442165281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_10
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 320
+        width: 140
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c6e71c5fa930700800000000000000
+      internalID: 505417963499580504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_11
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 312
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa98d5b00983c64e0800000000000000
+      internalID: -1987151144260105814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_12
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 321
+        width: 139
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc47e6dc19d973e0800000000000000
+      internalID: -2055373037030126415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_13
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 302
+        width: 62
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76009e5be7060b6c0800000000000000
+      internalID: -4129694760964652953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_14
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 320
+        width: 138
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dce9e82391b7900800000000000000
+      internalID: 683167473408593174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 72
+        width: 148
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c7e530b8304e100800000000000000
+      internalID: 136237784319818830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 75
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949845d7f0d2731d0800000000000000
+      internalID: -3371176251513075383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_17
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 69
+        width: 76
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383c32d99236a1270800000000000000
+      internalID: 8221993100099437443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_18
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 91
+        width: 145
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0e8f498d4137d00800000000000000
+      internalID: 969141265259618555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_19
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 91
+        width: 143
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557949a4f57b5e3f0800000000000000
+      internalID: -872089332925294763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_20
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 90
+        width: 144
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016a0b3a3fd988540800000000000000
+      internalID: 5010428255198553616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine2_zeynep_21
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 91
+        width: 144
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29abc9a394b6b5420800000000000000
+      internalID: 2619805570506209938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eeb2449e89507614d95d956019d7c48d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      medicine2_zeynep_0: 2504627568988042310
+      medicine2_zeynep_1: 6916455979453887287
+      medicine2_zeynep_10: 505417963499580504
+      medicine2_zeynep_11: -1987151144260105814
+      medicine2_zeynep_12: -2055373037030126415
+      medicine2_zeynep_13: -4129694760964652953
+      medicine2_zeynep_14: 683167473408593174
+      medicine2_zeynep_15: 136237784319818830
+      medicine2_zeynep_16: -3371176251513075383
+      medicine2_zeynep_17: 8221993100099437443
+      medicine2_zeynep_18: 969141265259618555
+      medicine2_zeynep_19: -872089332925294763
+      medicine2_zeynep_2: -1922699162785872690
+      medicine2_zeynep_20: 5010428255198553616
+      medicine2_zeynep_21: 2619805570506209938
+      medicine2_zeynep_3: 7142728947666137142
+      medicine2_zeynep_4: 8016880576076098315
+      medicine2_zeynep_5: 6583159561788191094
+      medicine2_zeynep_6: 5767522746233823476
+      medicine2_zeynep_7: -3489725452031866270
+      medicine2_zeynep_8: -8155320343484076570
+      medicine2_zeynep_9: -338393813442165281
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

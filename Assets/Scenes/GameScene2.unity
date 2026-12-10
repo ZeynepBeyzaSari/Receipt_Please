@@ -4580,8 +4580,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.4023, y: -0.5}
-  m_SizeDelta: {x: 0.8045, y: 1}
+  m_AnchoredPosition: {x: 0.5316, y: -0.5}
+  m_SizeDelta: {x: 0.5811, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &364640895
 MonoBehaviour:
@@ -4621,7 +4621,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8092523659614286411, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: 8700853174068579197, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8943,8 +8943,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.4023, y: -0.5}
-  m_SizeDelta: {x: 0.8045, y: 1}
+  m_AnchoredPosition: {x: 0.49999997, y: -0.5}
+  m_SizeDelta: {x: 0.4973, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &658084593
 MonoBehaviour:
@@ -8984,7 +8984,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 253889969225150809, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: -6652997571571404872, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9154,8 +9154,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.4253, y: -0.5}
-  m_SizeDelta: {x: 0.8505, y: 1}
+  m_AnchoredPosition: {x: 0.479, y: -0.5}
+  m_SizeDelta: {x: 0.531, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &663112215
 MonoBehaviour:
@@ -9195,7 +9195,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 9138919707077923885, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: 6118073834057223280, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15039,8 +15039,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.5, y: -0.5}
-  m_SizeDelta: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0.50000036, y: -0.5}
+  m_SizeDelta: {x: 0.5043, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1142708209
 MonoBehaviour:
@@ -15080,7 +15080,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3924593107740570985, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: 2619156217251398772, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -16543,7 +16543,7 @@ MonoBehaviour:
         kimlikNo: 
         dogumTarihi: 
       recetesizIstenenIlaclar:
-      - ilac27
+      - ilac21
       - ilac23
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
       ozelSorular: []
@@ -16642,7 +16642,7 @@ MonoBehaviour:
         kimlikNo: 
         dogumTarihi: 
       recetesizIstenenIlaclar:
-      - ilac20
+      - ilac27
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
       ozelSorular: []
     - musteriNotu: timsah_dontsell
@@ -16860,55 +16860,55 @@ MonoBehaviour:
     acilacagiGun: 11
     acikMi: 0
   - ilacAdi: ilac19
-    ilacGorseli: {fileID: 3229936864213457352, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: 4475158985010180414, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 25
     alisFiyati: 15
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac20
-    ilacGorseli: {fileID: 253889969225150809, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: -6652997571571404872, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 30
     alisFiyati: 20
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac21
-    ilacGorseli: {fileID: 9138919707077923885, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: 6118073834057223280, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 20
     alisFiyati: 10
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac22
-    ilacGorseli: {fileID: 8092523659614286411, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: 8700853174068579197, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 10
     alisFiyati: 5
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac23
-    ilacGorseli: {fileID: -4831616820901499089, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: -869888556049461507, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 15
     alisFiyati: 12
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac24
-    ilacGorseli: {fileID: 2004569298080139167, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: 4935375365534944146, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 20
     alisFiyati: 15
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac25
-    ilacGorseli: {fileID: 2214704634388375559, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: -3859383977727057177, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 30
     alisFiyati: 20
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac26
-    ilacGorseli: {fileID: 1565187116804756902, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: -1768521019588504726, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 8
     alisFiyati: 6
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac27
-    ilacGorseli: {fileID: 3924593107740570985, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+    ilacGorseli: {fileID: 2619156217251398772, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
     satisFiyati: 14
     alisFiyati: 9
     acilacagiGun: 1
@@ -17567,8 +17567,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.5000001, y: -0.5}
-  m_SizeDelta: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0.49999997, y: -0.5}
+  m_SizeDelta: {x: 0.5822, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1308081690
 MonoBehaviour:
@@ -17608,7 +17608,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1565187116804756902, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: -1768521019588504726, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -19417,8 +19417,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.49999976, y: -0.5}
-  m_SizeDelta: {x: 0.7041, y: 1}
+  m_AnchoredPosition: {x: 0.5, y: -0.5}
+  m_SizeDelta: {x: 0.7082, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1415042577
 MonoBehaviour:
@@ -19458,7 +19458,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2004569298080139167, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: 4935375365534944146, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22053,8 +22053,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.5, y: -0.5}
-  m_SizeDelta: {x: 0.7041, y: 1}
+  m_AnchoredPosition: {x: 0.50000006, y: -0.5}
+  m_SizeDelta: {x: 0.4829, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1592265691
 MonoBehaviour:
@@ -22094,7 +22094,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -4831616820901499089, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: -869888556049461507, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -26020,8 +26020,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.49999982, y: -0.5}
-  m_SizeDelta: {x: 0.7579, y: 0.7713}
+  m_AnchoredPosition: {x: 0.4713, y: -0.5}
+  m_SizeDelta: {x: 0.7005, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1885468928
 MonoBehaviour:
@@ -26061,7 +26061,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2214704634388375559, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: -3859383977727057177, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -28185,8 +28185,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0805, y: 0}
-  m_SizeDelta: {x: 0.839, y: 1}
+  m_AnchoredPosition: {x: -0.05, y: 0}
+  m_SizeDelta: {x: 0.6027, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2052925520
 MonoBehaviour:
@@ -28226,7 +28226,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3229936864213457352, guid: 94c84cc5e25951842951c2fa4c094639, type: 3}
+  m_Sprite: {fileID: 4475158985010180414, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

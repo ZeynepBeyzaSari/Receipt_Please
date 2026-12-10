@@ -302,8 +302,8 @@ TextureImporter:
         serializedVersion: 2
         x: 987
         y: 534
-        width: 116
-        height: 166
+        width: 115
+        height: 195
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -344,10 +344,10 @@ TextureImporter:
       name: medicine_7
       rect:
         serializedVersion: 2
-        x: 50
+        x: 54
         y: 297
-        width: 119
-        height: 162
+        width: 115
+        height: 195
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -388,10 +388,10 @@ TextureImporter:
       name: medicine_9
       rect:
         serializedVersion: 2
-        x: 409
+        x: 450
         y: 313
-        width: 154
-        height: 128
+        width: 113
+        height: 83
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -434,7 +434,7 @@ TextureImporter:
         serializedVersion: 2
         x: 785
         y: 322
-        width: 151
+        width: 109
         height: 109
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -478,7 +478,7 @@ TextureImporter:
         serializedVersion: 2
         x: 1156
         y: 319
-        width: 152
+        width: 117
         height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -544,7 +544,7 @@ TextureImporter:
         serializedVersion: 2
         x: 449
         y: 70
-        width: 75
+        width: 72
         height: 156
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -564,9 +564,9 @@ TextureImporter:
       name: medicine_17
       rect:
         serializedVersion: 2
-        x: 597
+        x: 601
         y: 82
-        width: 147
+        width: 143
         height: 120
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
