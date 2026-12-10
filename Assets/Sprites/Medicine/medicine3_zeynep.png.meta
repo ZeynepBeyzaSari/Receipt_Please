@@ -1,97 +1,70 @@
 fileFormatVersion: 2
-guid: fa1bee121dc4745a5b0a140eda1e2e8b
+guid: c177a58e5dd366946a3a0a0df282d803
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2619156217251398772
-    second: medicine_0
+      213: -4679075685700111473
+    second: medicine3_zeynep_0
   - first:
-      213: 4475158985010180414
-    second: medicine_1
+      213: 4160623524544923177
+    second: medicine3_zeynep_1
   - first:
-      213: -6652997571571404872
-    second: medicine_2
+      213: -1894344148605892732
+    second: medicine3_zeynep_2
   - first:
-      213: 6118073834057223280
-    second: medicine_3
+      213: 696701124679890745
+    second: medicine3_zeynep_3
   - first:
-      213: 8700853174068579197
-    second: medicine_4
+      213: 6688496768153250373
+    second: medicine3_zeynep_4
   - first:
-      213: -3859383977727057177
-    second: medicine_5
+      213: -7018945809104103027
+    second: medicine3_zeynep_5
   - first:
-      213: 4207960806872506632
-    second: medicine_6
+      213: -8932403319491658973
+    second: medicine3_zeynep_6
   - first:
-      213: -869888556049461507
-    second: medicine_7
+      213: -1241696900421165647
+    second: medicine3_zeynep_7
   - first:
-      213: -7620509288184559930
-    second: medicine_8
+      213: -7027424476006471780
+    second: medicine3_zeynep_8
   - first:
-      213: 2684361806844123849
-    second: medicine_9
+      213: -1909195667483856178
+    second: medicine3_zeynep_9
   - first:
-      213: 3441578848481399490
-    second: medicine_10
+      213: -7751178619332028730
+    second: medicine3_zeynep_10
   - first:
-      213: 2424699381510546112
-    second: medicine_11
+      213: 3429682137233812981
+    second: medicine3_zeynep_11
   - first:
-      213: 4614931729783955140
-    second: medicine_12
+      213: -3952791116972642806
+    second: medicine3_zeynep_12
   - first:
-      213: -6137669686262545120
-    second: medicine_13
+      213: 8812913947513954857
+    second: medicine3_zeynep_13
   - first:
-      213: 8821012786166149467
-    second: medicine_14
+      213: -535802443018051873
+    second: medicine3_zeynep_14
   - first:
-      213: 4935375365534944146
-    second: medicine_15
+      213: -6220005186980099516
+    second: medicine3_zeynep_15
   - first:
-      213: -1768521019588504726
-    second: medicine_16
+      213: -6745220223112628996
+    second: medicine3_zeynep_16
   - first:
-      213: -4314602311481701241
-    second: medicine_17
+      213: -4959279946838754555
+    second: medicine3_zeynep_17
   - first:
-      213: 156023727869713653
-    second: medicine_18
+      213: 2401249659706017684
+    second: medicine3_zeynep_18
   - first:
-      213: -8630488691991860475
-    second: medicine_19
+      213: -194763904687194170
+    second: medicine3_zeynep_19
   - first:
-      213: -4120704785294715958
-    second: medicine_20
-  - first:
-      213: -8433571307563771557
-    second: medicine_21
-  - first:
-      213: -1051204028428025752
-    second: medicine_22
-  - first:
-      213: -8247618666637450083
-    second: medicine_23
-  - first:
-      213: 5881020648630263510
-    second: medicine_24
-  - first:
-      213: -6583927575597683547
-    second: medicine_25
-  - first:
-      213: 7478017254108893597
-    second: medicine_26
-  - first:
-      213: -3391243555527483780
-    second: medicine_27
-  - first:
-      213: -7043405181439750992
-    second: medicine_28
-  - first:
-      213: 3078494862087422903
-    second: medicine_29
+      213: 3575209303973296697
+    second: medicine3_zeynep_20
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -187,13 +160,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: medicine_0
+      name: medicine3_zeynep_0
       rect:
         serializedVersion: 2
-        x: 69
-        y: 531
-        width: 86
-        height: 168
+        x: 67
+        y: 533
+        width: 90
+        height: 167
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -202,20 +175,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4748684e3bc195420800000000000000
-      internalID: 2619156217251398772
+      spriteID: f837da46475901fb0800000000000000
+      internalID: -4679075685700111473
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_1
+      name: medicine3_zeynep_1
       rect:
         serializedVersion: 2
-        x: 250
+        x: 248
         y: 532
-        width: 95
-        height: 178
+        width: 102
+        height: 171
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -224,20 +197,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e31fdeee265fa1e30800000000000000
-      internalID: 4475158985010180414
+      spriteID: 92642a83d018db930800000000000000
+      internalID: 4160623524544923177
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_2
+      name: medicine3_zeynep_2
       rect:
         serializedVersion: 2
-        x: 441
-        y: 534
-        width: 88
-        height: 160
+        x: 440
+        y: 533
+        width: 91
+        height: 161
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -246,20 +219,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8bf23fe25fdcba3a0800000000000000
-      internalID: -6652997571571404872
+      spriteID: 48781049800f5b5e0800000000000000
+      internalID: -1894344148605892732
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_3
+      name: medicine3_zeynep_3
       rect:
         serializedVersion: 2
-        x: 623
-        y: 532
+        x: 622
+        y: 533
         width: 99
-        height: 176
+        height: 167
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,20 +241,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 07cc794bcb3c7e450800000000000000
-      internalID: 6118073834057223280
+      spriteID: 937f82b4bfd2ba900800000000000000
+      internalID: 696701124679890745
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_4
+      name: medicine3_zeynep_4
       rect:
         serializedVersion: 2
         x: 810
-        y: 531
+        y: 533
         width: 97
-        height: 178
+        height: 167
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -290,85 +263,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7b003bdcd3afb870800000000000000
-      internalID: 8700853174068579197
+      spriteID: 54a6f1b9f5052dc50800000000000000
+      internalID: 6688496768153250373
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_5
+      name: medicine3_zeynep_5
       rect:
         serializedVersion: 2
-        x: 987
-        y: 534
-        width: 115
-        height: 195
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7e2aebb58b6b07ac0800000000000000
-      internalID: -3859383977727057177
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: medicine_6
-      rect:
-        serializedVersion: 2
-        x: 1189
-        y: 534
-        width: 86
-        height: 157
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dfe8e7697f88de3f0800000000000000
-      internalID: -869888556049461507
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: medicine_7
-      rect:
-        serializedVersion: 2
-        x: 54
-        y: 297
-        width: 115
-        height: 195
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29b8ce70fb9fd7440800000000000000
-      internalID: 4935375365534944146
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: medicine_8
-      rect:
-        serializedVersion: 2
-        x: 250
-        y: 297
-        width: 95
+        x: 986
+        y: 533
+        width: 118
         height: 169
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -378,42 +285,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a639d91b083f477e0800000000000000
-      internalID: -1768521019588504726
+      spriteID: d8912ae79f1b79e90800000000000000
+      internalID: -7018945809104103027
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_9
+      name: medicine3_zeynep_6
       rect:
         serializedVersion: 2
-        x: 450
-        y: 313
-        width: 113
-        height: 83
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5fcd43cf0ce4a2200800000000000000
-      internalID: 156023727869713653
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: medicine_10
-      rect:
-        serializedVersion: 2
-        x: 625
-        y: 310
+        x: 1184
+        y: 533
         width: 94
-        height: 136
+        height: 164
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -422,20 +307,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 50baccbc2485a3880800000000000000
-      internalID: -8630488691991860475
+      spriteID: 32bfd2fb18ab90480800000000000000
+      internalID: -8932403319491658973
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_11
+      name: medicine3_zeynep_7
       rect:
         serializedVersion: 2
-        x: 785
-        y: 322
-        width: 109
-        height: 109
+        x: 52
+        y: 301
+        width: 119
+        height: 159
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -444,20 +329,108 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ac3914884d050d6c0800000000000000
-      internalID: -4120704785294715958
+      spriteID: 1bd51b37f3b94cee0800000000000000
+      internalID: -1241696900421165647
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_12
+      name: medicine3_zeynep_8
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 302
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97afb50ca2997e90800000000000000
+      internalID: -7027424476006471780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine3_zeynep_9
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 320
+        width: 139
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2f8e0e7ac2185e0800000000000000
+      internalID: -1909195667483856178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine3_zeynep_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 313
+        width: 90
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c69c1cfc184e6490800000000000000
+      internalID: -7751178619332028730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine3_zeynep_11
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 321
+        width: 139
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fde25a8bbda89f20800000000000000
+      internalID: 3429682137233812981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine3_zeynep_12
       rect:
         serializedVersion: 2
         x: 1014
-        y: 299
+        y: 302
         width: 62
-        height: 153
+        height: 150
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -466,20 +439,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b591cb8249fe5fa80800000000000000
-      internalID: -8433571307563771557
+      spriteID: a0ea6810c6dd429c0800000000000000
+      internalID: -3952791116972642806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_13
+      name: medicine3_zeynep_13
       rect:
         serializedVersion: 2
-        x: 1156
-        y: 319
-        width: 117
-        height: 106
+        x: 1163
+        y: 321
+        width: 139
+        height: 137
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -488,19 +461,41 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8608613718f5961f0800000000000000
-      internalID: -1051204028428025752
+      spriteID: 922a7adda82cd4a70800000000000000
+      internalID: 8812913947513954857
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_14
+      name: medicine3_zeynep_14
       rect:
         serializedVersion: 2
-        x: 40
-        y: 73
-        width: 148
+        x: 37
+        y: 72
+        width: 149
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde5f1254827098f0800000000000000
+      internalID: -535802443018051873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine3_zeynep_15
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 75
+        width: 151
         height: 148
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -510,20 +505,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d94a13c35829a8d80800000000000000
-      internalID: -8247618666637450083
+      spriteID: 44ac6f8cc3a1ea9a0800000000000000
+      internalID: -6220005186980099516
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_15
+      name: medicine3_zeynep_16
       rect:
         serializedVersion: 2
-        x: 223
-        y: 75
-        width: 151
-        height: 147
+        x: 446
+        y: 68
+        width: 77
+        height: 159
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -532,20 +527,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6de1856fe159d9150800000000000000
-      internalID: 5881020648630263510
+      spriteID: cf4379dd1f92462a0800000000000000
+      internalID: -6745220223112628996
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_16
+      name: medicine3_zeynep_17
       rect:
         serializedVersion: 2
-        x: 449
-        y: 70
-        width: 72
-        height: 156
+        x: 599
+        y: 79
+        width: 145
+        height: 149
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -554,20 +549,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5ace99dc0c031a4a0800000000000000
-      internalID: -6583927575597683547
+      spriteID: 50b35fae9291d2bb0800000000000000
+      internalID: -4959279946838754555
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_17
+      name: medicine3_zeynep_18
       rect:
         serializedVersion: 2
-        x: 601
-        y: 82
-        width: 143
-        height: 120
+        x: 786
+        y: 78
+        width: 145
+        height: 149
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -576,42 +571,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d911767821147c760800000000000000
-      internalID: 7478017254108893597
+      spriteID: 4970ec7d7d3f25120800000000000000
+      internalID: 2401249659706017684
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_18
-      rect:
-        serializedVersion: 2
-        x: 787
-        y: 91
-        width: 143
-        height: 112
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7e93fd24f1efe0d0800000000000000
-      internalID: -3391243555527483780
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: medicine_19
+      name: medicine3_zeynep_19
       rect:
         serializedVersion: 2
         x: 973
-        y: 91
+        y: 78
         width: 144
-        height: 116
+        height: 149
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -620,20 +593,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0bc43271e4cc04e90800000000000000
-      internalID: -7043405181439750992
+      spriteID: 6cf3d06b24f0c4df0800000000000000
+      internalID: -194763904687194170
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: medicine_20
+      name: medicine3_zeynep_20
       rect:
         serializedVersion: 2
         x: 1160
-        y: 90
+        y: 77
         width: 144
-        height: 116
+        height: 151
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -642,8 +615,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7b3069934c209ba20800000000000000
-      internalID: 3078494862087422903
+      spriteID: 93afff07be1bd9130800000000000000
+      internalID: 3575209303973296697
       vertices: []
       indices: 
       edges: []
@@ -652,7 +625,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 39104fd335a754c71ad56792f569af20
+    spriteID: 666bca11dd0e8234cab5d5564b0fb428
     internalID: 0
     vertices: []
     indices: 
@@ -660,31 +633,29 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      medicine_0: 2619156217251398772
-      medicine_1: 4475158985010180414
-      medicine_10: -8630488691991860475
-      medicine_11: -4120704785294715958
-      medicine_12: -8433571307563771557
-      medicine_13: -1051204028428025752
-      medicine_14: -8247618666637450083
-      medicine_15: 5881020648630263510
-      medicine_16: -6583927575597683547
-      medicine_17: 7478017254108893597
-      medicine_18: -3391243555527483780
-      medicine_19: -7043405181439750992
-      medicine_2: -6652997571571404872
-      medicine_20: 3078494862087422903
-      medicine_3: 6118073834057223280
-      medicine_4: 8700853174068579197
-      medicine_5: -3859383977727057177
-      medicine_6: -869888556049461507
-      medicine_7: 4935375365534944146
-      medicine_8: -1768521019588504726
-      medicine_9: 156023727869713653
+      medicine3_zeynep_0: -4679075685700111473
+      medicine3_zeynep_1: 4160623524544923177
+      medicine3_zeynep_10: -7751178619332028730
+      medicine3_zeynep_11: 3429682137233812981
+      medicine3_zeynep_12: -3952791116972642806
+      medicine3_zeynep_13: 8812913947513954857
+      medicine3_zeynep_14: -535802443018051873
+      medicine3_zeynep_15: -6220005186980099516
+      medicine3_zeynep_16: -6745220223112628996
+      medicine3_zeynep_17: -4959279946838754555
+      medicine3_zeynep_18: 2401249659706017684
+      medicine3_zeynep_19: -194763904687194170
+      medicine3_zeynep_2: -1894344148605892732
+      medicine3_zeynep_20: 3575209303973296697
+      medicine3_zeynep_3: 696701124679890745
+      medicine3_zeynep_4: 6688496768153250373
+      medicine3_zeynep_5: -7018945809104103027
+      medicine3_zeynep_6: -8932403319491658973
+      medicine3_zeynep_7: -1241696900421165647
+      medicine3_zeynep_8: -7027424476006471780
+      medicine3_zeynep_9: -1909195667483856178
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
