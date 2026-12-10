@@ -1187,6 +1187,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -1229,11 +1233,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1265,11 +1269,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 5.3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5100,6 +5104,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -5142,11 +5150,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5178,11 +5186,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 1.7
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5463,6 +5471,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -5505,11 +5517,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5541,11 +5553,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 2.9
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -9381,14 +9393,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1693820074}
+  m_Children: []
   m_Father: {fileID: 825936738}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.3937, y: 0.015}
-  m_SizeDelta: {x: 0.7, y: 0.7}
+  m_AnchoredPosition: {x: -0.397, y: 0.1}
+  m_SizeDelta: {x: 0.6, y: 0.6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &684744256
 MonoBehaviour:
@@ -9409,7 +9420,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 2
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -9420,7 +9431,7 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: -3343140648176567827, guid: e9d94bbbe682bb34d8c5e0eab0889e48, type: 3}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
@@ -9447,14 +9458,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 1, b: 0.116336346, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: -5821847056121748982, guid: e9d94bbbe682bb34d8c5e0eab0889e48, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11477,14 +11488,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.33962262, g: 0.33962262, b: 0.33962262, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -855298285791758126, guid: d66601813c3d5204faa3aa91ea53ab95, type: 3}
+  m_Sprite: {fileID: -6661316330170690650, guid: e9d94bbbe682bb34d8c5e0eab0889e48, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15852,14 +15863,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1877922727}
+  m_Children: []
   m_Father: {fileID: 825936738}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.391, y: 0.014999807}
-  m_SizeDelta: {x: 0.7, y: 0.7}
+  m_AnchoredPosition: {x: 0.398, y: 0.097}
+  m_SizeDelta: {x: 0.6, y: 0.6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1216527303
 MonoBehaviour:
@@ -15880,7 +15890,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 2
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -15891,7 +15901,7 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: -1253512484351349975, guid: e9d94bbbe682bb34d8c5e0eab0889e48, type: 3}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
@@ -15918,14 +15928,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.990566, g: 0, b: 0, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 4923881897673400583, guid: e9d94bbbe682bb34d8c5e0eab0889e48, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -16473,7 +16483,16 @@ MonoBehaviour:
       - ilac20
       - ilac21
       ilkDiyalog: {fileID: 11400000, guid: 9b3e447b681c535438917048d8010aec, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: timsah_dontsell
       satisYapilabilirMi: 0
       evrakTipi: 0
@@ -16497,7 +16516,16 @@ MonoBehaviour:
       recetesizIstenenIlaclar:
       - ilac25
       ilkDiyalog: {fileID: 11400000, guid: 34118f071bdce6d4eaf7f826179f6f9b, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: boga_sell
       satisYapilabilirMi: 1
       evrakTipi: 0
@@ -16521,7 +16549,16 @@ MonoBehaviour:
       recetesizIstenenIlaclar:
       - ilac22
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: tavuk_sell
       satisYapilabilirMi: 1
       evrakTipi: 0
@@ -16546,7 +16583,16 @@ MonoBehaviour:
       - ilac21
       - ilac23
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
   - gunAdi: gun2
     musteriler:
     - musteriNotu: bukalemun_sell
@@ -16572,10 +16618,16 @@ MonoBehaviour:
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
       ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
       - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
         cevapDiyalogu: {fileID: 11400000, guid: 374fedef719c84e6aa1dff0c3e05dc84, type: 2}
         animasyonTriggerAdi: RenkDegistir
-    - musteriNotu: kaplumbaga_sell
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 11400000, guid: 374fedef719c84e6aa1dff0c3e05dc84, type: 2}
+        animasyonTriggerAdi: RenkDegistir
+    - musteriNotu: "kaplumbaga_dontsell(foto,re\xE7ete)"
       satisYapilabilirMi: 1
       evrakTipi: 1
       musteriGorseli: {fileID: 6313223830732822270, guid: a477b51269f244e3486c92cdf72b14e1, type: 3}
@@ -16597,7 +16649,16 @@ MonoBehaviour:
         dogumTarihi: 
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: zurafa_dontsell
       satisYapilabilirMi: 0
       evrakTipi: 1
@@ -16620,7 +16681,16 @@ MonoBehaviour:
         dogumTarihi: 
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: kirpi_sell
       satisYapilabilirMi: 1
       evrakTipi: 0
@@ -16644,7 +16714,16 @@ MonoBehaviour:
       recetesizIstenenIlaclar:
       - ilac27
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
     - musteriNotu: timsah_dontsell
       satisYapilabilirMi: 0
       evrakTipi: 1
@@ -16652,7 +16731,7 @@ MonoBehaviour:
       ozelAnimator: {fileID: 9100000, guid: 26182ac75d1654222810b908d4f8d75f, type: 2}
       kimlikVerisi:
         kimlikNo: 98326045345
-        adSoyad: Victor Snapper
+        adSoyad: Victor Sneaker
         dogumTarihi: 06.11.2004
         foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
       receteKodu: hrM7v3
@@ -16667,7 +16746,16 @@ MonoBehaviour:
         dogumTarihi: 
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
   - gunAdi: gun3
     musteriler:
     - musteriNotu: tavuk_sell
@@ -16692,7 +16780,144 @@ MonoBehaviour:
         dogumTarihi: 09.05.1991
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular: []
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+    - musteriNotu: "boga_dontsell(kreatin)(kimlik ve dg yanl\u0131\u015F)"
+      satisYapilabilirMi: 1
+      evrakTipi: 2
+      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      kimlikVerisi:
+        kimlikNo: 98734598345
+        adSoyad: Britney Chick
+        dogumTarihi: 09.05.1991
+        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+      receteKodu: OAr68vM
+      kirmiziReceteVerisi:
+        receteNo: OAr68vM
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiMetni: XXXXX
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 02.06.20XX
+        hastaAdi: Britney Chick
+        kimlikNo: 98734598345
+        dogumTarihi: 09.05.1991
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+    - musteriNotu: kaplumbaga_sell(ayarla)
+      satisYapilabilirMi: 1
+      evrakTipi: 1
+      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      kimlikVerisi:
+        kimlikNo: 98734598345
+        adSoyad: Britney Chick
+        dogumTarihi: 09.05.1991
+        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+      receteKodu: OAr68vM
+      kirmiziReceteVerisi:
+        receteNo: OAr68vM
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiMetni: XXXXX
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 02.06.20XX
+        hastaAdi: Britney Chick
+        kimlikNo: 98734598345
+        dogumTarihi: 09.05.1991
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+    - musteriNotu: timsah_sell(ayarla)
+      satisYapilabilirMi: 1
+      evrakTipi: 2
+      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      kimlikVerisi:
+        kimlikNo: 98734598345
+        adSoyad: Britney Chick
+        dogumTarihi: 09.05.1991
+        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+      receteKodu: OAr68vM
+      kirmiziReceteVerisi:
+        receteNo: OAr68vM
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiMetni: XXXXX
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 02.06.20XX
+        hastaAdi: Britney Chick
+        kimlikNo: 98734598345
+        dogumTarihi: 09.05.1991
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+    - musteriNotu: "kirpi_dontsell(k\u0131rm\u0131z\u0131yanl\u0131\u015F)"
+      satisYapilabilirMi: 1
+      evrakTipi: 2
+      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      kimlikVerisi:
+        kimlikNo: 98734598345
+        adSoyad: Britney Chick
+        dogumTarihi: 09.05.1991
+        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+      receteKodu: OAr68vM
+      kirmiziReceteVerisi:
+        receteNo: OAr68vM
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiMetni: XXXXX
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 02.06.20XX
+        hastaAdi: Britney Chick
+        kimlikNo: 98734598345
+        dogumTarihi: 09.05.1991
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system. Why is that?
+        cevapDiyalogu: {fileID: 0}
+        animasyonTriggerAdi: 
   sonrakiMusteriBeklemeSuresi: 1.5
   idSpawnPoint: {fileID: 447184349}
   receteSpawnPoint: {fileID: 600820842}
@@ -21913,6 +22138,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -21955,11 +22184,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21991,11 +22220,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 6.5
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -23797,143 +24026,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1679609555}
-  m_CullTransparentMesh: 1
---- !u!1 &1693820073
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1693820074}
-  - component: {fileID: 1693820076}
-  - component: {fileID: 1693820075}
-  m_Layer: 0
-  m_Name: Text (TMP)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1693820074
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1693820073}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 684744255}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1693820075
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1693820073}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: 
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1693820076
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1693820073}
   m_CullTransparentMesh: 1
 --- !u!1 &1696807321
 GameObject:
@@ -25750,145 +25842,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1872625994}
   m_CullTransparentMesh: 1
---- !u!1 &1877922726
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1877922727}
-  - component: {fileID: 1877922729}
-  - component: {fileID: 1877922728}
-  m_Layer: 0
-  m_Name: Text (TMP)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1877922727
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1877922726}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1216527302}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1877922728
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1877922726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: '
-
-'
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1877922729
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1877922726}
-  m_CullTransparentMesh: 1
 --- !u!1 &1880196459
 GameObject:
   m_ObjectHideFlags: 0
@@ -26091,6 +26044,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -26133,11 +26090,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26169,11 +26126,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -27924,6 +27881,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnvanterSlotu (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082421329272013632, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1818587887402827569, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -27966,11 +27927,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28002,11 +27963,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 4.1
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
