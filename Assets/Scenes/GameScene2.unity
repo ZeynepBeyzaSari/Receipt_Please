@@ -16484,14 +16484,14 @@ MonoBehaviour:
       - ilac21
       ilkDiyalog: {fileID: 11400000, guid: 9b3e447b681c535438917048d8010aec, type: 2}
       ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: This prescription is invalid in our system
+        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: timsah_dontsell
       satisYapilabilirMi: 0
@@ -16517,14 +16517,14 @@ MonoBehaviour:
       - ilac25
       ilkDiyalog: {fileID: 11400000, guid: 34118f071bdce6d4eaf7f826179f6f9b, type: 2}
       ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: fc62979ee0f63794dbb638f85cfb0e1c, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: This prescription is invalid in our system
+        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: boga_sell
       satisYapilabilirMi: 1
@@ -16550,14 +16550,14 @@ MonoBehaviour:
       - ilac22
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
       ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: This prescription is invalid in our system
+        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: tavuk_sell
       satisYapilabilirMi: 1
@@ -16584,13 +16584,13 @@ MonoBehaviour:
       - ilac23
       ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
       ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo. Why is that?
-        cevapDiyalogu: {fileID: 0}
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system. Why is that?
+      - soruButonMetni: This prescription is invalid in our system
         cevapDiyalogu: {fileID: 0}
         animasyonTriggerAdi: 
   - gunAdi: gun2
