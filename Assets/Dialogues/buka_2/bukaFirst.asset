@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
+  m_Name: bukaFirst
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  npcText: H-hello, I came to pick up my eye drops and other prescribed meds.
+  actionTrigger: 
+  choices:
+  - choiceText: ID and prescription please
+    nextNode: {fileID: 11400000, guid: 7c634c3408c1847a5a348605521d45ce, type: 2}
+    musteriyiGonder: 0
+  - choiceText: System is down, come back tomorrow
+    nextNode: {fileID: 0}
+    musteriyiGonder: 1
+  autoNextNode: {fileID: 0}

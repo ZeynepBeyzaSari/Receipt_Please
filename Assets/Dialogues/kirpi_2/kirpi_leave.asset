@@ -10,11 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
-  m_Name: buka_soru
+  m_Name: kirpi_leave
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  npcText: W-well, I'm a chameleon, you know?
+  npcText: Understood, adding it straight to the 'to-do tomorrow' list on my back.
   actionTrigger: 
-  choices:
-  - choiceText: Sooo...
-    nextNode: {fileID: 11400000, guid: 30b15ab307bae40b39627561561e4131, type: 2}
-    musteriyiGonder: 0
+  choices: []
+  autoNextNode: {fileID: 0}

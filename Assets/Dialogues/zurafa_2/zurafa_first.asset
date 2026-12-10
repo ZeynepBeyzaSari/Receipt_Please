@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
+  m_Name: zurafa_first
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  npcText: Hello, I'm here to pick up the medication my doctor prescribed.
+  actionTrigger: 
+  choices:
+  - choiceText: ID and prescription please
+    nextNode: {fileID: 11400000, guid: 5ab81237464ca4f25896c8771427b018, type: 2}
+    musteriyiGonder: 0
+  - choiceText: System is down, come back tomorrow
+    nextNode: {fileID: 11400000, guid: ad87603966df14b2caf2151c089f8009, type: 2}
+    musteriyiGonder: 1
+  autoNextNode: {fileID: 0}

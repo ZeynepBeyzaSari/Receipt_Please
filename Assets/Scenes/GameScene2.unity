@@ -1828,7 +1828,7 @@ MonoBehaviour:
     foto: {fileID: 678313006168677189, guid: ba4a5332b0bc0409e86774eaa1eec045, type: 3}
   - kimlikNo: 98326045345
     adSoyad: Victor Snapper
-    dogumTarihi: 06.11.2004
+    dogumTarihi: 06.11.2002
     foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
   - kimlikNo: 98237498023
     adSoyad: Jeff Bull
@@ -1850,6 +1850,10 @@ MonoBehaviour:
     adSoyad: John Spikes
     dogumTarihi: 08.09.1994
     foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
+  - kimlikNo: 84327634090
+    adSoyad: Jayce Snapper
+    dogumTarihi: 08.07.2004
+    foto: {fileID: 2613641094272406665, guid: 67ab70edc996d478e8c5784a4b420259, type: 3}
   gelenMusteriler:
   - kimlikNo: 1234
     adSoyad: xxx
@@ -3456,7 +3460,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.64, y: 0.0000011213}
+  m_AnchoredPosition: {x: -0.00000014529, y: 0.000000019047}
   m_SizeDelta: {x: 0.7508, y: 0.77505}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &274342655
@@ -10588,7 +10592,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.6, y: 0.0000011213}
+  m_AnchoredPosition: {x: -1.251, y: 0.000000019047}
   m_SizeDelta: {x: 0.7508, y: 0.77505}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &748995840
@@ -14757,8 +14761,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.6028, y: -0.36375}
-  m_SizeDelta: {x: 2.5779, y: 0.8752}
+  m_AnchoredPosition: {x: 0.00047523, y: -0.36375}
+  m_SizeDelta: {x: 3.7845, y: 0.8752}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1079158393
 MonoBehaviour:
@@ -16490,7 +16494,7 @@ MonoBehaviour:
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-    - musteriNotu: timsah_dontsell
+    - musteriNotu: timsah_dontsell(wrong_person)
       satisYapilabilirMi: 0
       evrakTipi: 0
       musteriGorseli: {fileID: -6895263489626433608, guid: 16d40c6bd4da84855af90aafca87d0ab, type: 3}
@@ -16498,7 +16502,7 @@ MonoBehaviour:
       kimlikVerisi:
         kimlikNo: 98326045345
         adSoyad: Victor Snapper
-        dogumTarihi: 06.11.2004
+        dogumTarihi: 06.11.2002
         foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
       receteKodu: hrM7v3
       kirmiziReceteVerisi:
@@ -16542,7 +16546,7 @@ MonoBehaviour:
         dogumTarihi: 
       recetesizIstenenIlaclar:
       - ilac22
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 506dccef607b84a2aa9113c036f8a762, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16573,7 +16577,7 @@ MonoBehaviour:
       recetesizIstenenIlaclar:
       - ilac21
       - ilac23
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 973e7b8245ff4455d972ce24612f481a, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16593,70 +16597,6 @@ MonoBehaviour:
         adSoyad: Pietro Pascal
         dogumTarihi: 21.05.2002
         foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
-      receteKodu: MuVWL9t
-      kirmiziReceteVerisi:
-        receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
-        kimlikNo: 
-        dogumTarihi: 
-      recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records
-        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
-        animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo
-        cevapDiyalogu: {fileID: 11400000, guid: 374fedef719c84e6aa1dff0c3e05dc84, type: 2}
-        animasyonTriggerAdi: RenkDegistir
-      - soruButonMetni: This prescription is invalid in our system
-        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
-        animasyonTriggerAdi: RenkDegistir
-    - musteriNotu: "kaplumbaga_dontsell(foto,re\xE7ete)"
-      satisYapilabilirMi: 1
-      evrakTipi: 1
-      musteriGorseli: {fileID: 6313223830732822270, guid: a477b51269f244e3486c92cdf72b14e1, type: 3}
-      ozelAnimator: {fileID: 9100000, guid: c9bc5a8c4910449d5814cbe5f3c56de7, type: 2}
-      kimlikVerisi:
-        kimlikNo: 74037639850
-        adSoyad: Joshua Wall
-        dogumTarihi: 18.06.2001
-        foto: {fileID: -4075159307643510884, guid: e8eea7d1a02b2443e8fc866d7ea2d599, type: 3}
-      receteKodu: LuE4vk
-      kirmiziReceteVerisi:
-        receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
-        kimlikNo: 
-        dogumTarihi: 
-      recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
-      ozelSorular:
-      - soruButonMetni: Your ID details don't match our system records
-        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
-        animasyonTriggerAdi: 
-      - soruButonMetni: Your appearance doesn't match the ID photo
-        cevapDiyalogu: {fileID: 11400000, guid: a673ec23b3f4411449f069a0b9d0a0c6, type: 2}
-        animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system
-        cevapDiyalogu: {fileID: 11400000, guid: 91eaf8e0694e2c84e998969b652c840d, type: 2}
-        animasyonTriggerAdi: 
-    - musteriNotu: zurafa_dontsell
-      satisYapilabilirMi: 0
-      evrakTipi: 1
-      musteriGorseli: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
-      ozelAnimator: {fileID: 0}
-      kimlikVerisi:
-        kimlikNo: 62363907183
-        adSoyad: Lucius Longneck
-        dogumTarihi: 24.02.2005
-        foto: {fileID: 3258733133912013068, guid: d24ccaf413e404f639f12eb2317a945f, type: 3}
       receteKodu: Tq0nfY8
       kirmiziReceteVerisi:
         receteNo: 
@@ -16668,7 +16608,71 @@ MonoBehaviour:
         kimlikNo: 
         dogumTarihi: 
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: b8287b04397f24317a697ead45be19d3, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: 374fedef719c84e6aa1dff0c3e05dc84, type: 2}
+        animasyonTriggerAdi: RenkDegistir
+      - soruButonMetni: This prescription is invalid in our system
+        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
+        animasyonTriggerAdi: RenkDegistir
+    - musteriNotu: "kaplumbaga_dontsell(foto,re\xE7ete)"
+      satisYapilabilirMi: 0
+      evrakTipi: 1
+      musteriGorseli: {fileID: 6313223830732822270, guid: a477b51269f244e3486c92cdf72b14e1, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: c9bc5a8c4910449d5814cbe5f3c56de7, type: 2}
+      kimlikVerisi:
+        kimlikNo: 74037639850
+        adSoyad: Joshua Wall
+        dogumTarihi: 18.06.2001
+        foto: {fileID: 2910079000857189079, guid: 1770816c4d8cd4526a8906b62821d1da, type: 3}
+      receteKodu: LuE4vkI
+      kirmiziReceteVerisi:
+        receteNo: 
+        doktorAdi: 
+        doktorImzasiMetni: 
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 
+        hastaAdi: 
+        kimlikNo: 
+        dogumTarihi: 
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 403ec120234634456995cbcf54c5a60f, type: 2}
+      ozelSorular:
+      - soruButonMetni: Your ID details don't match our system records
+        cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
+        animasyonTriggerAdi: 
+      - soruButonMetni: Your appearance doesn't match the ID photo
+        cevapDiyalogu: {fileID: 11400000, guid: a673ec23b3f4411449f069a0b9d0a0c6, type: 2}
+        animasyonTriggerAdi: 
+      - soruButonMetni: This prescription is invalid in our system
+        cevapDiyalogu: {fileID: 11400000, guid: 91eaf8e0694e2c84e998969b652c840d, type: 2}
+        animasyonTriggerAdi: 
+    - musteriNotu: zurafa_dontsell(foto)
+      satisYapilabilirMi: 0
+      evrakTipi: 1
+      musteriGorseli: {fileID: -1774928902475645680, guid: 5f8172a351d8144feb814b91ce0116d3, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 5b73d41825d0f604f8e0c17bb939f7f2, type: 2}
+      kimlikVerisi:
+        kimlikNo: 62363907183
+        adSoyad: Lucius Longneck
+        dogumTarihi: 24.02.2005
+        foto: {fileID: 3258733133912013068, guid: d24ccaf413e404f639f12eb2317a945f, type: 3}
+      receteKodu: hrM7v3
+      kirmiziReceteVerisi:
+        receteNo: 
+        doktorAdi: 
+        doktorImzasiMetni: 
+        doktorImzasiGorseli: {fileID: 0}
+        duzenlenmeTarihi: 
+        hastaAdi: 
+        kimlikNo: 
+        dogumTarihi: 
+      recetesizIstenenIlaclar: []
+      ilkDiyalog: {fileID: 11400000, guid: 51bf4bdcf5d8745e8b37b2eeb6910f6d, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 0966fbac4bf29ae49b634443af503d3d, type: 2}
@@ -16701,7 +16705,7 @@ MonoBehaviour:
         dogumTarihi: 
       recetesizIstenenIlaclar:
       - ilac27
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 3741fa493ef7a473cb994b33dc28c20c, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16709,17 +16713,17 @@ MonoBehaviour:
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-    - musteriNotu: timsah_dontsell
+    - musteriNotu: timsah_dontsell(id,name)
       satisYapilabilirMi: 0
       evrakTipi: 1
       musteriGorseli: {fileID: -6895263489626433608, guid: 16d40c6bd4da84855af90aafca87d0ab, type: 3}
       ozelAnimator: {fileID: 9100000, guid: 26182ac75d1654222810b908d4f8d75f, type: 2}
       kimlikVerisi:
-        kimlikNo: 98326045345
+        kimlikNo: 98326945345
         adSoyad: Victor Sneaker
-        dogumTarihi: 06.11.2004
+        dogumTarihi: 06.11.2002
         foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
-      receteKodu: hrM7v3
+      receteKodu: h34Il9
       kirmiziReceteVerisi:
         receteNo: 
         doktorAdi: 
@@ -16730,7 +16734,7 @@ MonoBehaviour:
         kimlikNo: 
         dogumTarihi: 
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 738280277618c44df851a40fd72a0337, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 546b41f19e934334eb754a7ee36bb8a6, type: 2}
@@ -16753,9 +16757,9 @@ MonoBehaviour:
         adSoyad: Britney Chick
         dogumTarihi: 09.05.1991
         foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
-      receteKodu: OAr68vM
+      receteKodu: pLmc5G
       kirmiziReceteVerisi:
-        receteNo: OAr68vM
+        receteNo: pLmc5G
         doktorAdi: "Zeynep Sar\u0131"
         doktorImzasiMetni: XXXXX
         doktorImzasiGorseli: {fileID: 0}
@@ -16764,7 +16768,7 @@ MonoBehaviour:
         kimlikNo: 98734598345
         dogumTarihi: 09.05.1991
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 84ed5dd12d5aa4178abfa171758e62e9, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16775,16 +16779,16 @@ MonoBehaviour:
       - soruButonMetni: This prescription is invalid in our system
         cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
-    - musteriNotu: "boga_dontsell(kreatin)(kimlik ve dg yanl\u0131\u015F)"
-      satisYapilabilirMi: 1
-      evrakTipi: 2
-      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
-      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+    - musteriNotu: boga_dontsell(id ve dg)
+      satisYapilabilirMi: 0
+      evrakTipi: 0
+      musteriGorseli: {fileID: 3335741807913459163, guid: 82ac43c0f20b04fbda6ce5e55e498d18, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 441733c19eca5be49bf6696f97e86a56, type: 2}
       kimlikVerisi:
-        kimlikNo: 98734598345
-        adSoyad: Britney Chick
-        dogumTarihi: 09.05.1991
-        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+        kimlikNo: 98237493023
+        adSoyad: Jeff Bull
+        dogumTarihi: 23.08.1999
+        foto: {fileID: -4158388484731640974, guid: 3b9906e0d5d75418687e60f43b1c4e9d, type: 3}
       receteKodu: OAr68vM
       kirmiziReceteVerisi:
         receteNo: OAr68vM
@@ -16795,8 +16799,9 @@ MonoBehaviour:
         hastaAdi: Britney Chick
         kimlikNo: 98734598345
         dogumTarihi: 09.05.1991
-      recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      recetesizIstenenIlaclar:
+      - 24
+      ilkDiyalog: {fileID: 11400000, guid: d65378404af364447890fe4e69460645, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5a2016b577acb7d43b9eabe38da2c8ad, type: 2}
@@ -16807,17 +16812,17 @@ MonoBehaviour:
       - soruButonMetni: This prescription is invalid in our system
         cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
-    - musteriNotu: kaplumbaga_sell(ayarla)
+    - musteriNotu: kaplumbaga_sell
       satisYapilabilirMi: 1
       evrakTipi: 1
-      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
-      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      musteriGorseli: {fileID: 6313223830732822270, guid: a477b51269f244e3486c92cdf72b14e1, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: c9bc5a8c4910449d5814cbe5f3c56de7, type: 2}
       kimlikVerisi:
-        kimlikNo: 98734598345
-        adSoyad: Britney Chick
-        dogumTarihi: 09.05.1991
-        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
-      receteKodu: OAr68vM
+        kimlikNo: 74037639850
+        adSoyad: Joshua Wall
+        dogumTarihi: 18.06.2001
+        foto: {fileID: -4075159307643510884, guid: e8eea7d1a02b2443e8fc866d7ea2d599, type: 3}
+      receteKodu: MuVWL9t
       kirmiziReceteVerisi:
         receteNo: OAr68vM
         doktorAdi: "Zeynep Sar\u0131"
@@ -16828,7 +16833,7 @@ MonoBehaviour:
         kimlikNo: 98734598345
         dogumTarihi: 09.05.1991
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 1b9f0d23718da4e9e9ad1f3ef4fcbe2f, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16839,28 +16844,28 @@ MonoBehaviour:
       - soruButonMetni: This prescription is invalid in our system
         cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
-    - musteriNotu: timsah_sell(ayarla)
+    - musteriNotu: timsah_sell
       satisYapilabilirMi: 1
       evrakTipi: 2
-      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
-      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      musteriGorseli: {fileID: -6895263489626433608, guid: 16d40c6bd4da84855af90aafca87d0ab, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 26182ac75d1654222810b908d4f8d75f, type: 2}
       kimlikVerisi:
-        kimlikNo: 98734598345
-        adSoyad: Britney Chick
-        dogumTarihi: 09.05.1991
-        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
-      receteKodu: OAr68vM
+        kimlikNo: 84327634090
+        adSoyad: Jayce Snapper
+        dogumTarihi: 08.07.2004
+        foto: {fileID: 2613641094272406665, guid: 67ab70edc996d478e8c5784a4b420259, type: 3}
+      receteKodu: LuE4vK
       kirmiziReceteVerisi:
-        receteNo: OAr68vM
+        receteNo: LuE4vK
         doktorAdi: "Zeynep Sar\u0131"
         doktorImzasiMetni: XXXXX
         doktorImzasiGorseli: {fileID: 0}
         duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Britney Chick
-        kimlikNo: 98734598345
-        dogumTarihi: 09.05.1991
+        hastaAdi: Jayce Snapper
+        kimlikNo: 84327634090
+        dogumTarihi: 08.07.2004
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 0824c55363200404cb958ed787276960, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -16872,15 +16877,15 @@ MonoBehaviour:
         cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: "kirpi_dontsell(k\u0131rm\u0131z\u0131yanl\u0131\u015F)"
-      satisYapilabilirMi: 1
+      satisYapilabilirMi: 0
       evrakTipi: 2
-      musteriGorseli: {fileID: 5837055408681009814, guid: f3ffad1214f19d6428d1a4acab2ee8bb, type: 3}
-      ozelAnimator: {fileID: 9100000, guid: 9219d3a1b022db443a3dd123934fb240, type: 2}
+      musteriGorseli: {fileID: 3335458896501562015, guid: 8e421e0fe3a17483f89526e4b5fbcea2, type: 3}
+      ozelAnimator: {fileID: 9100000, guid: 1e5034c1ace7e43198288e718b9a3916, type: 2}
       kimlikVerisi:
-        kimlikNo: 98734598345
-        adSoyad: Britney Chick
-        dogumTarihi: 09.05.1991
-        foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
+        kimlikNo: 58943806439
+        adSoyad: John Spikes
+        dogumTarihi: 08.09.1994
+        foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
       receteKodu: OAr68vM
       kirmiziReceteVerisi:
         receteNo: OAr68vM
@@ -16888,11 +16893,11 @@ MonoBehaviour:
         doktorImzasiMetni: XXXXX
         doktorImzasiGorseli: {fileID: 0}
         duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Britney Chick
+        hastaAdi: John Spikes
         kimlikNo: 98734598345
-        dogumTarihi: 09.05.1991
+        dogumTarihi: 08.09.1994
       recetesizIstenenIlaclar: []
-      ilkDiyalog: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
+      ilkDiyalog: {fileID: 11400000, guid: 8c65739255e4248a596a645dc576926c, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
         cevapDiyalogu: {fileID: 11400000, guid: 5c3c2ca57d40b884b830146ed4c2d6be, type: 2}
@@ -17100,7 +17105,7 @@ MonoBehaviour:
     acilacagiGun: 1
     acikMi: 1
   - ilacAdi: ilac24
-    ilacGorseli: {fileID: 4935375365534944146, guid: fa1bee121dc4745a5b0a140eda1e2e8b, type: 3}
+    ilacGorseli: {fileID: -3489725452031866270, guid: d473e0f040e727e458f8bff56f49c04b, type: 3}
     satisFiyati: 20
     alisFiyati: 15
     acilacagiGun: 1
@@ -17199,7 +17204,7 @@ MonoBehaviour:
     - gonderen: Eczacilar Odasi
       konu: Yeni Ilac Sevkiyati
       icerik: "Bug\xFCnden itibaren 3 yeni ila\xE7 sat\u0131\u015Fa sunulmu\u015Ftur.
-        Deneme ama\xE7l\u0131 raflar\u0131n\u0131za 3 adet \xFCcretsiz g\xF6nderilmi\u015Ftir.
+        Deneme ama\xE7l\u0131 raflar\u0131n\u0131za 2 adet \xFCcretsiz g\xF6nderilmi\u015Ftir.
         \n\nK\u0131rm\u0131z\u0131 re\xE7eteli ila\xE7 kilidi a\xE7\u0131lm\u0131\u015Ft\u0131r.
         K\u0131rm\u0131z\u0131 re\xE7etenin ge\xE7erlilik s\xFCresi 3 g\xFCnd\xFCr.
         \xDCretim tarihine dikkat ediniz"
@@ -17207,6 +17212,21 @@ MonoBehaviour:
       - ilac6
       - ilac7
       - ilac8
+      hediyeDenemeStogu: 2
+  - gunNotu: Day3Finished
+    mailler:
+    - gonderen: Eczacilar Odasi
+      konu: Yeni Ilac Sevkiyati
+      icerik: "Bug\xFCnden itibaren 4 yeni ila\xE7 sat\u0131\u015Fa sunulmu\u015Ftur.
+        Deneme ama\xE7l\u0131 raflar\u0131n\u0131za 2 adet \xFCcretsiz g\xF6nderilmi\u015Ftir.
+        \n\nK\u0131rm\u0131z\u0131 re\xE7eteli ila\xE7 kilidi a\xE7\u0131lm\u0131\u015Ft\u0131r.
+        K\u0131rm\u0131z\u0131 re\xE7etenin ge\xE7erlilik s\xFCresi 3 g\xFCnd\xFCr.
+        \xDCretim tarihine dikkat ediniz"
+      acilacakIlacAdlari:
+      - ilac9
+      - ilac10
+      - ilac11
+      - ilac12
       hediyeDenemeStogu: 2
 --- !u!114 &1267349483
 MonoBehaviour:
@@ -23834,7 +23854,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.88, y: 0.0000011213}
+  m_AnchoredPosition: {x: 1.219, y: 0.000000019047}
   m_SizeDelta: {x: 0.7508, y: 0.77505}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1667933744
@@ -25495,7 +25515,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
   gunBittiPanel: {fileID: 1386774742}
   saatText: {fileID: 249875123}
-  mesaiSuresiDakika: 1
+  mesaiSuresiDakika: 4.5
   baslangicSaati: 9
   bitisSaati: 18
   gecenSure: 0
@@ -27082,59 +27102,61 @@ MonoBehaviour:
   txtHataMesaji: {fileID: 1007947251}
   receteListesi:
   - receteNo: Tq0nfY8
-    doktorAdi: "Doktor ismi: Zeynep Beyza Sar\u0131"
-    hastaBelirtileri: "Belirtiler: Ba\u015F d\xF6nmesi, stres "
+    doktorAdi: "Doktor ismi: Zeynep Sar\u0131"
+    hastaBelirtileri: 'Belirtiler: '
     gerekliIlaclar:
+    - ilacAdi: ilac3
+      ilacGorseli: {fileID: -3952791116972642806, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac1
-      ilacGorseli: {fileID: 1224546082371320425, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac2
-      ilacGorseli: {fileID: -4582976735730719813, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+      ilacGorseli: {fileID: -1909195667483856178, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: hrM7v3
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
-    - ilacAdi: ilac6
-      ilacGorseli: {fileID: 2852589003348681495, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac2
+      ilacGorseli: {fileID: 8812913947513954857, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: h34Il9
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
-    - ilacAdi: ilac1
-      ilacGorseli: {fileID: 1224546082371320425, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac3
-      ilacGorseli: {fileID: 4059320866468594623, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac5
+      ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+    - ilacAdi: ilac4
+      ilacGorseli: {fileID: -6745220223112628996, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: pLmc5G
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
+    - ilacAdi: ilac7
+      ilacGorseli: {fileID: -535802443018051873, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+    - ilacAdi: ilac8
+      ilacGorseli: {fileID: -6220005186980099516, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac5
-      ilacGorseli: {fileID: -388584391562521530, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac3
-      ilacGorseli: {fileID: 4059320866468594623, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+      ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: MuVWL9t
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
-    - ilacAdi: ilac4
-      ilacGorseli: {fileID: -2462277012453735827, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac5
+      ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+    - ilacAdi: ilac2
+      ilacGorseli: {fileID: 8812913947513954857, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: LuE4vK
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
-    - ilacAdi: ilac6
-      ilacGorseli: {fileID: 2852589003348681495, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac2
-      ilacGorseli: {fileID: -4582976735730719813, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac7
-      ilacGorseli: {fileID: 4135143981711164054, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac8
+      ilacGorseli: {fileID: -6220005186980099516, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+    - ilacAdi: ilac5
+      ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: OAr68vM
     doktorAdi: 'Doktor ismi:'
     hastaBelirtileri: 'Belirtiler:'
     gerekliIlaclar:
-    - ilacAdi: ilac10
-      ilacGorseli: {fileID: -372161068304939535, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
-    - ilacAdi: ilac8
-      ilacGorseli: {fileID: 695136177222496752, guid: 16241ebc4538683418c8b88d5c4c2617, type: 3}
+    - ilacAdi: ilac4
+      ilacGorseli: {fileID: -6745220223112628996, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+    - ilacAdi: ilac7
+      ilacGorseli: {fileID: -535802443018051873, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
 --- !u!224 &1975746405 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2731972388224473435, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
