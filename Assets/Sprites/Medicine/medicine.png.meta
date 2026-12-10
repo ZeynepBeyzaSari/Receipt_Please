@@ -1,0 +1,692 @@
+fileFormatVersion: 2
+guid: fa1bee121dc4745a5b0a140eda1e2e8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2619156217251398772
+    second: medicine_0
+  - first:
+      213: 4475158985010180414
+    second: medicine_1
+  - first:
+      213: -6652997571571404872
+    second: medicine_2
+  - first:
+      213: 6118073834057223280
+    second: medicine_3
+  - first:
+      213: 8700853174068579197
+    second: medicine_4
+  - first:
+      213: -3859383977727057177
+    second: medicine_5
+  - first:
+      213: 4207960806872506632
+    second: medicine_6
+  - first:
+      213: -869888556049461507
+    second: medicine_7
+  - first:
+      213: -7620509288184559930
+    second: medicine_8
+  - first:
+      213: 2684361806844123849
+    second: medicine_9
+  - first:
+      213: 3441578848481399490
+    second: medicine_10
+  - first:
+      213: 2424699381510546112
+    second: medicine_11
+  - first:
+      213: 4614931729783955140
+    second: medicine_12
+  - first:
+      213: -6137669686262545120
+    second: medicine_13
+  - first:
+      213: 8821012786166149467
+    second: medicine_14
+  - first:
+      213: 4935375365534944146
+    second: medicine_15
+  - first:
+      213: -1768521019588504726
+    second: medicine_16
+  - first:
+      213: -4314602311481701241
+    second: medicine_17
+  - first:
+      213: 156023727869713653
+    second: medicine_18
+  - first:
+      213: -8630488691991860475
+    second: medicine_19
+  - first:
+      213: -4120704785294715958
+    second: medicine_20
+  - first:
+      213: -8433571307563771557
+    second: medicine_21
+  - first:
+      213: -1051204028428025752
+    second: medicine_22
+  - first:
+      213: -8247618666637450083
+    second: medicine_23
+  - first:
+      213: 5881020648630263510
+    second: medicine_24
+  - first:
+      213: -6583927575597683547
+    second: medicine_25
+  - first:
+      213: 7478017254108893597
+    second: medicine_26
+  - first:
+      213: -3391243555527483780
+    second: medicine_27
+  - first:
+      213: -7043405181439750992
+    second: medicine_28
+  - first:
+      213: 3078494862087422903
+    second: medicine_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: medicine_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 531
+        width: 86
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4748684e3bc195420800000000000000
+      internalID: 2619156217251398772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 532
+        width: 95
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31fdeee265fa1e30800000000000000
+      internalID: 4475158985010180414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_2
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 534
+        width: 88
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf23fe25fdcba3a0800000000000000
+      internalID: -6652997571571404872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 532
+        width: 99
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cc794bcb3c7e450800000000000000
+      internalID: 6118073834057223280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_4
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 531
+        width: 97
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b003bdcd3afb870800000000000000
+      internalID: 8700853174068579197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_5
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 534
+        width: 116
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2aebb58b6b07ac0800000000000000
+      internalID: -3859383977727057177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_6
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 534
+        width: 86
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe8e7697f88de3f0800000000000000
+      internalID: -869888556049461507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_7
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 297
+        width: 119
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b8ce70fb9fd7440800000000000000
+      internalID: 4935375365534944146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_8
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 297
+        width: 95
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a639d91b083f477e0800000000000000
+      internalID: -1768521019588504726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 313
+        width: 154
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcd43cf0ce4a2200800000000000000
+      internalID: 156023727869713653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_10
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 310
+        width: 94
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50baccbc2485a3880800000000000000
+      internalID: -8630488691991860475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_11
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 322
+        width: 151
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3914884d050d6c0800000000000000
+      internalID: -4120704785294715958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_12
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 299
+        width: 62
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b591cb8249fe5fa80800000000000000
+      internalID: -8433571307563771557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_13
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 319
+        width: 152
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8608613718f5961f0800000000000000
+      internalID: -1051204028428025752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_14
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 73
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a13c35829a8d80800000000000000
+      internalID: -8247618666637450083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 75
+        width: 151
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de1856fe159d9150800000000000000
+      internalID: 5881020648630263510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_16
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 70
+        width: 75
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ace99dc0c031a4a0800000000000000
+      internalID: -6583927575597683547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_17
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 82
+        width: 147
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d911767821147c760800000000000000
+      internalID: 7478017254108893597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_18
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 91
+        width: 143
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e93fd24f1efe0d0800000000000000
+      internalID: -3391243555527483780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_19
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 91
+        width: 144
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc43271e4cc04e90800000000000000
+      internalID: -7043405181439750992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: medicine_20
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 90
+        width: 144
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3069934c209ba20800000000000000
+      internalID: 3078494862087422903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 39104fd335a754c71ad56792f569af20
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      medicine_0: 2619156217251398772
+      medicine_1: 4475158985010180414
+      medicine_10: -8630488691991860475
+      medicine_11: -4120704785294715958
+      medicine_12: -8433571307563771557
+      medicine_13: -1051204028428025752
+      medicine_14: -8247618666637450083
+      medicine_15: 5881020648630263510
+      medicine_16: -6583927575597683547
+      medicine_17: 7478017254108893597
+      medicine_18: -3391243555527483780
+      medicine_19: -7043405181439750992
+      medicine_2: -6652997571571404872
+      medicine_20: 3078494862087422903
+      medicine_3: 6118073834057223280
+      medicine_4: 8700853174068579197
+      medicine_5: -3859383977727057177
+      medicine_6: -869888556049461507
+      medicine_7: 4935375365534944146
+      medicine_8: -1768521019588504726
+      medicine_9: 156023727869713653
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
