@@ -1326,7 +1326,12 @@ public class CustomerManager : MonoBehaviour
     {
         if (customerSprite != null) customerSprite.SetActive(false);
         if (soruPaneli != null) soruPaneli.SetActive(false);
-        BildirimGuncelle("");
+
+        if (pcPowerController != null && !pcPowerController.AcikMi())
+            BildirimGuncelle(pcPowerController.baslangicMesaji);
+        else
+            BildirimGuncelle("");
+
         ButonlariBagla();
         MasaButonlariniAyarla(false);
     }
@@ -1358,7 +1363,7 @@ public class CustomerManager : MonoBehaviour
         if (btnSatma != null) btnSatma.interactable = aktifMi;
     }
 
-    private void BildirimGuncelle(string mesaj)
+    public void BildirimGuncelle(string mesaj)
     {
         if (txtBildirimMesaji != null)
         {

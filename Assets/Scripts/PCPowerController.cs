@@ -1,55 +1,3 @@
-/*using UnityEngine;
-using UnityEngine.UI;
-
-public class PCPowerController : MonoBehaviour
-{
-    [Header("Guc Dugmesi ve Siyah Ekran")]
-    public Button gucButonu;
-    public GameObject siyahEkranObjesi; // Hazir siyah ekran assetinin oldugu Image objesi
-
-    [Header("Kapaninca Gizlenecek Ic Elemanlar")]
-    public GameObject[] ekranIcerikleri; // Sol sekmeler, icerik sayfalari, pencere vb.
-
-    private bool pcAcik = true;
-
-    private void Start()
-    {
-        if (gucButonu != null)
-        {
-            gucButonu.onClick.RemoveAllListeners();
-            gucButonu.onClick.AddListener(GucDegistir);
-        }
-
-        DurumuUygula();
-    }
-
-    public void GucDegistir()
-    {
-        pcAcik = !pcAcik;
-        DurumuUygula();
-    }
-
-    private void DurumuUygula()
-    {
-        // PC kapaliysa siyah ekrani ac, aciksa kapat
-        if (siyahEkranObjesi != null)
-        {
-            siyahEkranObjesi.SetActive(!pcAcik);
-        }
-
-        // Icindeki tum UI elemanlarini kapat/ac (kapaninca gorunmez ve tiklanamaz olur)
-        if (ekranIcerikleri != null)
-        {
-            foreach (GameObject icerik in ekranIcerikleri)
-            {
-                if (icerik != null)
-                {
-                    icerik.SetActive(pcAcik);
-                }
-            }
-        }
-    }
-}*/
 /*
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -203,6 +151,7 @@ public class PCPowerTiklama : MonoBehaviour, IPointerClickHandler
     }
 }
 */
+/*
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -333,6 +282,191 @@ public class PCPowerController : MonoBehaviour
             siyahEkran.SetActive(true);
 
         IcEkraniKilitle(true);
+    }
+
+    private void IcEkraniKilitle(bool kilitliMi)
+    {
+        if (icEkranGruplari == null) return;
+
+        foreach (CanvasGroup cg in icEkranGruplari)
+        {
+            if (cg == null) continue;
+            cg.blocksRaycasts = !kilitliMi;
+            cg.interactable = !kilitliMi;
+        }
+    }
+
+    public bool AcikMi()
+    {
+        return acikMi;
+    }
+}
+
+public class PCPowerTiklama : MonoBehaviour, IPointerClickHandler
+{
+    public PCPowerController controller;
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (controller != null)
+            controller.DurumDegistir();
+    }
+}
+*/
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+public class PCPowerController : MonoBehaviour
+{
+    [Header("Yoneticiler")]
+    public CustomerManager customerManager;
+    public TimeManager timeManager;
+
+    [Header("PC Parcalari")]
+    public GameObject siyahEkran;             // Siyah_Ekran (kapali ekran gorseli)
+    public Button btnPcGuc;                   // Btn_PC_Guc (acma/kapama dugmesi)
+    public CanvasGroup[] icEkranGruplari;     // Kilitlenecek ic paneller (TabButtonsPanel, ContentPages)
+
+    [Header("Baslangic Ipucu Mesaji")]
+    public string baslangicMesaji = "Mesaiyi baslatmak icin PC guc dugmesine basin.";
+    public GameObject ozelIpucuObjesi;        // Opsiyonel: Alt bildirim disinda ayri bir yazi objesi kullanirsan buraya ver
+
+    private bool acikMi = false;
+    private bool gununIlkMusterisiGeldi = false;
+
+    private void Awake()
+    {
+        if (customerManager == null)
+            customerManager = FindFirstObjectByType<CustomerManager>(FindObjectsInactive.Include);
+
+        if (timeManager == null)
+            timeManager = FindFirstObjectByType<TimeManager>(FindObjectsInactive.Include);
+
+        if (siyahEkran == null)
+        {
+            Transform t = AltObjeyiBul(transform, "Siyah_Ekran");
+            if (t != null) siyahEkran = t.gameObject;
+        }
+
+        if (btnPcGuc == null)
+        {
+            Transform t = AltObjeyiBul(transform, "Btn_PC_Guc");
+            if (t != null) btnPcGuc = t.GetComponent<Button>();
+        }
+    }
+
+    private Transform AltObjeyiBul(Transform kok, string arananAd)
+    {
+        foreach (Transform cocuk in kok.GetComponentsInChildren<Transform>(true))
+        {
+            if (cocuk.name == arananAd) return cocuk;
+        }
+        return null;
+    }
+
+    private void Start()
+    {
+        if (btnPcGuc != null)
+        {
+            btnPcGuc.onClick.RemoveListener(DurumDegistir);
+            btnPcGuc.onClick.AddListener(DurumDegistir);
+            GucTusunuKilittenKoru(btnPcGuc.gameObject);
+        }
+        else
+        {
+            Transform t = AltObjeyiBul(transform, "Btn_PC_Guc");
+            if (t != null)
+            {
+                GucTusunuKilittenKoru(t.gameObject);
+                PCPowerTiklama algilayici = t.GetComponent<PCPowerTiklama>();
+                if (algilayici == null)
+                    algilayici = t.gameObject.AddComponent<PCPowerTiklama>();
+                algilayici.controller = this;
+            }
+        }
+
+        YeniGuneSifirla();
+    }
+
+    private void GucTusunuKilittenKoru(GameObject hedef)
+    {
+        CanvasGroup cg = hedef.GetComponent<CanvasGroup>();
+        if (cg == null)
+            cg = hedef.AddComponent<CanvasGroup>();
+
+        cg.ignoreParentGroups = true;
+        cg.blocksRaycasts = true;
+        cg.interactable = true;
+    }
+
+    public void YeniGuneSifirla()
+    {
+        gununIlkMusterisiGeldi = false;
+        PcKapat();
+        IpucuMesajiniGoster();
+    }
+
+    public void DurumDegistir()
+    {
+        if (acikMi)
+            PcKapat();
+        else
+            PcAc();
+    }
+
+    public void PcAc()
+    {
+        acikMi = true;
+
+        if (siyahEkran != null)
+            siyahEkran.SetActive(false);
+
+        IcEkraniKilitle(false);
+        IpucuMesajiniGizle();
+
+        if (!gununIlkMusterisiGeldi)
+        {
+            gununIlkMusterisiGeldi = true;
+
+            if (timeManager != null)
+            {
+                timeManager.MesaiyiBaslat();
+            }
+
+            if (customerManager != null)
+            {
+                customerManager.IlkMusteriyiGetir();
+            }
+        }
+    }
+
+    public void PcKapat()
+    {
+        acikMi = false;
+
+        if (siyahEkran != null)
+            siyahEkran.SetActive(true);
+
+        IcEkraniKilitle(true);
+    }
+
+    private void IpucuMesajiniGoster()
+    {
+        if (ozelIpucuObjesi != null)
+            ozelIpucuObjesi.SetActive(true);
+
+        if (customerManager != null)
+            customerManager.BildirimGuncelle(baslangicMesaji);
+    }
+
+    private void IpucuMesajiniGizle()
+    {
+        if (ozelIpucuObjesi != null)
+            ozelIpucuObjesi.SetActive(false);
+
+        if (customerManager != null)
+            customerManager.BildirimGuncelle("");
     }
 
     private void IcEkraniKilitle(bool kilitliMi)
