@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class TabletController : MonoBehaviour
@@ -18,7 +19,6 @@ public class TabletController : MonoBehaviour
         {
             if (tabletPanel.activeSelf)
             {
-                TabletKapat();
                 return;
             }
 
