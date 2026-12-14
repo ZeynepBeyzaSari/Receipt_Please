@@ -19509,6 +19509,9 @@ MonoBehaviour:
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
+      - soruButonMetni: What was your suplements. Can you repeat
+        cevapDiyalogu: {fileID: 11400000, guid: 99ffe8cc4d7174a5d87c196cb745be57, type: 2}
+        animasyonTriggerAdi: 
     - musteriNotu: timsah_dontsell(wrong_person)
       satisYapilabilirMi: 0
       evrakTipi: 0
@@ -19538,6 +19541,9 @@ MonoBehaviour:
         animasyonTriggerAdi: 
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: fc62979ee0f63794dbb638f85cfb0e1c, type: 2}
+        animasyonTriggerAdi: 
+      - soruButonMetni: What was your suplements. Can you repeat
+        cevapDiyalogu: {fileID: 11400000, guid: e841881e4215b42159c3404f047daf17, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: boga_sell
       satisYapilabilirMi: 1
@@ -19569,6 +19575,9 @@ MonoBehaviour:
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
+      - soruButonMetni: What was your suplements. Can you repeat
+        cevapDiyalogu: {fileID: 11400000, guid: 76f81b803fd1145f984c2b2bb4a9de3f, type: 2}
+        animasyonTriggerAdi: 
     - musteriNotu: tavuk_sell
       satisYapilabilirMi: 1
       evrakTipi: 0
@@ -19599,6 +19608,9 @@ MonoBehaviour:
         animasyonTriggerAdi: 
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
+        animasyonTriggerAdi: 
+      - soruButonMetni: What was your suplements. Can you repeat
+        cevapDiyalogu: {fileID: 11400000, guid: 634e25639893549e5a6c42c1e6671fba, type: 2}
         animasyonTriggerAdi: 
   - gunAdi: gun2
     musteriler:
@@ -19824,8 +19836,8 @@ MonoBehaviour:
       - soruButonMetni: Your appearance doesn't match the ID photo
         cevapDiyalogu: {fileID: 11400000, guid: 90dfa8b938f21cc4aa58d14ffb50fc62, type: 2}
         animasyonTriggerAdi: 
-      - soruButonMetni: This prescription is invalid in our system
-        cevapDiyalogu: {fileID: 11400000, guid: 0d8bf8df04475fb46bc7cdd1bc373feb, type: 2}
+      - soruButonMetni: What was your suplements. Can you repeat
+        cevapDiyalogu: {fileID: 11400000, guid: 909b41f06911a44d5a1ec2abe18b9492, type: 2}
         animasyonTriggerAdi: 
     - musteriNotu: kaplumbaga_sell
       satisYapilabilirMi: 1
