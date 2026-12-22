@@ -145,12 +145,12 @@ TextureImporter:
       name: ecxane_pc_arayuz1_1
       rect:
         serializedVersion: 2
-        x: 250
-        y: 327
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 41
+        y: 257
+        width: 7
+        height: 9
+      alignment: 9
+      pivot: {x: 0.51421154, y: 0.49999747}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
