@@ -4,16 +4,17 @@ using UnityEngine.SceneManagement;
 public class MainMenuManager : MonoBehaviour
 {
     [Header("Oyun Sahnesi Adi")]
-    public string oyunSahneAdi = "SampleScene"; // Kendi oyun sahnenin tam adini buraya yaz
+    public string oyunSahneAdi = "SampleScene";
 
-    // START TUSU: Kayit varsa kaldigi gunden devam eder, yoksa 1. gunden baslar
+    [Header("Sozlesme Paneli")]
+    public GameObject panelSozlesme; // <-- Eksik olan satir bu
+
     public void StartOyunuBaslat()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(oyunSahneAdi);
     }
 
-    // RESTART TUSU: JSON kayit dosyasini siler ve 1. gunden sifirdan baslatir
     public void RestartOyunuSifirla()
     {
         Time.timeScale = 1f;
@@ -21,13 +22,24 @@ public class MainMenuManager : MonoBehaviour
         SceneManager.LoadScene(oyunSahneAdi);
     }
 
-    // OPTIONS TUSU: Simdilik bos, ileride ses/ayar paneli eklenebilir
+    public void RestartIcinSozlesmeAc()
+    {
+        Time.timeScale = 1f;
+        SaveManager.KaydiSil();
+
+        PlayerPrefs.DeleteKey("SozlesmeImzalandi");
+        PlayerPrefs.DeleteKey("OyuncuIsmi");
+        PlayerPrefs.Save();
+
+        if (panelSozlesme != null)
+            panelSozlesme.SetActive(true);
+    }
+
     public void OptionsAc()
     {
         Debug.Log("Options butonuna basildi.");
     }
 
-    // QUIT TUSU: Oyundan cikar
     public void QuitOyundanCik()
     {
         Debug.Log("Oyundan cikiliyor...");

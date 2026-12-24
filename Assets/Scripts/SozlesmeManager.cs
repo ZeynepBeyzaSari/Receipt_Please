@@ -284,13 +284,16 @@ public class SozlesmeManager : MonoBehaviour
     // MainMenu'deki RESTART butonu bu metodu cagirir
     public void YenidenBaslatSozlesmeAc()
     {
+        Time.timeScale = 1f;
+        SaveManager.KaydiSil(); // <-- eczane_save.json dosyasini silen eksik satir!
+
         PlayerPrefs.DeleteKey(SOZLESME_IMZALANDI_KEY);
         PlayerPrefs.DeleteKey(OYUNCU_ADI_KEY);
-        // Ileride gun/para kaydi eklersen onu da burada DeleteKey ile silebilirsin
         PlayerPrefs.Save();
 
         SozlesmePaneliniGoster();
     }
+
 
     private void SozlesmePaneliniGoster()
     {

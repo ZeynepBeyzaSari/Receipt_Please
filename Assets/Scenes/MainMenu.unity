@@ -287,6 +287,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
   oyunSahneAdi: GameScene2
+  panelSozlesme: {fileID: 528744886}
 --- !u!4 &115130923
 Transform:
   m_ObjectHideFlags: 0
@@ -2530,8 +2531,8 @@ MonoBehaviour:
     4.
     BREAKS/HEALTH: In theory only. No fainting.
 
-    5. FINES: On you. Deducted
-    from future sandwiches.
+    5. FINES: On you. Deducted from
+    future sandwiches.
 
     6. DAYS OFF: Denied in advance. We are family.
 
@@ -2549,7 +2550,7 @@ MonoBehaviour:
     11. QUITTING: Early quit? Repay meals
     & transit.
 
-    
+
 
     Accept all terms? Sign below.
 

@@ -684,8 +684,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "RE\xC7ETE SORGULAMA "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -709,8 +709,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1295,10 +1295,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "ECZANE B\u0130LG\u0130 S\u0130STEM\u0130"
+  m_text: 'PHARMACY INFORMATION SYSTEM '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1322,8 +1322,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4268,10 +4268,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "HASTA B\u0130LG\u0130LER\u0130"
+  m_text: PATIENT INFORMATION
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4295,8 +4295,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -8309,7 +8309,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 28153785}
-  - {fileID: 1971985233}
   m_Father: {fileID: 489757025}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -14086,7 +14085,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &851898318
 RectTransform:
   m_ObjectHideFlags: 0
@@ -20466,14 +20465,17 @@ MonoBehaviour:
         foto: {fileID: 678313006168677189, guid: ba4a5332b0bc0409e86774eaa1eec045, type: 3}
       receteKodu: Tq0nfY8
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - ilac20
       - ilac21
@@ -20500,14 +20502,17 @@ MonoBehaviour:
         foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
       receteKodu: hrM7v3
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - ilac25
       ilkDiyalog: {fileID: 11400000, guid: 34118f071bdce6d4eaf7f826179f6f9b, type: 2}
@@ -20533,14 +20538,17 @@ MonoBehaviour:
         foto: {fileID: -4158388484731640974, guid: 3b9906e0d5d75418687e60f43b1c4e9d, type: 3}
       receteKodu: h34Il9
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - ilac22
       ilkDiyalog: {fileID: 11400000, guid: 506dccef607b84a2aa9113c036f8a762, type: 2}
@@ -20566,14 +20574,17 @@ MonoBehaviour:
         foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
       receteKodu: pLmc5G
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - ilac21
       - ilac23
@@ -20602,14 +20613,17 @@ MonoBehaviour:
         foto: {fileID: -1915185363545561175, guid: 538d5b8ad88d840d68eacc09d622895c, type: 3}
       receteKodu: Tq0nfY8
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: b8287b04397f24317a697ead45be19d3, type: 2}
       ozelSorular:
@@ -20634,14 +20648,17 @@ MonoBehaviour:
         foto: {fileID: 2910079000857189079, guid: 1770816c4d8cd4526a8906b62821d1da, type: 3}
       receteKodu: LuE4vkI
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 403ec120234634456995cbcf54c5a60f, type: 2}
       ozelSorular:
@@ -20666,14 +20683,17 @@ MonoBehaviour:
         foto: {fileID: 3258733133912013068, guid: d24ccaf413e404f639f12eb2317a945f, type: 3}
       receteKodu: hrM7v3
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 51bf4bdcf5d8745e8b37b2eeb6910f6d, type: 2}
       ozelSorular:
@@ -20698,14 +20718,17 @@ MonoBehaviour:
         foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
       receteKodu: OAr68vM
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - ilac27
       ilkDiyalog: {fileID: 11400000, guid: 3741fa493ef7a473cb994b33dc28c20c, type: 2}
@@ -20728,14 +20751,17 @@ MonoBehaviour:
         foto: {fileID: -8707938332736600850, guid: 2359132878c9c419dbb7759c0b680eaa, type: 3}
       receteKodu: h34Il9
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: 
-        doktorAdi: 
-        doktorImzasiMetni: 
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 
-        hastaAdi: 
         kimlikNo: 
+        hastaAdi: 
         dogumTarihi: 
+        duzenlenmeTarihi: 
+        doktorAdi: 
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 738280277618c44df851a40fd72a0337, type: 2}
       ozelSorular:
@@ -20762,14 +20788,17 @@ MonoBehaviour:
         foto: {fileID: 8564730365313144787, guid: 17e5310fc8f1945c6aadc557b98cf490, type: 3}
       receteKodu: pLmc5G
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: pLmc5G
-        doktorAdi: "Zeynep Sar\u0131"
-        doktorImzasiMetni: XXXXX
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Britney Chick
         kimlikNo: 98734598345
+        hastaAdi: Britney Chick
         dogumTarihi: 09.05.1991
+        duzenlenmeTarihi: 02.06.20XX
+        doktorAdi: 'Dr. Victor Crane '
+        doktorImzasiGorseli: {fileID: -1112522650103621307, guid: ec0c603af4165324eaa0939baa533ede, type: 3}
+        onayMuhruGorseli: {fileID: -7684094196345438853, guid: dff7ce2b79d816044814e81075806dcd, type: 3}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 84ed5dd12d5aa4178abfa171758e62e9, type: 2}
       ozelSorular:
@@ -20794,14 +20823,17 @@ MonoBehaviour:
         foto: {fileID: -4158388484731640974, guid: 3b9906e0d5d75418687e60f43b1c4e9d, type: 3}
       receteKodu: OAr68vM
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: OAr68vM
-        doktorAdi: "Zeynep Sar\u0131"
-        doktorImzasiMetni: XXXXX
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Britney Chick
         kimlikNo: 98734598345
+        hastaAdi: Britney Chick
         dogumTarihi: 09.05.1991
+        duzenlenmeTarihi: 02.06.20XX
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
       - 24
       ilkDiyalog: {fileID: 11400000, guid: d65378404af364447890fe4e69460645, type: 2}
@@ -20827,14 +20859,17 @@ MonoBehaviour:
         foto: {fileID: -4075159307643510884, guid: e8eea7d1a02b2443e8fc866d7ea2d599, type: 3}
       receteKodu: MuVWL9t
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: OAr68vM
-        doktorAdi: "Zeynep Sar\u0131"
-        doktorImzasiMetni: XXXXX
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Britney Chick
         kimlikNo: 98734598345
+        hastaAdi: Britney Chick
         dogumTarihi: 09.05.1991
+        duzenlenmeTarihi: 02.06.20XX
+        doktorAdi: "Zeynep Sar\u0131"
+        doktorImzasiGorseli: {fileID: 0}
+        onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 1b9f0d23718da4e9e9ad1f3ef4fcbe2f, type: 2}
       ozelSorular:
@@ -20859,14 +20894,17 @@ MonoBehaviour:
         foto: {fileID: 2613641094272406665, guid: 67ab70edc996d478e8c5784a4b420259, type: 3}
       receteKodu: LuE4vK
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: LuE4vK
-        doktorAdi: "Zeynep Sar\u0131"
-        doktorImzasiMetni: XXXXX
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: Jayce Snapper
         kimlikNo: 84327634090
+        hastaAdi: Jayce Snapper
         dogumTarihi: 08.07.2004
+        duzenlenmeTarihi: 02.06.20XX
+        doktorAdi: Dr. Clara Reed
+        doktorImzasiGorseli: {fileID: -5322067334116700142, guid: a0c5e05b86e0f224082f53a9fb82ff10, type: 3}
+        onayMuhruGorseli: {fileID: -7684094196345438853, guid: dff7ce2b79d816044814e81075806dcd, type: 3}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 0824c55363200404cb958ed787276960, type: 2}
       ozelSorular:
@@ -20891,14 +20929,17 @@ MonoBehaviour:
         foto: {fileID: -1264154975241780198, guid: 314772d2b2b62423896fb87ed918b39f, type: 3}
       receteKodu: OAr68vM
       kirmiziReceteVerisi:
+        kurum: 
+        ilaconaybelgesi: 
+        bilgi: 
         receteNo: OAr68vM
-        doktorAdi: "Zeynep Sar\u0131"
-        doktorImzasiMetni: XXXXX
-        doktorImzasiGorseli: {fileID: 0}
-        duzenlenmeTarihi: 02.06.20XX
-        hastaAdi: John Spikes
         kimlikNo: 98734598345
+        hastaAdi: John Spikes
         dogumTarihi: 08.09.1994
+        duzenlenmeTarihi: 02.06.20XX
+        doktorAdi: Dr. Clara Reed
+        doktorImzasiGorseli: {fileID: 6014823407212440709, guid: f5a840a4ff1d9294ca8b49b690084c98, type: 3}
+        onayMuhruGorseli: {fileID: 5861848652219225002, guid: 47640b73457385b448edef49f2e25f08, type: 3}
       recetesizIstenenIlaclar: []
       ilkDiyalog: {fileID: 11400000, guid: 8c65739255e4248a596a645dc576926c, type: 2}
       ozelSorular:
@@ -30322,7 +30363,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
   gunBittiPanel: {fileID: 1386774742}
   saatText: {fileID: 249875123}
-  mesaiSuresiDakika: 4
+  mesaiSuresiDakika: 0.5
   baslangicSaati: 9
   bitisSaati: 18
   gecenSure: 0
@@ -32099,10 +32140,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130LA\xC7 B\u0130LG\u0130LER\u0130"
+  m_text: MEDICINE INFORMATION
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -32126,13 +32167,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 17
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -32209,11 +32250,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 545004565}
+  m_Father: {fileID: 2111602851}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -85.000015}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1971985234
@@ -32236,10 +32277,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: STOK DURUMU
+  m_text: GAME GUIDE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
+  m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -32263,8 +32304,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -34190,7 +34231,7 @@ GameObject:
   - component: {fileID: 2111602853}
   - component: {fileID: 2111602852}
   m_Layer: 5
-  m_Name: HastaBilgileriButton (1)
+  m_Name: GameGuideButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34207,7 +34248,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1971985233}
   m_Father: {fileID: 489757025}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
