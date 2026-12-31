@@ -1,0 +1,85 @@
+{
+  "hucre_piksel": [
+    512,
+    512
+  ],
+  "yerlesim": "Soldan sağa, üstten alta. İlk kare 0.",
+  "hizalama_referansi_px": {
+    "x": 240,
+    "y": 477
+  },
+  "animasyonlar": [
+    {
+      "sprite_sheet": "Tilki_Goz_Kirpma_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 1,
+      "kare_sayisi": 4,
+      "kare_sureleri_ms": [
+        2550,
+        55,
+        105,
+        65
+      ],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "sprite_sheet": "Tilki_Konusma_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 2,
+      "kare_sayisi": 8,
+      "kare_sureleri_ms": [
+        130,
+        85,
+        125,
+        80,
+        120,
+        80,
+        110,
+        90
+      ],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "sprite_sheet": "Tilki_Saga_Gosterme_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 3,
+      "kare_sayisi": 12,
+      "kare_sureleri_ms": [
+        550,
+        55,
+        60,
+        65,
+        80,
+        200,
+        115,
+        165,
+        550,
+        70,
+        65,
+        60
+      ],
+      "oyun_oynatma": "döngü"
+    },
+    {
+      "sprite_sheet": "Tilki_Asagiyi_Gosterme_SpriteSheet.png",
+      "sutun": 4,
+      "satir": 3,
+      "kare_sayisi": 12,
+      "kare_sureleri_ms": [
+        550,
+        55,
+        60,
+        65,
+        80,
+        200,
+        115,
+        165,
+        550,
+        70,
+        65,
+        60
+      ],
+      "oyun_oynatma": "döngü"
+    }
+  ]
+}

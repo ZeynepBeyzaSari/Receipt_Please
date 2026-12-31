@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 240faffa63697fb4bbd0bcd755f38146
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 146172525342208084
+    second: Tilki_Saga_Gosterme_SpriteSheet_0
+  - first:
+      213: -8339650871465461332
+    second: Tilki_Saga_Gosterme_SpriteSheet_1
+  - first:
+      213: -1562301161888187023
+    second: Tilki_Saga_Gosterme_SpriteSheet_2
+  - first:
+      213: 8576911606248228440
+    second: Tilki_Saga_Gosterme_SpriteSheet_3
+  - first:
+      213: 253444522119054628
+    second: Tilki_Saga_Gosterme_SpriteSheet_4
+  - first:
+      213: 5032032415214106625
+    second: Tilki_Saga_Gosterme_SpriteSheet_5
+  - first:
+      213: 5144710923466912208
+    second: Tilki_Saga_Gosterme_SpriteSheet_6
+  - first:
+      213: -1851927782218249876
+    second: Tilki_Saga_Gosterme_SpriteSheet_7
+  - first:
+      213: -3362987492120161203
+    second: Tilki_Saga_Gosterme_SpriteSheet_8
+  - first:
+      213: 5533839185853280310
+    second: Tilki_Saga_Gosterme_SpriteSheet_9
+  - first:
+      213: 1741618763090644544
+    second: Tilki_Saga_Gosterme_SpriteSheet_10
+  - first:
+      213: -3433508899638427631
+    second: Tilki_Saga_Gosterme_SpriteSheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1057
+        width: 358
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450b1f8232f470200800000000000000
+      internalID: 146172525342208084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1057
+        width: 358
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9368fb7bb934c80800000000000000
+      internalID: -8339650871465461332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1057
+        width: 432
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d7975ee57915ae0800000000000000
+      internalID: -1562301161888187023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1057
+        width: 430
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c958d9af470770800000000000000
+      internalID: 8576911606248228440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 545
+        width: 422
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425cc27337a648300800000000000000
+      internalID: 253444522119054628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 545
+        width: 436
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108761f12de55d540800000000000000
+      internalID: 5032032415214106625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 545
+        width: 428
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d13159b35fa56740800000000000000
+      internalID: 5144710923466912208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 545
+        width: 438
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6944377e71ac46e0800000000000000
+      internalID: -1851927782218249876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 33
+        width: 432
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44981c91b44451d0800000000000000
+      internalID: -3362987492120161203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 33
+        width: 430
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630fbe48b652ccc40800000000000000
+      internalID: 5533839185853280310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 33
+        width: 432
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e4c2c99097b2810800000000000000
+      internalID: 1741618763090644544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tilki_Saga_Gosterme_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 33
+        width: 358
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110c8e7e8d9b950d0800000000000000
+      internalID: -3433508899638427631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tilki_Saga_Gosterme_SpriteSheet_0: 146172525342208084
+      Tilki_Saga_Gosterme_SpriteSheet_1: -8339650871465461332
+      Tilki_Saga_Gosterme_SpriteSheet_10: 1741618763090644544
+      Tilki_Saga_Gosterme_SpriteSheet_11: -3433508899638427631
+      Tilki_Saga_Gosterme_SpriteSheet_2: -1562301161888187023
+      Tilki_Saga_Gosterme_SpriteSheet_3: 8576911606248228440
+      Tilki_Saga_Gosterme_SpriteSheet_4: 253444522119054628
+      Tilki_Saga_Gosterme_SpriteSheet_5: 5032032415214106625
+      Tilki_Saga_Gosterme_SpriteSheet_6: 5144710923466912208
+      Tilki_Saga_Gosterme_SpriteSheet_7: -1851927782218249876
+      Tilki_Saga_Gosterme_SpriteSheet_8: -3362987492120161203
+      Tilki_Saga_Gosterme_SpriteSheet_9: 5533839185853280310
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
