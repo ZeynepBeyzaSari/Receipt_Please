@@ -20408,7 +20408,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5772852654884887336, guid: 85231ba729c6340dab572ec94cf3d923, type: 3}
+  m_Sprite: {fileID: -6895263489626433608, guid: 16d40c6bd4da84855af90aafca87d0ab, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -21103,6 +21103,7 @@ MonoBehaviour:
   gunSonuManager: {fileID: 1267349482}
   timeManager: {fileID: 1845451422}
   pcPowerController: {fileID: 855880894}
+  tutorialManager: {fileID: 0}
   ilkDiyalogDosyasi: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
   btnSat: {fileID: 684744256}
   btnSatma: {fileID: 1216527303}
@@ -21426,6 +21427,7 @@ MonoBehaviour:
   timeManager: {fileID: 1845451422}
   paraVeIlacManager: {fileID: 1267349480}
   customerManager: {fileID: 1267349478}
+  tutorialManager: {fileID: 0}
   mainMenuSahneAdi: MainMenu
 --- !u!1001 &1270229807
 PrefabInstance:
@@ -30508,6 +30510,7 @@ MonoBehaviour:
   gecenSure: 0
   mesaiBasladi: 0
   gunBitti: 0
+  tutorialAktif: 0
   mevcutGun: 1
   calenderText: {fileID: 736789318}
   customerManager: {fileID: 1267349478}
@@ -31283,6 +31286,354 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1890159903}
   m_CullTransparentMesh: 1
+--- !u!1 &1900000101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000102}
+  - component: {fileID: 1900000103}
+  m_Layer: 0
+  m_Name: TutorialManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1900000102
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000101}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1900000103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 870d4a4d9240c4cf18d1917b56722a41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialManager
+  timeManager: {fileID: 1845451422}
+  customerManager: {fileID: 1267349478}
+  dialogueManager: {fileID: 1267349477}
+  paraVeIlacManager: {fileID: 1267349480}
+  pcPowerController: {fileID: 855880894}
+  mudurSenaryosu:
+    musteriNotu: Fox training
+    satisYapilabilirMi: 1
+    evrakTipi: 1
+    musteriGorseli: {fileID: -887079070476080276, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
+    ozelAnimator: {fileID: 0}
+    kimlikVerisi:
+      kimlikNo: 70024138465
+      adSoyad: Felix Fox
+      dogumTarihi: 14.04.1984
+      foto: {fileID: 1410853111111397742, guid: 0906fa57a40cc1d4d9bd9c4f81f66244, type: 3}
+    receteKodu: FOX24
+    kirmiziReceteVerisi:
+      kurum: 
+      ilaconaybelgesi: 
+      bilgi: 
+      receteNo: 
+      kimlikNo: 
+      hastaAdi: 
+      dogumTarihi: 
+      duzenlenmeTarihi: 
+      doktorAdi: 
+      doktorImzasiGorseli: {fileID: 0}
+      onayMuhruGorseli: {fileID: 0}
+    recetesizIstenenIlaclar: []
+    ilkDiyalog: {fileID: 0}
+    ozelSorular:
+    - soruButonMetni: Do I check everyone?
+      cevapDiyalogu: {fileID: 11400000, guid: d72cb9aa864142129b83c0fdc4958d35, type: 2}
+      animasyonTriggerAdi: 
+  adimlar:
+  - adimNotu: Welcome
+    diyalogMetni: Welcome, {isim}! I'm Felix, the owner. Let's try a sale before
+      we open.
+    devamButonuGoster: 1
+    devamButonMetni: Next
+    beklenenEylem: 0
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler: []
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Power
+    diyalogMetni: Press the glowing power button to turn on the computer.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 1
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Right
+    parlayacakObjeler:
+    - {fileID: 477936775}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Clock
+    diyalogMetni: That usually starts your shift. Today I've stopped the clock at
+      nine for practice.
+    devamButonuGoster: 1
+    devamButonMetni: Next
+    beklenenEylem: 0
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler:
+    - {fileID: 249875121}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Documents
+    diyalogMetni: Here are my ID and prescription. Drag them apart. Right-click a
+      document and scroll to zoom.
+    devamButonuGoster: 1
+    devamButonMetni: Next
+    beklenenEylem: 0
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Down
+    parlayacakObjeler: []
+    masadakiKimligiParlat: 1
+    masadakiReceteyiParlat: 1
+    evraklariMasayaVer: 1
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: ID
+    diyalogMetni: Open the ID tab. Look for my name and photo.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 2
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Right
+    parlayacakObjeler:
+    - {fileID: 2051477553}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Compare
+    diyalogMetni: That's me! Press the glowing button to compare my card with the
+      record.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 9
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Right
+    parlayacakObjeler:
+    - {fileID: 179202034}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Prescription
+    diyalogMetni: A match! Now open the prescription tab. I've unlocked it for practice.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 3
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Right
+    parlayacakObjeler:
+    - {fileID: 1080413944}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Search
+    diyalogMetni: Type FOX24 from my slip into the box and press the search button.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 10
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Right
+    parlayacakObjeler:
+    - {fileID: 1637348970}
+    - {fileID: 2073565881}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Ask
+    diyalogMetni: If something looks odd, ask before you sell. Click on me.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 4
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler:
+    - {fileID: 1248368613}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Question
+    diyalogMetni: Go ahead. Pick a question.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 5
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler:
+    - {fileID: 938989008}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Supplements
+    diyalogMetni: Today, check each ID and pick the supplements requested. Prescription
+      orders start tomorrow.
+    devamButonuGoster: 1
+    devamButonMetni: Next
+    beklenenEylem: 0
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler: []
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Shelf
+    diyalogMetni: Back to my order. Match the picture on the screen to the glowing
+      box on the shelf. Click it.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 6
+    beklenenIlacAdi: ilac20
+    animasyonTriggerAdi: Down
+    parlayacakObjeler: []
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Decline
+    diyalogMetni: If the details don't match, use the red button to refuse the sale.
+      Leave it alone this time.
+    devamButonuGoster: 1
+    devamButonMetni: Next
+    beklenenEylem: 0
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Down
+    parlayacakObjeler:
+    - {fileID: 1216527301}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  - adimNotu: Sell
+    diyalogMetni: My papers match and you have the right box. Press green to complete
+      the sale.
+    devamButonuGoster: 0
+    devamButonMetni: Next
+    beklenenEylem: 7
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: Down
+    parlayacakObjeler:
+    - {fileID: 684744254}
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 1
+    kirmiziSatmaAcik: 0
+  - adimNotu: Finish
+    diyalogMetni: Nicely done, {isim}! I'll put that box back. Ready to meet your
+      first customer?
+    devamButonuGoster: 1
+    devamButonMetni: Start shift
+    beklenenEylem: 8
+    beklenenIlacAdi: 
+    animasyonTriggerAdi: 
+    parlayacakObjeler: []
+    masadakiKimligiParlat: 0
+    masadakiReceteyiParlat: 0
+    evraklariMasayaVer: 0
+    yesilSatAcik: 0
+    kirmiziSatmaAcik: 0
+  tutorialSonrasiStokVeParaSifirlansin: 1
+  sariParlamaRengi: {r: 1, g: 0.86, b: 0.06, a: 1}
+  parlamaHizi: 2
+  tutorialAktif: 0
+  tutorialTamamlandi: 0
+  denemeRecetesi:
+    receteNo: FOX24
+    doktorAdi: Dr. Rowan
+    hastaBelirtileri: Training prescription
+    gerekliIlaclar:
+    - ilacAdi: ilac20
+      ilacGorseli: {fileID: -1894344148605892732, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
+  denemeRafi: {fileID: 658084593}
+  goz:
+  - {fileID: -887079070476080276, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
+  - {fileID: -5300767005650665994, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
+  - {fileID: -7824429685231708500, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
+  - {fileID: -7014027921399540703, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
+  konusma:
+  - {fileID: -4532571926548342583, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: -948189989519710029, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: 6619765586414221627, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: 1647517211228814351, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: 460735792521661691, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: 116988640521213041, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: -1201037829330790839, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  - {fileID: -560373798531504918, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
+  sag:
+  - {fileID: 146172525342208084, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: -8339650871465461332, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: -1562301161888187023, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 8576911606248228440, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 253444522119054628, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 5032032415214106625, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 5144710923466912208, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: -1851927782218249876, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: -3362987492120161203, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 5533839185853280310, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: 1741618763090644544, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  - {fileID: -3433508899638427631, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
+  asagi:
+  - {fileID: 8961512206338644151, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -8041414965526744484, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: 4773907474558828755, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: 2872267306761560112, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -8598628517963993847, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -9177262676354849936, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: 3154089063302558583, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: 122931402162676472, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: 86780261474522872, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -2858141903911478672, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -7872761329416101195, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
+  - {fileID: -495142937409893443, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
 --- !u!1 &1903618951
 GameObject:
   m_ObjectHideFlags: 0
@@ -35044,312 +35395,6 @@ PrefabInstance:
       addedObject: {fileID: 18937797}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 96fb4a1a80b9a304ebf5b3a28f5f2edb, type: 3}
---- !u!1 &1900000101
-GameObject:
-  m_ObjectHideFlags: 0
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1900000102}
-  - component: {fileID: 1900000103}
-  m_Layer: 0
-  m_Name: TutorialManager
-  m_TagString: Untagged
-  m_IsActive: 1
---- !u!4 &1900000102
-Transform:
-  m_ObjectHideFlags: 0
-  m_GameObject: {fileID: 1900000101}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 0}
---- !u!114 &1900000103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_GameObject: {fileID: 1900000101}
-  m_Enabled: 1
-  m_Script: {fileID: 11500000, guid: 870d4a4d9240c4cf18d1917b56722a41, type: 3}
-  m_Name: ""
-  m_EditorClassIdentifier: Assembly-CSharp::TutorialManager
-  timeManager: {fileID: 1845451422}
-  customerManager: {fileID: 1267349478}
-  dialogueManager: {fileID: 1267349477}
-  paraVeIlacManager: {fileID: 1267349480}
-  pcPowerController: {fileID: 855880894}
-  denemeRafi: {fileID: 658084593}
-  denemeRecetesi:
-    receteNo: FOX24
-    doktorAdi: Dr. Rowan
-    hastaBelirtileri: Training prescription
-    gerekliIlaclar:
-    - ilacAdi: ilac20
-      ilacGorseli: {fileID: -1894344148605892732, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
-  mudurSenaryosu:
-    musteriNotu: Fox training
-    satisYapilabilirMi: 1
-    evrakTipi: 1
-    musteriGorseli: {fileID: -887079070476080276, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
-    kimlikVerisi:
-      kimlikNo: 70024138465
-      adSoyad: Felix Fox
-      dogumTarihi: 14.04.1984
-      foto: {fileID: 1410853111111397742, guid: 0906fa57a40cc1d4d9bd9c4f81f66244, type: 3}
-    receteKodu: FOX24
-    ozelSorular:
-    - soruButonMetni: "Do I check everyone?"
-      cevapDiyalogu: {fileID: 11400000, guid: d72cb9aa864142129b83c0fdc4958d35, type: 2}
-  tutorialSonrasiStokVeParaSifirlansin: 1
-  sariParlamaRengi: {r: 1, g: 0.86, b: 0.06, a: 1}
-  parlamaHizi: 2
-  goz:
-  - {fileID: -887079070476080276, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
-  - {fileID: -5300767005650665994, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
-  - {fileID: -7824429685231708500, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
-  - {fileID: -7014027921399540703, guid: bae78455a6cb0294ca95fc203405ba4d, type: 3}
-  konusma:
-  - {fileID: -4532571926548342583, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: -948189989519710029, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: 6619765586414221627, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: 1647517211228814351, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: 460735792521661691, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: 116988640521213041, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: -1201037829330790839, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  - {fileID: -560373798531504918, guid: 34802181a4ce4fc49bd3c590d92f4c3a, type: 3}
-  sag:
-  - {fileID: 146172525342208084, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: -8339650871465461332, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: -1562301161888187023, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 8576911606248228440, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 253444522119054628, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 5032032415214106625, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 5144710923466912208, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: -1851927782218249876, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: -3362987492120161203, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 5533839185853280310, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: 1741618763090644544, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  - {fileID: -3433508899638427631, guid: 240faffa63697fb4bbd0bcd755f38146, type: 3}
-  asagi:
-  - {fileID: 8961512206338644151, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -8041414965526744484, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: 4773907474558828755, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: 2872267306761560112, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -8598628517963993847, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -9177262676354849936, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: 3154089063302558583, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: 122931402162676472, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: 86780261474522872, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -2858141903911478672, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -7872761329416101195, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  - {fileID: -495142937409893443, guid: 6fadbacc032e580438b3a1bdf4631370, type: 3}
-  adimlar:
-  - adimNotu: Welcome
-    diyalogMetni: "Welcome, {isim}! I'm Felix, the owner. Let's try a sale before we open."
-    devamButonuGoster: 1
-    devamButonMetni: Next
-    beklenenEylem: 0
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler: []
-  - adimNotu: Power
-    diyalogMetni: "Press the glowing power button to turn on the computer."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 1
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Right
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 477936775}
-  - adimNotu: Clock
-    diyalogMetni: "That usually starts your shift. Today I've stopped the clock at nine for practice."
-    devamButonuGoster: 1
-    devamButonMetni: Next
-    beklenenEylem: 0
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 249875121}
-  - adimNotu: Documents
-    diyalogMetni: "Here are my ID and prescription. Drag them apart. Right-click a document and scroll to zoom."
-    devamButonuGoster: 1
-    devamButonMetni: Next
-    beklenenEylem: 0
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Down
-    masadakiKimligiParlat: 1
-    masadakiReceteyiParlat: 1
-    evraklariMasayaVer: 1
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler: []
-  - adimNotu: ID
-    diyalogMetni: "Open the ID tab. Look for my name and photo."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 2
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Right
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 2051477553}
-  - adimNotu: Compare
-    diyalogMetni: "That's me! Press the glowing button to compare my card with the record."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 9
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Right
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 179202034}
-  - adimNotu: Prescription
-    diyalogMetni: "A match! Now open the prescription tab. I've unlocked it for practice."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 3
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Right
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 1080413944}
-  - adimNotu: Search
-    diyalogMetni: "Type FOX24 from my slip into the box and press the search button."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 10
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Right
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 1637348970}
-    - {fileID: 2073565881}
-  - adimNotu: Ask
-    diyalogMetni: "If something looks odd, ask before you sell. Click on me."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 4
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 1248368613}
-  - adimNotu: Question
-    diyalogMetni: "Go ahead. Pick a question."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 5
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 938989008}
-  - adimNotu: Supplements
-    diyalogMetni: "Today, check each ID and pick the supplements requested. Prescription orders start tomorrow."
-    devamButonuGoster: 1
-    devamButonMetni: Next
-    beklenenEylem: 0
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler: []
-  - adimNotu: Shelf
-    diyalogMetni: "Back to my order. Match the picture on the screen to the glowing box on the shelf. Click it."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 6
-    beklenenIlacAdi: ilac20
-    animasyonTriggerAdi: Down
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler: []
-  - adimNotu: Decline
-    diyalogMetni: "If the details don't match, use the red button to refuse the sale. Leave it alone this time."
-    devamButonuGoster: 1
-    devamButonMetni: Next
-    beklenenEylem: 0
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Down
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 1216527301}
-  - adimNotu: Sell
-    diyalogMetni: "My papers match and you have the right box. Press green to complete the sale."
-    devamButonuGoster: 0
-    devamButonMetni: Next
-    beklenenEylem: 7
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: Down
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 1
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler:
-    - {fileID: 684744254}
-  - adimNotu: Finish
-    diyalogMetni: "Nicely done, {isim}! I'll put that box back. Ready to meet your first customer?"
-    devamButonuGoster: 1
-    devamButonMetni: Start shift
-    beklenenEylem: 8
-    beklenenIlacAdi: ""
-    animasyonTriggerAdi: ""
-    masadakiKimligiParlat: 0
-    masadakiReceteyiParlat: 0
-    evraklariMasayaVer: 0
-    yesilSatAcik: 0
-    kirmiziSatmaAcik: 0
-    parlayacakObjeler: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
