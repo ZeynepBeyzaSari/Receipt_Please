@@ -175,6 +175,7 @@ public class DraggableItem : MonoBehaviour
 
     void Update()
     {
+        if (PCPowerController.GirdiKilitli) return;
         // Sag tik kontrolu (Ust uste binen kagitlarda sadece en usttekini secer)
         if (Input.GetMouseButtonDown(1) && sonSagTikFrame != Time.frameCount)
         {
@@ -298,6 +299,7 @@ public class DraggableItem : MonoBehaviour
 
     void OnMouseDown()
     {
+        if (PCPowerController.GirdiKilitli) return;
         Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         mouseWorldPos.z = 0f;
         offset = transform.position - mouseWorldPos;
@@ -307,6 +309,7 @@ public class DraggableItem : MonoBehaviour
 
     void OnMouseDrag()
     {
+        if (PCPowerController.GirdiKilitli) return;
         Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         mouseWorldPos.z = 0f;
 

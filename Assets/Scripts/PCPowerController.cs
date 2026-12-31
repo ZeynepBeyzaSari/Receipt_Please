@@ -332,6 +332,66 @@ public class PCPowerController : MonoBehaviour
     public string baslangicMesaji = "Mesaiyi baslatmak icin PC guc dugmesine basin.";
     public GameObject ozelIpucuObjesi;        // Opsiyonel: Alt bildirim disinda ayri bir yazi objesi kullanirsan buraya ver
 
+    private enum OyunDurumu { WaitingToStart, Playing, Paused }
+    private OyunDurumu durum;
+    private float oncekiOlcek;
+    private bool oncekiSesDurumu;
+    private bool oncekiGezinme;
+    private bool donduruldu;
+    private int sonTiklama = -1;
+    private GucKatmani katman;
+    public static bool GirdiKilitli { get; private set; }
+
+    private void Dondur(bool bekliyor)
+    {
+        durum = bekliyor ? OyunDurumu.WaitingToStart : OyunDurumu.Paused;
+        if (!donduruldu)
+        {
+            oncekiOlcek = Time.timeScale;
+            oncekiSesDurumu = AudioListener.pause;
+            oncekiGezinme = EventSystem.current != null && EventSystem.current.sendNavigationEvents;
+            donduruldu = true;
+        }
+        GirdiKilitli = true;
+        Time.timeScale = 0;
+        AudioListener.pause = true;
+        if (EventSystem.current != null)
+        {
+            EventSystem.current.SetSelectedGameObject(null);
+            EventSystem.current.sendNavigationEvents = false;
+        }
+        katman?.Goster(true, !bekliyor);
+    }
+
+    private void DevamEt()
+    {
+        if (!donduruldu) return;
+        donduruldu = false;
+        GirdiKilitli = false;
+        Time.timeScale = oncekiOlcek;
+        AudioListener.pause = oncekiSesDurumu;
+        if (EventSystem.current != null) EventSystem.current.sendNavigationEvents = oncekiGezinme;
+        katman?.Goster(false, false);
+    }
+
+    private void OnDestroy()
+    {
+        katman = null;
+        DevamEt();
+    }
+
+    private void LateUpdate()
+    {
+        katman?.Konumlandir();
+        if (durum != OyunDurumu.WaitingToStart) return;
+
+        // Müdür PC açılmadan önce konuşabilmeli. Mesaiyi eğitim yönetir.
+        var tutorial = TutorialManager.Instance;
+        bool egitim = tutorial != null && tutorial.tutorialAktif;
+        if (egitim && donduruldu) DevamEt();
+        else if (!egitim && !donduruldu) Dondur(true);
+    }
+
     private bool acikMi = false;
     private bool gununIlkMusterisiGeldi = false;
 
@@ -372,6 +432,7 @@ public class PCPowerController : MonoBehaviour
             btnPcGuc.onClick.RemoveListener(DurumDegistir);
             btnPcGuc.onClick.AddListener(DurumDegistir);
             GucTusunuKilittenKoru(btnPcGuc.gameObject);
+            katman = new GucKatmani(btnPcGuc);
         }
         else
         {
@@ -404,22 +465,30 @@ public class PCPowerController : MonoBehaviour
     {
         gununIlkMusterisiGeldi = false;
         PcKapat();
+        Dondur(true);
         IpucuMesajiniGoster();
     }
 
     public void DurumDegistir()
     {
+        if (sonTiklama == Time.frameCount) return;
+        if (durum != OyunDurumu.Paused && timeManager != null && timeManager.gunBitti) return;
+        sonTiklama = Time.frameCount;
         var tutorial = TutorialManager.Instance;
-        if (tutorial != null && tutorial.tutorialAktif &&
+        if (durum == OyunDurumu.WaitingToStart && tutorial != null && tutorial.tutorialAktif &&
             !tutorial.BeklenenEylemMi(TutorialBeklenenEylem.BilgisayariAc)) return;
-        if (acikMi)
-            PcKapat();
-        else
-            PcAc();
+        switch (durum)
+        {
+            case OyunDurumu.WaitingToStart: PcAc(); break;
+            case OyunDurumu.Playing: Dondur(false); break;
+            case OyunDurumu.Paused: durum = OyunDurumu.Playing; DevamEt(); break;
+        }
     }
 
     public void PcAc()
     {
+        durum = OyunDurumu.Playing;
+        DevamEt();
         acikMi = true;
 
         if (siyahEkran != null)
@@ -486,7 +555,7 @@ public class PCPowerController : MonoBehaviour
 
     public bool AcikMi()
     {
-        return acikMi;
+        return acikMi && !GirdiKilitli;
     }
 }
 

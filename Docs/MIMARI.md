@@ -1,14 +1,14 @@
 # Recipe Please — teknik harita
 
-31 Aralık 2026 · Referans main / 9dd3f2f. Git geçmişi, C# kaynakları, Unity YAML, .meta GUID'leri ve paket bildirimi üzerinden statik inceleme. Tutorial bölümü commit öncesi çalışma ağacını anlatır. [Devir defteri](DEVIR.md) test sonuçlarını içerir. Aşağıdaki kontroller Play Mode sonucu değildir.
+31 Aralık 2026 · Referans main / c5adf5f ve güç, stok, kayıt güncellemesi. Git geçmişi, C# kaynakları, Unity YAML, .meta GUID'leri ve paket bildirimi üzerinden statik inceleme. [Devir defteri](DEVIR.md) test sonuçlarını içerir. Aşağıdaki kontroller Play Mode sonucu değildir.
 
 ## Proje düzeni
 
 - Unity 6000.3.10f1. ProjectSettings/ProjectVersion.txt sürümü, ProjectSettings/EditorBuildSettings.asset etkin sahneleri belirler. Packages/manifest.json içinde URP 17.3.0, Input System 1.18.0 ve uGUI 2.0.0 var.
 - Assets/Scenes içinde build sırası MainMenu → GameScene2. GameScene, TakvimVeSaat ve masaustu bu listede yok. Yeni bir davranışın hangi sahnede kullanıldığını önce doğrulayın.
-- Assets/Scripts altında referans commit'te 37 C# dosyası var. Tutorial dahil 39 oluyor. Bazı dosyalarda eski sınıflar çok satırlı yorumlarda duruyor. Metin aramasındaki ilk eşleşmenin çalışan kod olduğunu varsaymayın.
+- Assets/Scripts altında referans commit'te 39 C# dosyası var. Güç katmanıyla birlikte 40 oluyor. Bazı dosyalarda eski sınıflar çok satırlı yorumlarda duruyor. Metin aramasındaki ilk eşleşmenin çalışan kod olduğunu varsaymayın.
 - Assets/Editor/CalendarClockBuilder.cs editörde Tools/Takvim ve Saati Olustur menüsünü sağlar. Assets/Settings, Material, Sprites, Sounds ve TextMesh Pro görsel, ses ve render kaynaklarını barındırır. InputSystem_Actions.inputactions giriş tanımlarını içerir.
-- Assets/Dialogues altında 64 .asset dosyası, Assets/Prefabs altında 10 prefab var. Bir bileşeni izlemek için scriptin .meta GUID'ini sahne ve prefabların m_Script alanlarında arayın. Sahne içi fileID ile nesneyi bulun. Butonlarda m_MethodName yanında kodla eklenen AddListener çağrılarını da kontrol edin.
+- Assets/Dialogues altında 65 .asset dosyası, Assets/Prefabs altında 10 prefab var. Bir bileşeni izlemek için scriptin .meta GUID'ini sahne ve prefabların m_Script alanlarında arayın. Sahne içi fileID ile nesneyi bulun. Butonlarda m_MethodName yanında kodla eklenen AddListener çağrılarını da kontrol edin.
 
 ## Oyuncunun bir günü
 
@@ -16,29 +16,29 @@
 
 MainMenu sahnesindeki kalıcı buton bağları SozlesmeManager.SozlesmeyiAc ve YenidenBaslatSozlesmeAc yöntemlerine gider. MainMenuManager seçenekler ve çıkış işlevlerini de taşır. İmza ve isim PlayerPrefs içinde SozlesmeImzalandi ve OyuncuAdi anahtarlarında tutulur. İmzalanmış sözleşme oyun sahnesine geçişi sağlar. Yeniden başlatma kayıt dosyasını ve bu anahtarları temizler.
 
-GameScene2 içinde SaveManager.Start → KayitVarsaYukle, Application.persistentDataPath altındaki eczane_save.json dosyasını JsonUtility ile okur. OyunKayitVerisi gün, para, ilaç stokları ve tutorialTamamlandi bilgisini taşır. ParaVeIlacManager.KayitliVerileriYukle ardından TimeManager.KayitliGunuYukle çalışır. Gün içi müşteri sırası, açık evraklar ve geçen süre kayıt şemasında yok. MainMenuyeDon zaman ölçeğini ve satış modunu sıfırlar, kendisi kayıt yazmaz.
+GameScene2 içinde SaveManager.Start → KayitVarsaYukle, Application.persistentDataPath altındaki eczane_save.json dosyasını JsonUtility ile okur. OyunKayitVerisi gün, para, ilaç stokları ve tutorialTamamlandi bilgisini taşır. ParaVeIlacManager.KayitliVerileriYukle ardından TimeManager.KayitliGunuYukle çalışır. Gün içi müşteri sırası, açık evraklar ve geçen süre tasarım gereği kaydedilmez. Yeniden giriş gün başına döner. Kayıt 27 fiyatlı ürün ve 9 ek rafın stoklarını içerir. JSON önce .tmp dosyasına yazılır ve doğrulanır. Ana dosya geçersizse sırasıyla .tmp ve .bak denenir. Eski kayıtlarda bulunmayan raflar sahne değerleriyle başlar. MainMenuyeDon zaman ölçeğini ve satış modunu sıfırlar, kendisi kayıt yazmaz.
 
 ### İlk açılışta tilki eğitimi
 
-GameScene2 kökündeki TutorialManager, DefaultExecutionOrder(100) sayesinde normal Start ve kayıt yükleme sonrasında çalışır. İlk gün ve tamamlanmamış kayıt koşulunda doğrudan sahne açılışında da devreye girer. MainMenu sahnesinden ayrıca çağırmayın. Eski birinci gün kayıtlarında tamamlanma alanı yoksa eğitim bir kez görünür.
+GameScene2 kökündeki TutorialManager, DefaultExecutionOrder(100) sayesinde normal Start ve kayıt yükleme sonrasında çalışır. İlk gün eğitim tamamlanmamışsa müdür otomatik gelir. Güç düğmesi bilgisayarı açma adımında kullanılabilir. 15 adım korunur. MainMenu sahnesinden ayrıca çağırmayın. Eski birinci gün kayıtlarında tamamlanma alanı yoksa eğitim bir kez görünür.
 
 - Inspector → TutorialManager → Adimlar listesi 15 İngilizce adım içerir. BeklenenEylem değerleri sahnede sayı olarak saklanır. Yeni enum üyelerini sona ekleyin. Diyalogdaki {isim} sözleşmeden gelir. Soru cevabı Assets/Dialogues/FoxTraining.asset içindedir.
 - Müdürün geçici PC kaydı ve FOX24 reçetesi çalışma anında eklenir. KimlikDogrula eşleşme, ReceteSorgula doğru kayıt gerektirir. DenemeRafi, beklenenIlacAdi ve denemeRecetesi aynı ürünü (ilac20) göstermeli.
 - Konuşma, göz kırpma, sağa ve aşağı işaret kareleri Tilki_Pikselli_V2 paketinden gelir. Özel Animator atanırsa kare oynatımı devreden çıkar. TutorialParlamaEfekti UI ve SpriteRenderer hedeflerini vurgular.
-- TimeManager eğitimde mesaiyi dondurur. PC'nin ilk açılışı eğitim adımını ilerletir. Müdür çıkarken geçici kayıtlar temizlenir. Para, stok, kamera ve sekme kilitleri geri alınır. SaveManager tamamlanmayı kaydeder ve PC açıksa ilk gerçek müşteri çağrılır. Eğitim satışı gün sonu istatistiklerine girmez.
+- TimeManager eğitimde mesaiyi dondurur. PC açıldıktan sonra güç düğmesi duraklatır. Müdürün gerçek zamanlı sprite kareleri duraklatmada ilerleyebilir. Müdür çıkarken geçici kayıtlar temizlenir. Para, stok, kamera ve sekme kilitleri geri alınır. SaveManager tamamlanmayı kaydeder ve PC açıksa ilk gerçek müşteri çağrılır. Eğitim satışı gün sonu istatistiklerine girmez.
 
 ### 2. PC, mesai ve kilitler
 
-PCPowerController.PcAc günün ilk açılışında TimeManager.MesaiyiBaslat ve CustomerManager.IlkMusteriyiGetir çağrılarını yapar. Tekrar açılışta ilk müşteri yinelenmemeli. TimeManager hem masa hem PC saatini günceller. Yeni gün PC durumunu, sekmeleri, müşteri programını ve ilaç kilitlerini etkiler. CursorManager ve PcImlecAlani imleç geçişini yönetir.
+PCPowerController her gün WaitingToStart durumunda bekler. GucKatmani masada evrak varken düğmeyi PC Canvas içinde, evrakların arkasında tutar. GucEvrakFiltresi evrak altına tıklamayı engeller. Bekleme kilidinde ve duraklatmada güç düğmesi üst katmanda kalır. Oyun sırasında tablet paneli açıkken güç düğmesi CanvasGroup ile gizlenir ve tıklama almaz. Panel kapandığında yeniden etkinleşir. Playing ve Paused arasında geçerken ölçek, ses ve UI gezinmesi saklanıp geri yüklenir. GirdiKilitli doğrudan fare girdilerini engeller. PcAc eğitim gerekmiyorsa günün ilk açılışında TimeManager.MesaiyiBaslat ve CustomerManager.IlkMusteriyiGetir çağrılarını yapar. Tekrar açılışta ilk müşteri yinelenmemeli. TimeManager hem masa hem PC saatini günceller. Yeni gün PC durumunu, sekmeleri, müşteri programını ve ilaç kilitlerini etkiler. CursorManager ve PcImlecAlani imleç geçişini yönetir.
 
 | GameScene2 içinde saklanan ayar | Değer |
 |---|---|
 | Mesai | 09.00–18.00, gerçek süresi 4 dakika. Kod varsayılanı 5 dakika |
 | Başlangıç parası / yanlış satış cezası | 100 / 50 |
 | TabController | Kimlik başlangıçta, reçete 2., izin 3., imza 5. gün |
-| Soğutucu | SogutucuKilitKontrol.acilisGunu 3, SogutucuKapak.acilmaGunu 7 |
+| Soğutucu | Ekip tarafından düzeltildi. Ayarlar geliştiriciye ait. |
 
-Soğutucunun iki bileşeni farklı eşikler okuyor. Aynı nesneyi nasıl etkilediklerini 3. ve 7. günlerde ayrı kontrol edin. Hangi değerin tasarım hedefi olduğu doğrulanmadı.
+
 
 ### 3. Müşteri, konuşma ve belge inceleme
 
@@ -47,7 +47,7 @@ CustomerManager.gunlukMusteriListeleri gün numarası eksi bir ile seçilir. Gam
 - MusteriSenaryosu satış izni, evrak türü, görsel, kimlik, reçete ve özel soruları bağlar. CustomerAnimation geliş, konuşma ve gidişi, CustomerClickHandler oyuncu tıklamasını yönetir.
 - DialogueManager, DialogueNode ScriptableObject verilerindeki npcText, choices, nextNode ve autoNextNode alanlarını işler. EvrakFirlat ve MusteriyiGonder metinleri eylem tetikler. Seçenekteki musteriyiGonder alanı da çıkışı etkiler. Yeni diyalogda otomatik geçiş ve soru dönüşünü deneyin.
 - EvraklariMasayaKoy ile oluşturulan ID, Receipt, RedReceipt prefablarında sırasıyla KimlikKarti, ReceteKarti, KirmiziReceteKarti ve ortak DragableItem bulunur. DragableItem taşıma, öne alma ve sağ tıkla boyut değiştirmeyi yönetir. KimlikKarsilastirmaManager masadaki kimliği PC kaydıyla karşılaştırır. Müşteri çıkışında evrak ve karşılaştırma ekranı temizlenir.
-- ReceteSorguManager.ReceteGetir PC listesindeki numaraları kenar boşluklarını ve harf büyüklüğünü dikkate almadan eşleştirir. TabletController ayrı arayüzü açar. TabletReceteSorgulama sabit 1001 ve 1002 örneklerini kullanır. PC listesine ekleme tableti güncellemez. TabletİlacBilgieri.cs içindeki sınıf adı TabletIlacBilgileri. Ad farklılığı nedeniyle Unity bileşen bağını kontrol edin.
+- ReceteSorguManager.ReceteGetir PC listesindeki numaraları kenar boşluklarını ve harf büyüklüğünü dikkate almadan eşleştirir. PC reçete alanının iç ölçeği ve imleç ayarları GameScene2 içinde tanımlıdır. TMP imleci oluşturduktan sonra metin kutusunu yeniden boyutlandırmayın. Ipad sabittir ve DraggableItem taşımaz. Physics2DRaycaster ile TabletController çift sol tıklamayı alır. TabletCanvas açık, TabletPanel başlangıçta kapalı kalır. TabletReceteSorgulama sabit 1001 ve 1002 örneklerini kullanır. Tablet reçete sorgusu geliştirme kapsamından çıkarıldı, kodu korunuyor. İlaç bilgileri TabletIlacBilgileri.cs içindedir.
 
 ### 4. Karar, stok ve para
 
@@ -56,7 +56,7 @@ RafIlaci tıklamaları masadaki klonları ve statik seciliIlaclar listesini yön
 - satisYapilabilirMi kararın temelidir. Kimlik karşılaştırması oyuncuya ipucu verir. Ret yolu da senaryodaki satış iznine göre GunSonuManager'a sonuç bildirir.
 - SadeceKimlik için recetesizIstenenIlaclar kullanılır. Reçeteli senaryoda kodla ReceteGetir çağrılır. Gerekirse kırmızı reçete verisinden kod alınır.
 - Beklenen sayı ve adlar karşılaştırılır. Her eşleşme beklenen listeden bir kez çıkarılır. Raf, reçete kalemi, market ve stok kaydındaki ilaç adlarını birlikte koruyun.
-- ParaVeIlacManager kazancı veya cezayı uygular. Değerlendirme dönüşünde RafIlaci.SeciliIlaclariSat stok düşürür. Yanlış satışta da stok etkisini kontrol edin. Müşteri geçişinde statik seçim kalmamalı.
+- ParaVeIlacManager kazancı veya cezayı uygular. Değerlendirme dönüşünde RafIlaci.SeciliIlaclariSat stok düşürür. Sol tık seçer veya aynı raftaki seçimi iptal eder. Shift + sol tık stok sınırına kadar bir adet daha ekler. SAT yanlış satışta da stok tüketir ve ceza uygulanır. SATMA yalnızca seçimi temizler ve ret sonucunu kaydeder. Müşteri geçişinde statik seçim kalmamalı.
 
 ### 5. Gün sonu
 

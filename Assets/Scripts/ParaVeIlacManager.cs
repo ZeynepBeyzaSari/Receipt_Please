@@ -450,6 +450,17 @@ public class ParaVeIlacManager : MonoBehaviour
             });
         }
 
+        // Fiyat listesinin dışındaki rafların da stoklarını sakla.
+        foreach (var raf in sahnedekiRaflar)
+        {
+            if (raf == null || string.IsNullOrWhiteSpace(raf.ilacAdi) || KayitBul(raf.ilacAdi) != null) continue;
+            liste.Add(new IlacStokKaydi
+            {
+                ilacAdi = raf.ilacAdi,
+                stok = raf.stok,
+                acikMi = raf.gameObject.activeSelf
+            });
+        }
         return liste;
     }
 

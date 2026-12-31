@@ -413,7 +413,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
             Color anlikRenk = Color.Lerp(siluetRengi, Color.white, yatayIlerleme);
             RengiAyarla(anlikRenk);
 
-            yield return null;
+            do { yield return null; } while (PCPowerController.GirdiKilitli);
         }
 
         transform.localPosition = hedefLocalPos;
@@ -450,7 +450,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
             Color anlikRenk = Color.Lerp(Color.white, siluetRengi, yatayIlerleme);
             RengiAyarla(anlikRenk);
 
-            yield return null;
+            do { yield return null; } while (PCPowerController.GirdiKilitli);
         }
 
         transform.localPosition = bitisPos;
@@ -462,7 +462,7 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
 
     private void Update()
     {
-        if (yuruyorMu) return;
+        if (PCPowerController.GirdiKilitli || yuruyorMu) return;
 
         if (!konusuyorMu && karakterAnimator != null && karakterAnimator.enabled && karakterAnimator.runtimeAnimatorController != null)
         {
@@ -509,8 +509,8 @@ public class CustomerAnimasyon : MonoBehaviour, IPointerEnterHandler, IPointerEx
         }
     }
 
-    private void OnMouseEnter() { fareUzerindeMi = true; }
-    private void OnMouseExit() { fareUzerindeMi = false; }
-    public void OnPointerEnter(PointerEventData eventData) { fareUzerindeMi = true; }
-    public void OnPointerExit(PointerEventData eventData) { fareUzerindeMi = false; }
+    private void OnMouseEnter() { if (!PCPowerController.GirdiKilitli) fareUzerindeMi = true; }
+    private void OnMouseExit() { if (!PCPowerController.GirdiKilitli) fareUzerindeMi = false; }
+    public void OnPointerEnter(PointerEventData eventData) { if (!PCPowerController.GirdiKilitli) fareUzerindeMi = true; }
+    public void OnPointerExit(PointerEventData eventData) { if (!PCPowerController.GirdiKilitli) fareUzerindeMi = false; }
 }

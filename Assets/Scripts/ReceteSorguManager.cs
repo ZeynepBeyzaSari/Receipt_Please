@@ -292,7 +292,7 @@ public class ReceteSorguManager : MonoBehaviour
     {
         if (inputFieldReceteNo != null)
         {
-            inputFieldReceteNo.caretWidth = 0;
+            // İmleç ve metin ölçüleri TMP imleci oluşmadan önce sahnede tanımlıdır.
             inputFieldReceteNo.selectionColor = new Color(0, 0, 0, 0);
 
             inputFieldReceteNo.onSelect.AddListener((string metin) =>

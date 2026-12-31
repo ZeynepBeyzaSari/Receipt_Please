@@ -154,21 +154,49 @@ public class SaveManager : MonoBehaviour
         KayitVarsaYukle();
     }
 
-    public static bool KayitVarMi()
-    {
-        return File.Exists(KayitDosyaYolu);
-    }
+    private static string Yedek => KayitDosyaYolu + ".bak";
+    private static string Gecici => KayitDosyaYolu + ".tmp";
 
+    public static bool KayitVarMi() =>
+        File.Exists(KayitDosyaYolu) || File.Exists(Yedek) || File.Exists(Gecici);
+
+    // Yalnızca oyuncunun açıkça seçtiği yeniden başlatma yolu.
     public static void KaydiSil()
     {
-        if (File.Exists(KayitDosyaYolu))
+        File.Delete(Gecici);
+        File.Delete(Yedek);
+        File.Delete(KayitDosyaYolu);
+    }
+
+    private static bool Oku(string yol, out OyunKayitVerisi veri)
+    {
+        veri = null;
+        if (!File.Exists(yol)) return false;
+        try
         {
-            File.Delete(KayitDosyaYolu);
-            Debug.Log("Kayit dosyasi silindi: " + KayitDosyaYolu);
+            string json = File.ReadAllText(yol).Trim();
+            if (!json.StartsWith("{") || !json.EndsWith("}")) return false;
+            var aday = new OyunKayitVerisi { kayitliGun = 0, kayitliPara = int.MinValue, ilacStoklari = null };
+            JsonUtility.FromJsonOverwrite(json, aday);
+            if (aday.kayitliGun < 1 || aday.kayitliGun == int.MaxValue ||
+                aday.kayitliPara == int.MinValue || aday.ilacStoklari == null || aday.ilacStoklari.Count == 0)
+                return false;
+
+            var adlar = new HashSet<string>(System.StringComparer.OrdinalIgnoreCase);
+            foreach (var stok in aday.ilacStoklari)
+                if (stok == null || string.IsNullOrWhiteSpace(stok.ilacAdi) ||
+                    stok.stok < 0 || !adlar.Add(stok.ilacAdi.Trim())) return false;
+
+            veri = aday;
+            return true;
+        }
+        catch (System.Exception e) when (e is IOException || e is System.UnauthorizedAccessException || e is System.ArgumentException)
+        {
+            Debug.LogWarning("Kayıt okunamadı: " + e.Message);
+            return false;
         }
     }
 
-    // "Yeni Gune Basla" butonuna basildiginda otomatik cagrilir
     public void OyunuKaydet()
     {
         if (timeManager == null || paraVeIlacManager == null) return;
@@ -182,17 +210,49 @@ public class SaveManager : MonoBehaviour
         };
 
         string json = JsonUtility.ToJson(veri, true);
-        File.WriteAllText(KayitDosyaYolu, json);
-        Debug.Log("Oyun kaydedildi (" + veri.kayitliGun + ". Gun): " + KayitDosyaYolu);
+        try
+        {
+            // Geçici dosya tek sağlam kopyaysa yeni yazıdan önce koru.
+            bool saglam = Oku(KayitDosyaYolu, out _);
+            if (!saglam && !Oku(Yedek, out _) && Oku(Gecici, out _))
+                File.Copy(Gecici, Yedek, true);
+
+            using (var akis = new FileStream(Gecici, FileMode.Create, FileAccess.Write, FileShare.None))
+            {
+                byte[] icerik = System.Text.Encoding.UTF8.GetBytes(json);
+                akis.Write(icerik, 0, icerik.Length);
+                akis.Flush(true);
+            }
+            if (!Oku(Gecici, out _))
+            {
+                Debug.LogWarning("Yeni kayıt doğrulanamadı. Önceki kayıt korundu.");
+                return;
+            }
+            if (File.Exists(KayitDosyaYolu))
+            {
+                string yedekYol = saglam ? Yedek : KayitDosyaYolu + ".bozuk-" + System.Guid.NewGuid().ToString("N");
+                File.Replace(Gecici, KayitDosyaYolu, yedekYol);
+            }
+            else File.Move(Gecici, KayitDosyaYolu);
+        }
+        catch (System.Exception e) when (e is IOException || e is System.UnauthorizedAccessException || e is System.NotSupportedException)
+        {
+            Debug.LogWarning("Oyun kaydedilemedi: " + e.Message);
+        }
     }
 
     public void KayitVarsaYukle()
     {
         if (!KayitVarMi()) return;
-
-        string json = File.ReadAllText(KayitDosyaYolu);
-        OyunKayitVerisi veri = JsonUtility.FromJson<OyunKayitVerisi>(json);
-        if (veri == null) return;
+        if (!Oku(KayitDosyaYolu, out var veri))
+        {
+            if (!Oku(Gecici, out veri) && !Oku(Yedek, out veri))
+            {
+                Debug.LogWarning("Geçerli kayıt bulunamadı. Dosyalar korunuyor.");
+                return;
+            }
+            Debug.LogWarning("Ana kayıt okunamadı. Sağlam kopya yüklendi.");
+        }
 
         if (tutorialManager != null)
         {

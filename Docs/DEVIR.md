@@ -9,6 +9,36 @@ En yeni kayıt üstte. Her kayıt yazıldığı andaki gözlemdir. Güncel durum
 - Doğrulama — yapılan kontrol, sonuç ve denenmeyenler.
 - Devam — açık risk, sonraki somut kontrol veya tamamlandı.
 
+## 2026-12-31 · main · c5adf5f · Tablet üzerindeki güç düğmesi
+
+- GucKatmani.cs tablet açıkken güç düğmesini gizler ve tıklamaları engeller. Tablet kapanınca görünürlük ve etkileşim geri gelir. Sahne değişmedi.
+- İzole Play Mode testinde iki açma/kapama döngüsü, raycast, duraklatma ve devam geçti. Fiziksel fareyle görsel kontrol yapılmadı.
+
+## 2026-12-31 · main · c5adf5f · Sabit tablet ve TMP imleç düzeltmesi
+
+- GameScene2 içindeki Ipad konumu geliştiricinin ayarladığı yerde korundu. Pasif DraggableItem sağ tık taramasında bulunup ikinci tıklamada ölçeği sıfırlıyordu. Yalnızca tablet üzerindeki bileşen kaldırıldı. TabletController çift sol tıklama alır, TabletCanvas etkin ve panel kapalı başlar.
+- ReceteSorguManager.Start içindeki boyutlandırma kaldırıldı. Ölçüler ve caret GameScene2 içine taşındı. Sahne ve iki script birlikte paylaşılmalı.
+- İzole Play Mode testinde tek ve çift sol tık, sağ tık, sürükleme, duraklatma, yanıp sönme ve tekrarlı sekme geçişi denendi. Caret hatası görülmedi. SearchDatabase hatası sürüyor. 640×480 normal kamerada tablet merkezi ekran dışında kaldı, test kopyasında kamera geçici genişletildi. Gerçek fare ve hedef çözünürlükte kontrol açık.
+
+## 2026-12-31 · main · c5adf5f · Evrak katmanı ve reçete imleci
+
+- GucKatmani.cs evrak varken düğmeyi PC katmanına döndürür, kapalı bölgeye tıklamayı filtreler. ReceteSorguManager.cs içindeki sıfır genişlik ve saydam imleç düzeltildi. GameScene2 içindeki mevcut düğme katmanı değişikliği geliştiriciye ait.
+- İzole Unity Play Mode son turunda sekiz kontrol geçti. Kimlik ve reçete örtüşmesi, düğmeye yeniden erişim, kapalı ve testte açılan TabletCanvas, duraklatma ve FOX24 imlecinin yanıp sönmesi doğrulandı. Editor SearchDatabase hatası devam ediyor. Gerçek ekranda görsel kontrol açık.
+
+## 2026-12-31 · main · c5adf5f · Eski eğitim akışına dönüş
+
+- TutorialManager.cs HEAD ile birebir aynı. PCPowerController eğitim öncesi kilidi açar, erken güç tıklamasını yok sayar. PC açma adımı tekrar oyuncuya ait.
+- Ayrı Play Mode kopyasında otomatik giriş, erken güç, PC adımı, ilerleme, atlama sonrası mesai, duraklatma ve devam geçti. Editor SearchDatabase hatası tekrar görüldü.
+- Tam eğitim denenmedi. Eski WaitForSecondsRealtime nedeniyle müdürün sprite kareleri duraklatmada ilerleyebilir.
+
+## 2026-12-31 · main · c5adf5f · Güç düğmesi, satış, kayıt ve tablet
+
+- PCPowerController, GucKatmani ve .meta, CustomerAnimation, CustomerClickHandler, DragableItem, TabletController, TutorialManager ve TutorialParlamaEfekti birlikte çalışır. İlk güç tıklaması eğitim veya mesaiyi başlatır. Eğitimde PC açma adımı otomatik geçilir. Aynı düğme duraklatır ve devam ettirir. Panel ve saydam giriş engeli çalışma anında oluşur.
+- RafIlaci içinde Shift + sol tık ek adet ayırır, normal sol tık seçimi iptal eder. SAT doğru ve yanlış satışta tüketir. SATMA para ve stok değiştirmez. CustomerManager değişmedi. TabletIlacBilgileri.cs ve .meta aynı GUID ile yeniden adlandırıldı. Tablet reçete sorgusu kapsam dışı, soğutucu konusu geliştirici tarafından çözüldü.
+- SaveManager ve ParaVeIlacManager gün başı kaydına fiyat listesi dışındaki dokuz rafı dahil eder. Geçici dosya, doğrulama, atomik değiştirme ve yedekten kurtarma eklendi. Gün ortası kayıt yok. Eski JSON okunur.
+- Unity 6000.3.10f1 ayrı proje ve ayrı kayıt ile otomatik Play Mode kontrolleri geçti. İlk güç, eğitim başlangıcı ve atlama, hareket, diyalog, tablet, seçim, 10 saniye bekleme, zaman ölçeği, doğru/yanlış/ret, tekrarlı tıklama, adet sınırı, gün ortası ve gün geçişi sonrası sahne yükleme, 36 stok, eski/boş/bozuk JSON ve yedek denendi. GameScene2 kayıp script taraması, iki tablet olayı ve 640×480 panel ölçüleri de geçti. Editor SearchDatabase indeks hatası testleri durdurmadı.
+- Açık kontroller gerçek fare ve Shift, sesin işitsel devamı, tüm eğitim ve farklı ekran oranlarında panelin görsel uyumu. CustomerManager ayrıştırması onay bekliyor.
+
 ## 2026-12-31 · main · 9dd3f2f · Tilki müdür eğitimi
 
 - Önceki nottaki taslak GameScene2 içinde bağlandı. TutorialManager ve TutorialParlamaEfekti, değişen oyun scriptleri, FoxTraining.asset ve yeni dosyaların .meta eşleri birlikte paylaşılmalı. MainMenu değişmedi. Ekip tercihi gereği commit geliştiriciye ait.

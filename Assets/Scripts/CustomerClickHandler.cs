@@ -17,14 +17,14 @@ public class CustomerClickHandler : MonoBehaviour, IPointerClickHandler
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
             return;
 
-        if (customerManager != null)
+        if (!PCPowerController.GirdiKilitli && customerManager != null)
             customerManager.MusteriyeTiklandi();
     }
 
     // UI Image olarak kullaniliyorsa tiklandiginda
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (customerManager != null)
+        if (!PCPowerController.GirdiKilitli && customerManager != null)
             customerManager.MusteriyeTiklandi();
     }
 }

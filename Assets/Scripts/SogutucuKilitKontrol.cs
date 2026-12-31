@@ -10,7 +10,7 @@ public class SogutucuKilitKontrol : MonoBehaviour
 
     [Header("Gun Ayari")]
     public TimeManager timeManager;
-    public int acilisGunu = 3;          // 1 ve 2. gun kilitli, 3. gun acilir
+    public int acilisGunu = 7;          // 1 ve 2. gun kilitli, 7. gun acilir
 
     private int sonKontrolEdilenGun = -1;
 

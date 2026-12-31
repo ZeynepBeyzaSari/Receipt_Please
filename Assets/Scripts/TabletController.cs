@@ -1,46 +1,26 @@
-
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class TabletController : MonoBehaviour
+public class TabletController : MonoBehaviour, IPointerClickHandler
 {
     public GameObject tabletPanel;
 
-    private Collider2D tabletCollider;
-
-    void Start()
+    public void OnPointerClick(PointerEventData eventData)
     {
-        tabletCollider = GetComponent<Collider2D>();
-        tabletPanel.SetActive(false);
-    }
+        if (eventData.button != PointerEventData.InputButton.Left || eventData.clickCount != 2)
+            return;
 
-    void Update()
-    {
-        if (Input.GetMouseButtonDown(0))
-        {
-            if (tabletPanel.activeSelf)
-            {
-                return;
-            }
-
-            Vector2 mousePosition =
-                Camera.main.ScreenToWorldPoint(Input.mousePosition);
-
-            if (tabletCollider.OverlapPoint(mousePosition))
-            {
-                TabletAc();
-            }
-        }
+        TabletAc();
     }
 
     public void TabletAc()
     {
+        if (PCPowerController.GirdiKilitli || !tabletPanel || tabletPanel.activeSelf) return;
         tabletPanel.SetActive(true);
-        Debug.Log("Tablet acildi!");
     }
 
     public void TabletKapat()
     {
-        tabletPanel.SetActive(false);
-        Debug.Log("Tablet kapatildi!");
+        if (tabletPanel) tabletPanel.SetActive(false);
     }
 }

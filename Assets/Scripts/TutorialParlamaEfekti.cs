@@ -56,7 +56,7 @@ public class TutorialParlamaEfekti : MonoBehaviour
     {
         if (!parlamaAktif) return;
 
-        float t = Mathf.PingPong(Time.unscaledTime * parlamaHizi, 1f);
+        float t = Mathf.PingPong(Time.time * parlamaHizi, 1f);
         Color anlikRenk = Color.Lerp(orijinalRenk, parlamaRengi, t);
 
         if (uiImage != null) uiImage.color = anlikRenk;
