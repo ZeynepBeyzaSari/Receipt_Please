@@ -166,6 +166,7 @@ public class TimeManager : MonoBehaviour
     public GameObject gunBittiPanel; // Masanin uzerinde belirecek kucuk bildirim + Gunu Bitir butonu
     public TMP_Text saatText;        // Masadaki saat yazisi
     public TMP_Text pcSaatText;      // PC icindeki saat yazisi
+    public TMP_Text pcTarihText;
 
     [Header("Mesai Saati Ayarlari")]
     [Min(0.1f)]
@@ -314,6 +315,12 @@ public class TimeManager : MonoBehaviour
         if (gunBittiPanel != null)
         {
             gunBittiPanel.SetActive(false);
+        }
+
+        if (pcTarihText != null)
+        {
+            var tarih = new System.DateTime(2089, 2, 1).AddDays(mevcutGun - 1);
+            pcTarihText.text = tarih.ToString("d.MM.yyyy", System.Globalization.CultureInfo.InvariantCulture);
         }
 
         if (calenderText != null)

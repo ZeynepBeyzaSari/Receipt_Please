@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
   m_Name: kap_appcvp
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  npcText: Ah, I dropped my shell off at the repair shop to get it polished on the
-    exact day of the photo shoot, son.
+  npcText: Come on, son! Just because I put my shell back on doesn't mean I'm a different
+    turtle!
   actionTrigger: 
   choices: []
   autoNextNode: {fileID: 11400000, guid: f72af30f79b7da942b7e3bb06a49170c, type: 2}

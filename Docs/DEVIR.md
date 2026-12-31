@@ -9,6 +9,23 @@ En yeni kayıt üstte. Her kayıt yazıldığı andaki gözlemdir. Güncel durum
 - Doğrulama — yapılan kontrol, sonuç ve denenmeyenler.
 - Devam — açık risk, sonraki somut kontrol veya tamamlandı.
 
+## 2026-12-31 · main · 68ac0db · PC tarihi
+
+- GameScene2 içindeki PC_TarihText, TimeManager.pcTarihText alanına bağlandı. İlk gün 1.02.2089. Masa takvimi, kayıt biçimi ve reçete tarihleri korundu.
+- İzole Unity Play Mode testinde 2. gün kaydı, 3. güne geçiş, ay ve yıl dönüşleri geçti. 1920×1080 görüntüde tek ve çift haneli günler saat üstüne sığdı. Editörün SearchDatabase hatası testleri engellemedi.
+- Tavuk reçetesi 02.02.2089, yani üçüncü günden bir gün önce. Geçerlilik kuralı eklenmedi.
+
+## 2026-12-31 · main · 68ac0db · Gün sonu güç düğmesi
+
+- GucKatmani.cs gün sonu ana paneli görünürken güç düğmesini gizler ve tıklamayı engeller. Sahne ve prefablar değiştirilmedi.
+- İzole Play Mode testinde rapor, market, posta, sonraki gün düğmenin geri gelmesi, başlatma, duraklatma ve devam geçti. Görsel kontrol gerçek ekranda yapılmadı.
+
+## 2026-12-31 · main · 68ac0db · Üçüncü gün izin referansı
+
+- GameScene2 içinde yalnızca page_izin düzenlendi. IzinReferansSayfasi.cs ile IzinPenceresi.asset ve iki .meta eşi birlikte paylaşılmalı. Önceden yerelde yeniden adlandırılmış üç imza ve iki mühür kendi .meta dosyalarıyla korunmalı. Müşteri ve gün kuralları değişmedi.
+- Amblem ve geçerli mühür sabit. Victor Crane ve Clara Reed geçerli kırmızı reçetelerden, Marcus Finch imza üzerindeki addan ve geliştirici onayından doğrulandı. Hatalı reçetedeki Clara Reed ve Marcus Finch eşleşmesi referansa taşınmadı.
+- Unity 6000.3.10f1 ayrı kopyada 14 kontrol geçti. Gün kilidi, okların raycast ve UnityEvent bağlantıları, sayfa döngüsü, üç eşleşme, yeniden açma, kimlik sayacı bağımsızlığı ve izin sayfası referansları doğrulandı. Üç Unity önizlemesi incelendi. Editor SearchDatabase indeks hatası tekrar görüldü. Fiziksel fare ve hedef çözünürlüklerde kontrol açık.
+
 ## 2026-12-31 · main · c5adf5f · Tablet üzerindeki güç düğmesi
 
 - GucKatmani.cs tablet açıkken güç düğmesini gizler ve tıklamaları engeller. Tablet kapanınca görünürlük ve etkileşim geri gelir. Sahne değişmedi.

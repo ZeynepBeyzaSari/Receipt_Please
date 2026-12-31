@@ -6,7 +6,7 @@
 
 - Unity 6000.3.10f1. ProjectSettings/ProjectVersion.txt sürümü, ProjectSettings/EditorBuildSettings.asset etkin sahneleri belirler. Packages/manifest.json içinde URP 17.3.0, Input System 1.18.0 ve uGUI 2.0.0 var.
 - Assets/Scenes içinde build sırası MainMenu → GameScene2. GameScene, TakvimVeSaat ve masaustu bu listede yok. Yeni bir davranışın hangi sahnede kullanıldığını önce doğrulayın.
-- Assets/Scripts altında referans commit'te 39 C# dosyası var. Güç katmanıyla birlikte 40 oluyor. Bazı dosyalarda eski sınıflar çok satırlı yorumlarda duruyor. Metin aramasındaki ilk eşleşmenin çalışan kod olduğunu varsaymayın.
+- Assets/Scripts altında referans commit'te 40 C# dosyası var. İzin referans sayfasıyla birlikte 41 oluyor. Bazı dosyalarda eski sınıflar çok satırlı yorumlarda duruyor. Metin aramasındaki ilk eşleşmenin çalışan kod olduğunu varsaymayın.
 - Assets/Editor/CalendarClockBuilder.cs editörde Tools/Takvim ve Saati Olustur menüsünü sağlar. Assets/Settings, Material, Sprites, Sounds ve TextMesh Pro görsel, ses ve render kaynaklarını barındırır. InputSystem_Actions.inputactions giriş tanımlarını içerir.
 - Assets/Dialogues altında 65 .asset dosyası, Assets/Prefabs altında 10 prefab var. Bir bileşeni izlemek için scriptin .meta GUID'ini sahne ve prefabların m_Script alanlarında arayın. Sahne içi fileID ile nesneyi bulun. Butonlarda m_MethodName yanında kodla eklenen AddListener çağrılarını da kontrol edin.
 
@@ -29,7 +29,7 @@ GameScene2 kökündeki TutorialManager, DefaultExecutionOrder(100) sayesinde nor
 
 ### 2. PC, mesai ve kilitler
 
-PCPowerController her gün WaitingToStart durumunda bekler. GucKatmani masada evrak varken düğmeyi PC Canvas içinde, evrakların arkasında tutar. GucEvrakFiltresi evrak altına tıklamayı engeller. Bekleme kilidinde ve duraklatmada güç düğmesi üst katmanda kalır. Oyun sırasında tablet paneli açıkken güç düğmesi CanvasGroup ile gizlenir ve tıklama almaz. Panel kapandığında yeniden etkinleşir. Playing ve Paused arasında geçerken ölçek, ses ve UI gezinmesi saklanıp geri yüklenir. GirdiKilitli doğrudan fare girdilerini engeller. PcAc eğitim gerekmiyorsa günün ilk açılışında TimeManager.MesaiyiBaslat ve CustomerManager.IlkMusteriyiGetir çağrılarını yapar. Tekrar açılışta ilk müşteri yinelenmemeli. TimeManager hem masa hem PC saatini günceller. Yeni gün PC durumunu, sekmeleri, müşteri programını ve ilaç kilitlerini etkiler. CursorManager ve PcImlecAlani imleç geçişini yönetir.
+PCPowerController her gün WaitingToStart durumunda bekler. GucKatmani masada evrak varken düğmeyi PC Canvas içinde, evrakların arkasında tutar. GucEvrakFiltresi evrak altına tıklamayı engeller. Bekleme kilidinde ve duraklatmada güç düğmesi üst katmanda kalır. Oyun sırasında tablet veya gün sonu ana paneli açıkken güç düğmesi CanvasGroup ile gizlenir ve tıklama almaz. Panel kapandığında yeniden etkinleşir. Playing ve Paused arasında geçerken ölçek, ses ve UI gezinmesi saklanıp geri yüklenir. GirdiKilitli doğrudan fare girdilerini engeller. PcAc eğitim gerekmiyorsa günün ilk açılışında TimeManager.MesaiyiBaslat ve CustomerManager.IlkMusteriyiGetir çağrılarını yapar. Tekrar açılışta ilk müşteri yinelenmemeli. TimeManager hem masa hem PC saatini günceller. YeniGunuBaslat, PC_TarihText üzerinde 1 Şubat 2089 başlangıcına mevcutGun - 1 gün ekleyerek tarihi d.MM.yyyy biçiminde gösterir. Masa takvimi oyun gününü gösterir. Yeni gün PC durumunu, sekmeleri, müşteri programını ve ilaç kilitlerini etkiler. CursorManager ve PcImlecAlani imleç geçişini yönetir.
 
 | GameScene2 içinde saklanan ayar | Değer |
 |---|---|
@@ -48,6 +48,12 @@ CustomerManager.gunlukMusteriListeleri gün numarası eksi bir ile seçilir. Gam
 - DialogueManager, DialogueNode ScriptableObject verilerindeki npcText, choices, nextNode ve autoNextNode alanlarını işler. EvrakFirlat ve MusteriyiGonder metinleri eylem tetikler. Seçenekteki musteriyiGonder alanı da çıkışı etkiler. Yeni diyalogda otomatik geçiş ve soru dönüşünü deneyin.
 - EvraklariMasayaKoy ile oluşturulan ID, Receipt, RedReceipt prefablarında sırasıyla KimlikKarti, ReceteKarti, KirmiziReceteKarti ve ortak DragableItem bulunur. DragableItem taşıma, öne alma ve sağ tıkla boyut değiştirmeyi yönetir. KimlikKarsilastirmaManager masadaki kimliği PC kaydıyla karşılaştırır. Müşteri çıkışında evrak ve karşılaştırma ekranı temizlenir.
 - ReceteSorguManager.ReceteGetir PC listesindeki numaraları kenar boşluklarını ve harf büyüklüğünü dikkate almadan eşleştirir. PC reçete alanının iç ölçeği ve imleç ayarları GameScene2 içinde tanımlıdır. TMP imleci oluşturduktan sonra metin kutusunu yeniden boyutlandırmayın. Ipad sabittir ve DraggableItem taşımaz. Physics2DRaycaster ile TabletController çift sol tıklamayı alır. TabletCanvas açık, TabletPanel başlangıçta kapalı kalır. TabletReceteSorgulama sabit 1001 ve 1002 örneklerini kullanır. Tablet reçete sorgusu geliştirme kapsamından çıkarıldı, kodu korunuyor. İlaç bilgileri TabletIlacBilgileri.cs içindedir.
+
+### Üçüncü gün izin referansı
+
+GameScene2 içinde page_izin, TabController üzerinden mevcut üçüncü gün kuralıyla açılır. IzinReferansSayfasi üzerindeki doktorlar dizisi sırasıyla Victor Crane, Clara Reed ve Marcus Finch gruplarını gösterir. Her grupta Doktor adi (TMP) ve Imza (Image) birlikte düzenlenir. Sayfa gecisi altındaki okların UnityEvent bağlantıları yalnızca bu diziyi dolaşır. İlk açılışta ve tekrar girişte ilk sayfa gösterilir. Müşteri, tarih veya satış verisine erişim yoktur.
+
+IzinPenceresi.asset ortak atlasın 98×71 bölgesine bağlı ayrı Sprite varlığıdır. Icerik - ust kenar aynı atlasın boş kutu kenarını RawImage UV ile taşır. Bu nesneyi koruyun. Kurum amblemi kirmizirecete.png içinden gösterilir. Onay muhru true_onay.png kullanır. Kimlik sayfası oklarının çizimi aynı atlas bölgesinden alınır.
 
 ### 4. Karar, stok ve para
 

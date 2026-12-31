@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 232a9de94e47948bebcd445a86bea4b0, type: 3}
   m_Name: kap_appcvp 1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  npcText: "That's why I don't have it on in the ID or your system photo\u2014it's
-    definitely me!"
+  npcText: Look at these wrinkles, they're all mine!
   actionTrigger: 
   choices: []
   autoNextNode: {fileID: 0}

@@ -8,7 +8,7 @@ internal sealed class GucKatmani
     readonly Transform pc, ustKatman;
     readonly TabletController tablet;
     readonly CanvasGroup gucGrubu;
-    bool tabletIcinGizli;
+    bool panelIcinGizli;
     readonly CustomerManager musteriler;
     readonly Vector2 ilkBoyut;
     readonly Vector3 ilkOlcek;
@@ -89,10 +89,13 @@ internal sealed class GucKatmani
     {
         if (!kamera || !dugme || !pc) return;
         bool evrakVar = musteriler && (musteriler.AktifKimlikObjesiniGetir() || musteriler.AktifReceteObjesiniGetir());
-        bool gizle = !engel.activeSelf && tablet && tablet.tabletPanel && tablet.tabletPanel.activeInHierarchy;
-        if (gizle != tabletIcinGizli)
+        bool tabletAcik = tablet && tablet.tabletPanel && tablet.tabletPanel.activeInHierarchy;
+        var gunSonu = musteriler ? musteriler.gunSonuManager : null;
+        bool gunSonuAcik = gunSonu && gunSonu.gunSonuAnaPanel && gunSonu.gunSonuAnaPanel.activeInHierarchy;
+        bool gizle = !engel.activeSelf && (tabletAcik || gunSonuAcik);
+        if (gizle != panelIcinGizli)
         {
-            tabletIcinGizli = gizle;
+            panelIcinGizli = gizle;
             gucGrubu.alpha = gizle ? 0f : 1f;
             gucGrubu.blocksRaycasts = !gizle;
             gucGrubu.interactable = !gizle;
