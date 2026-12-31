@@ -321,6 +321,15 @@ public class ReceteSorguManager : MonoBehaviour
         );
     }
 
+    public void DenemeyiTemizle(ReceteVerisi kayit)
+    {
+        receteListesi.Remove(kayit);
+        inputFieldReceteNo.text = "";
+        sonucPaneli.SetActive(false);
+        hataPaneli.SetActive(false);
+        IlacGorselleriniTemizle();
+    }
+
     public void SorgulaRecete()
     {
         string girilenNo = inputFieldReceteNo != null ? inputFieldReceteNo.text.Trim() : "";
@@ -328,6 +337,14 @@ public class ReceteSorguManager : MonoBehaviour
         if (sonucPaneli != null) sonucPaneli.SetActive(false);
         if (hataPaneli != null) hataPaneli.SetActive(false);
         IlacGorselleriniTemizle();
+
+        var tutorial = TutorialManager.Instance;
+        if (tutorial != null && tutorial.tutorialAktif &&
+            ReceteGetir(girilenNo) != tutorial.denemeRecetesi)
+        {
+            HataGoster("Check the code on my prescription and try again.");
+            return;
+        }
 
         if (string.IsNullOrEmpty(girilenNo))
         {
@@ -358,6 +375,7 @@ public class ReceteSorguManager : MonoBehaviour
             }
 
             if (sonucPaneli != null) sonucPaneli.SetActive(true);
+            if (tutorial != null) tutorial.OlayBildir(TutorialBeklenenEylem.ReceteSorgula);
         }
         else
         {

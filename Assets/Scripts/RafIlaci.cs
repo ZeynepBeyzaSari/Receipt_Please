@@ -6,7 +6,8 @@ using UnityEngine.UI;
 
 public class RafIlaci : MonoBehaviour, IPointerClickHandler
 {
-    [Header("Stok Ayarlari")]
+    [Header("Ilac Kimligi ve Stok Ayarlari")]
+    public string ilacAdi; // ParaVeIlacManager ve Recete listesiyle ayni isim olmalidir
     public int stok = 5;
     public TextMeshProUGUI txtStok;
     private Image imgIlac;
@@ -143,8 +144,8 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
 
     public static void SatisModunuAc()
     {
+        SatisModunuKapat();
         satisModuAktif = true;
-        seciliIlaclar.Clear();
     }
 
     public static void SatisModunuKapat()
@@ -163,7 +164,9 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
         {
             if (ilac == null) continue;
 
-            ilac.stok--;
+            if (ilac.stok > 0)
+                ilac.stok--;
+
             ilac.secildiMi = false;
             ilac.masadakiKlon = null;
             ilac.GorseliGuncelle();
@@ -219,9 +222,18 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
         GorseliGuncelle();
     }
 
+    public bool SeciliMi()
+    {
+        return secildiMi;
+    }
+
     public void OnPointerClick(PointerEventData eventData)
     {
         if (!satisModuAktif || stok <= 0) return;
+
+        var tutorial = TutorialManager.Instance;
+        if (tutorial != null && tutorial.tutorialAktif &&
+            (!tutorial.BeklenenEylemMi(TutorialBeklenenEylem.RaftanIlacSec) || tutorial.denemeRafi != this)) return;
 
         secildiMi = !secildiMi;
 
@@ -234,6 +246,11 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
                 imgIlac.color = seciliRenk;
 
             MasayaKlonOlustur();
+
+            if (TutorialManager.Instance != null && TutorialManager.Instance.tutorialAktif)
+            {
+                TutorialManager.Instance.OlayBildir(TutorialBeklenenEylem.RaftanIlacSec, ilacAdi);
+            }
         }
         else
         {
@@ -245,7 +262,6 @@ public class RafIlaci : MonoBehaviour, IPointerClickHandler
     {
         if (masaIlaciPrefab == null || masadakiKlon != null) return;
 
-        // Rastgele Canvas secmek yerine dogrudan WorldSpace olan EnvanterCanvas'i hedefle
         GameObject envanterCanvasObj = GameObject.Find("EnvanterCanvas");
         Transform parentT = envanterCanvasObj != null ? envanterCanvasObj.transform : null;
 

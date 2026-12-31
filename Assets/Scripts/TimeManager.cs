@@ -1,12 +1,12 @@
-/*
-using UnityEngine;
+/*using UnityEngine;
 using TMPro;
 
 public class TimeManager : MonoBehaviour
 {
     [Header("Masa Ustu Mesai Bitti Bildirimi")]
     public GameObject gunBittiPanel; // Masanin uzerinde belirecek kucuk bildirim + Gunu Bitir butonu
-    public TMP_Text saatText;
+    public TMP_Text saatText;        // Masadaki saat yazisi
+    public TMP_Text pcSaatText;      // PC icindeki saat yazisi
 
     [Header("Mesai Saati Ayarlari")]
     [Min(0.1f)]
@@ -85,9 +85,16 @@ public class TimeManager : MonoBehaviour
         int saat = oyunDakikasi / 60;
         int dakika = oyunDakikasi % 60;
 
+        string saatMetni = $"{saat:00}:{dakika:00}";
+
         if (saatText != null)
         {
-            saatText.text = $"{saat:00}:{dakika:00}";
+            saatText.text = saatMetni;
+        }
+
+        if (pcSaatText != null)
+        {
+            pcSaatText.text = saatMetni;
         }
     }
 
@@ -149,8 +156,7 @@ public class TimeManager : MonoBehaviour
 
         SaatiGuncelle();
     }
-}
-*/
+}*/
 using UnityEngine;
 using TMPro;
 
@@ -171,6 +177,7 @@ public class TimeManager : MonoBehaviour
     public float gecenSure = 0f;
     public bool mesaiBasladi = false;
     public bool gunBitti = false;
+    public bool tutorialAktif = false;
 
     [Header("Gun Ayarlari ve Yoneticiler")]
     public int mevcutGun = 1;
@@ -195,8 +202,8 @@ public class TimeManager : MonoBehaviour
 
     void Update()
     {
-        // PC acilip mesai baslamadiysa veya gun bittiyse saati ilerletme
-        if (gunBitti || !mesaiBasladi) return;
+        // Tutorial suruyorsa, PC acilip mesai baslamadiysa veya gun bittiyse saati ilerletme
+        if (gunBitti || !mesaiBasladi || tutorialAktif) return;
 
         float toplamSure = Mathf.Max(0.1f, mesaiSuresiDakika) * 60f;
 
@@ -219,8 +226,25 @@ public class TimeManager : MonoBehaviour
     // PCPowerController ekrani ilk kez actiginda burayi tetikler
     public void MesaiyiBaslat()
     {
-        if (gunBitti || mesaiBasladi) return;
+        if (gunBitti || mesaiBasladi || tutorialAktif) return;
         mesaiBasladi = true;
+    }
+
+    public void TutorialModunuAyarla(bool aktif)
+    {
+        tutorialAktif = aktif;
+
+        if (aktif)
+        {
+            gecenSure = 0f;
+            mesaiBasladi = false;
+            SaatiGuncelle();
+        }
+
+        if (tabController != null)
+        {
+            tabController.TutorialReceteIzniniAyarla(aktif);
+        }
     }
 
     void SaatiGuncelle()

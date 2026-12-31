@@ -409,6 +409,9 @@ public class PCPowerController : MonoBehaviour
 
     public void DurumDegistir()
     {
+        var tutorial = TutorialManager.Instance;
+        if (tutorial != null && tutorial.tutorialAktif &&
+            !tutorial.BeklenenEylemMi(TutorialBeklenenEylem.BilgisayariAc)) return;
         if (acikMi)
             PcKapat();
         else

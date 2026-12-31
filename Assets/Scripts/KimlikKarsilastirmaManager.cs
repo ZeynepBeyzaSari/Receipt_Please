@@ -378,6 +378,14 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
         }
     }
 
+    public void DenemeKaydi(VatandasKaydi kayit, bool ekle)
+    {
+        if (ekle) pcVeritabani.Insert(0, kayit);
+        else pcVeritabani.Remove(kayit);
+        btnOncekiSayfa.interactable = btnSonrakiSayfa.interactable = btnIncele.interactable = !ekle;
+        PcSayfasiniGoster(0);
+    }
+
     public void IncelemeyiBaslat()
     {
         if (taramaYapiliyor || pcVeritabani.Count == 0) return;
@@ -432,6 +440,8 @@ public class KimlikKarsilastirmaManager : MonoBehaviour
             DurumYazdir("MATCH: Identity verified.", new Color(0f, 0.65f, 0.1f));
 
         taramaYapiliyor = false;
+        if (!hataVarMi && TutorialManager.Instance != null)
+            TutorialManager.Instance.OlayBildir(TutorialBeklenenEylem.KimlikDogrula);
     }
 
     private bool MetinlerEsitMi(string a, string b)
