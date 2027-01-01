@@ -9,6 +9,15 @@ En yeni kayıt üstte. Her kayıt yazıldığı andaki gözlemdir. Güncel durum
 - Doğrulama — yapılan kontrol, sonuç ve denenmeyenler.
 - Devam — açık risk, sonraki somut kontrol veya tamamlandı.
 
+## 2027-01-01 · main · cc74f1a · Pull sonrası kontrol ve Trello özeti
+
+- 31 Aralık–1 Ocak aralığında iki geliştiricinin dokuz commit'i incelendi. Aşağıdaki özet panoya aktarılmak için hazırlandı. Kartlarla eşleştirilmeden tamamlandı sayılmamalı.
+- **Eklenenler · Zeynep** — Tilki müdürle 15 adımlık İngilizce eğitim, sarı yönlendirmeler, kimlik karşılaştırması, FOX24 sorgusu, soru ve deneme satışı. Eğitimden sonra para ve stok geri yükleniyor, ilk müşteri geliyor. Ortak proje belgeleri eklendi.
+- **Eklenenler · Şule Hilal** — Müdür görselleri, PC saati ve tarihi, güç tuşuyla duraklatma, Shift ile ek adet seçimi, dört doktorlu izin ekranı, eksik diyaloglar, erken gün bitirme, yeniden başlatma onayı, yedek kayıt ve kayıt hatası uyarısı.
+- **Çözüldü için adaylar** — Evrak tesliminden önce satış engellendi. Tablet sabitlendi ve çift tıklamayla açılıyor. Güç düğmesinin tablet ve gün sonu ekranlarını örtmesi, reçete imleci, eksik raf kayıtları ve reçete görseli eşleşmeleri düzenlendi. Bu maddelerin tamamı yeni build üzerinde tek tek denenmedi.
+- **Yeni doğrulama** — İzole Unity 6000.3.10f1 Play Mode testinde 15 adım, erken güç, yanlış reçete kodu, saat, ilk müşteri, satış kilidi, duraklatma/devam ve 36 stok girdisi geçti. Test verileri ayrı dosyalardaydı. Editörün SearchDatabase indeks hatası yine görüldü. Gerçek fare, görsel yerleşim ve dağıtılan build denenmedi.
+- **Açık hata** — Eğitimde PC açıldıktan sonra kimlik adımında güç düğmesiyle duraklatın. Time.timeScale sıfırken müdürün sprite kareleri değişmeye devam ediyor. İkinci Play Mode turunda doğrulandı. TutorialManager.TilkiyiOynat içinde WaitForSecondsRealtime kullanılıyor. Bu incelemede oyun koduna müdahale edilmedi.
+
 ## 2027-01-01 · main · c2eb835 · Üç günlük oyun akışı ve son sahne düzenlemeleri
 
 - Güncel durum önceki kayıtların önüne geçer. [Teknik haritadaki müşteri ve reçete tablosu](MIMARI.md#müşteri-ve-reçete-tablosu) 14 senaryoyu satış kararı, kod, doktor ve ilaçlarla eşleştirir. Bu devir güncellemesinde yalnız belgeler değişti.
