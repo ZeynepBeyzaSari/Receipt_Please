@@ -9,6 +9,15 @@ En yeni kayıt üstte. Her kayıt yazıldığı andaki gözlemdir. Güncel durum
 - Doğrulama — yapılan kontrol, sonuç ve denenmeyenler.
 - Devam — açık risk, sonraki somut kontrol veya tamamlandı.
 
+## 2027-01-01 · main · c2eb835 · Üç günlük oyun akışı ve son sahne düzenlemeleri
+
+- Güncel durum önceki kayıtların önüne geçer. [Teknik haritadaki müşteri ve reçete tablosu](MIMARI.md#müşteri-ve-reçete-tablosu) 14 senaryoyu satış kararı, kod, doktor ve ilaçlarla eşleştirir. Bu devir güncellemesinde yalnız belgeler değişti.
+- Restart onayında YES kaydı, yedekleri, ismi ve imzayı temizleyip sözleşmeyi açar. NO korur. Oyun içi Main Menu onaysız döner, kayıt silmez. Gün ortasında çıkınca gün başından başlanır. Save Failed yazma hatasını bildirir.
+- Otomatik müşteri sırası korunur. Space ile çağrı yok. Raf ve masa düğmeleri evrak teslimi ve diyalog kapanışından sonra açılır. Sistem arızası seçeneği evraksız ret yoludur. Son müşteri çıkınca End Day Early isteğe bağlıdır. İki kapanış yolu aynı satış kilidi ve raporu kullanır.
+- PC reçete listesinin yedi doktor ve belirti metni tamamlandı. Üçüncü gün boğa için ilac24 ve timsahın LuE4vK reçetesinde ilac8 görseli düzeltildi. Önceki görsel uyuşmazlığı kapandı. İzin ekranında dört doktor var. Arthur Moss dördüncü referans ve ikinci gün bukalemun reçetesinin doktoru.
+- GameScene2 içinde txt_Dr.Name ve txt_IllnessName genişletildi, fontlar 0.30 ve 0.24 oldu. ImageFon ve üç MedicineImage yeniden yerleştirildi. money ve money_update taşındı, fontlar 0.45 ve 0.30 oldu. Editörde page_reçete açık, page_izin kapalı. Çalışırken TabController gün kilitlerini uygular. MainMenu içindeki Txt_Maddeler konumu, yüksekliği ve imza öncesi boşluk ayarlandı.
+- Önceki izole Unity testleri aşağıdaki kayıtlarda. Bu turda kaynak incelemesiyle 14/14 reçete kalemi fiyat listesindeki sprite referansıyla eşleşti. Yeni Play Mode testi yapılmadı. Uzun belirtileri, üç görselin oranlarını (Preserve Aspect kapalı), ceza yazısını ve sözleşme metnini farklı çözünürlüklerde kontrol edin. Bunlar doğrulanmış hata değil, açık görsel kontroller.
+
 ## 2027-01-01 · main · f5f6251 · Restart ile yeni oyun
 
 - SozlesmeManager ve OyunPenceresi içinde Restart onayı güncellendi. YES ilerlemeyi, yedekleri, adı ve imzayı siler ve sözleşmeyi yeniden açar. NO mevcut oyunu korur. Oyun içi Main Menu onaysız ve sıfırlamasız kalır.
