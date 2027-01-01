@@ -313,7 +313,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130la\xE7 3"
+  m_text: Med 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -682,7 +682,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "RE\xC7ETE SORGULAMA "
+  m_text: RX LOOKUP
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
@@ -4315,15 +4315,15 @@ MonoBehaviour:
   ilacAciklamaText: {fileID: 1134334878}
   ilaclar:
   - ilacAdi: "Test \u0130la\xE7 1"
-    etkenMadde: Test Madde A
-    kullanimAmaci: "A\u011Fr\u0131 giderici"
-    yanEtkiler: "Ba\u015F d\xF6nmesi"
-    receteDurumu: "Re\xE7eteli"
+    etkenMadde: Test ingredient A
+    kullanimAmaci: Pain relief
+    yanEtkiler: Dizziness
+    receteDurumu: Required
   - ilacAdi: "Test \u0130la\xE7 2"
-    etkenMadde: Test Madde B
-    kullanimAmaci: "Ate\u015F d\xFC\u015F\xFCr\xFCc\xFC"
-    yanEtkiler: "Mide bulant\u0131s\u0131"
-    receteDurumu: "Re\xE7etesiz"
+    etkenMadde: Test ingredient B
+    kullanimAmaci: Fever relief
+    yanEtkiler: Nausea
+    receteDurumu: Not required
   - ilacAdi: 
     etkenMadde: 
     kullanimAmaci: 
@@ -4515,8 +4515,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00000014529, y: 0.000000019047}
-  m_SizeDelta: {x: 0.7508, y: 0.77505}
+  m_AnchoredPosition: {x: -0.0298, y: 0.0031}
+  m_SizeDelta: {x: 0.6817, y: 0.7913}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &274342655
 MonoBehaviour:
@@ -6038,7 +6038,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: SORGULA
+  m_text: Search
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7266,8 +7266,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 17.23, y: 0.07}
-  m_SizeDelta: {x: 1.9668, y: 0.3165}
+  m_AnchoredPosition: {x: 6.1714, y: 0.7815}
+  m_SizeDelta: {x: 1.4399, y: 0.2251}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &459775617
 MonoBehaviour:
@@ -7318,8 +7318,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.4
-  m_fontSizeBase: 0.4
+  m_fontSize: 0.3
+  m_fontSizeBase: 0.3
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -8482,7 +8482,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Enter the recipe no:'
+  m_text: 'Prescription No:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
@@ -9144,7 +9144,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "RE\xC7ETE SORGULAMA"
+  m_text: RX LOOKUP
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -9894,7 +9894,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "ila\xE7 :"
+  m_text: 'Medicine:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
@@ -12659,7 +12659,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130la\xE7 5"
+  m_text: Med 5
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -13375,8 +13375,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.251, y: 0.000000019047}
-  m_SizeDelta: {x: 0.7508, y: 0.77505}
+  m_AnchoredPosition: {x: -1.1657, y: 0.0031}
+  m_SizeDelta: {x: 0.6817, y: 0.7913}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &748995840
 MonoBehaviour:
@@ -14283,8 +14283,16 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Re\xE7ete No: -\nHasta Ad\u0131 Soyad\u0131: -\nRe\xE7etedeki \u0130la\xE7lar:
-    -\nRe\xE7ete Tarihi: -\nRe\xE7ete Durumu: -"
+  m_text: 'Prescription No: -
+
+    Patient: -
+
+    Medicines: -
+
+    Production Date:
+    -
+
+    Status: -'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -14876,7 +14884,7 @@ MonoBehaviour:
   siyahEkran: {fileID: 107574474}
   btnPcGuc: {fileID: 477936777}
   icEkranGruplari: []
-  baslangicMesaji: Mesaiyi baslatmak icin PC guc dugmesine basin.
+  baslangicMesaji: Press the power button to start.
   ozelIpucuObjesi: {fileID: 0}
 --- !u!1 &860469949
 GameObject:
@@ -17398,7 +17406,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130LA\xC7 ADI"
+  m_text: MEDICINE NAME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -17651,7 +17659,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130la\xE7 2"
+  m_text: Med 2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -19258,7 +19266,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00047523, y: -0.36375}
+  m_AnchoredPosition: {x: 0.0004501, y: -0.4376}
   m_SizeDelta: {x: 3.7845, y: 0.8752}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1079158393
@@ -19614,8 +19622,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Etken Madde: -\n\nKullan\u0131m Amac\u0131: -\n\nYan Etkiler: -\n\nRe\xE7ete
-    Durumu: -"
+  m_text: 'Active ingredient: -
+
+
+    Uses: -
+
+
+    Side effects: -
+
+
+    Prescription:
+    -'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -20860,8 +20877,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0091, y: 0.7409}
-  m_SizeDelta: {x: 4.0746, y: 0.3657}
+  m_AnchoredPosition: {x: 0.018375, y: 0.8003}
+  m_SizeDelta: {x: 4.5378, y: 0.3172}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1205119994
 MonoBehaviour:
@@ -20883,7 +20900,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Doktor ismi:'
+  m_text: 'Doctor:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
@@ -20910,8 +20927,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.2
-  m_fontSizeBase: 0.2
+  m_fontSize: 0.3
+  m_fontSizeBase: 0.3
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -21177,7 +21194,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130LA\xC7 B\u0130LG\u0130LER\u0130"
+  m_text: MEDICINE INFO
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -22148,7 +22165,7 @@ MonoBehaviour:
         doktorImzasiGorseli: {fileID: 0}
         onayMuhruGorseli: {fileID: 0}
       recetesizIstenenIlaclar:
-      - 24
+      - ilac24
       ilkDiyalog: {fileID: 11400000, guid: d65378404af364447890fe4e69460645, type: 2}
       ozelSorular:
       - soruButonMetni: Your ID details don't match our system records
@@ -22278,7 +22295,7 @@ MonoBehaviour:
   gunSonuManager: {fileID: 1267349482}
   timeManager: {fileID: 1845451422}
   pcPowerController: {fileID: 855880894}
-  tutorialManager: {fileID: 0}
+  tutorialManager: {fileID: 1900000103}
   ilkDiyalogDosyasi: {fileID: 11400000, guid: 7f132e83a16bf4fd3af8656d4d4b68b0, type: 2}
   btnSat: {fileID: 684744256}
   btnSatma: {fileID: 1216527303}
@@ -22541,9 +22558,8 @@ MonoBehaviour:
   - gunNotu: Day1Finished
     mailler:
     - gonderen: Eczacilar Odasi
-      konu: Yeni Ilac Sevkiyati
-      icerik: "Bug\xFCnden itibaren 5 yeni ila\xE7 sat\u0131\u015Fa sunulmu\u015Ftur.
-        Deneme ama\xE7l\u0131 raflar\u0131n\u0131za 3 adet \xFCcretsiz g\xF6nderilmi\u015Ftir."
+      konu: New Medicine Shipment
+      icerik: 5 new medicines are available. You received 3 free units of each.
       acilacakIlacAdlari:
       - ilac1
       - ilac2
@@ -22552,21 +22568,23 @@ MonoBehaviour:
       - ilac5
       hediyeDenemeStogu: 3
     - gonderen: "Emniyet M\xFCd\xFCrl\xFC\u011F\xFC"
-      konu: "Yeni \u015E\xFCpheli"
-      icerik: "Sokaklarda Victor Snapper ad\u0131nda bir su\xE7lu dola\u015Fmaktad\u0131r.
-        Ona sat\u0131\u015F yapmay\u0131n\u0131z ve en yak\u0131n emniyet kurulu\u015Funa
-        haber veriniz.\n\u0130yi g\xFCnler dileriz."
+      konu: New Suspect
+      icerik: 'A suspect named Victor Snapper is on the loose. Do not sell to him.
+        Notify the nearest police station.
+
+        Have a good day.'
       acilacakIlacAdlari: []
       hediyeDenemeStogu: 0
   - gunNotu: Day2Finished
     mailler:
     - gonderen: Eczacilar Odasi
-      konu: Yeni Ilac Sevkiyati
-      icerik: "Bug\xFCnden itibaren 3 yeni ila\xE7 sat\u0131\u015Fa sunulmu\u015Ftur.
-        Deneme ama\xE7l\u0131 raflar\u0131n\u0131za 2 adet \xFCcretsiz g\xF6nderilmi\u015Ftir.
-        \n\nK\u0131rm\u0131z\u0131 re\xE7eteli ila\xE7 kilidi a\xE7\u0131lm\u0131\u015Ft\u0131r.
-        K\u0131rm\u0131z\u0131 re\xE7etenin ge\xE7erlilik s\xFCresi 3 g\xFCnd\xFCr.
-        \xDCretim tarihine dikkat ediniz"
+      konu: New Medicine Shipment
+      icerik: '3 new medicines are available. You received 2 free units of each.
+
+
+        Red
+        prescriptions are now unlocked. They are valid for 3 days. Check the production
+        date.'
       acilacakIlacAdlari:
       - ilac6
       - ilac7
@@ -23196,8 +23214,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0091, y: 0.2567}
-  m_SizeDelta: {x: 4.0746, y: 0.3657}
+  m_AnchoredPosition: {x: 0.0184, y: 0.3381}
+  m_SizeDelta: {x: 4.5378, y: 0.4096}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1297946011
 MonoBehaviour:
@@ -23219,7 +23237,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Belirtiler:'
+  m_text: 'Symptoms:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
@@ -23246,8 +23264,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.2
-  m_fontSizeBase: 0.2
+  m_fontSize: 0.22
+  m_fontSizeBase: 0.22
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -27272,7 +27290,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130la\xE7 1"
+  m_text: Med 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -28348,7 +28366,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1617820751
 RectTransform:
   m_ObjectHideFlags: 0
@@ -29729,8 +29747,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 17.01, y: 0.53}
-  m_SizeDelta: {x: 2.4215, y: 0.5117}
+  m_AnchoredPosition: {x: 6.1935, y: 1.0149}
+  m_SizeDelta: {x: 1.4841, y: 0.362}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1658579626
 MonoBehaviour:
@@ -29779,8 +29797,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.6
-  m_fontSizeBase: 0.6
+  m_fontSize: 0.45
+  m_fontSizeBase: 0.45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -30003,8 +30021,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.219, y: 0.000000019047}
-  m_SizeDelta: {x: 0.7508, y: 0.77505}
+  m_AnchoredPosition: {x: 1.077, y: 0.0031}
+  m_SizeDelta: {x: 0.6817, y: 0.7913}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1667933744
 MonoBehaviour:
@@ -31172,7 +31190,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Re\xE7ete numaras\u0131 giriniz..."
+  m_text: Enter prescription number...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -34691,7 +34709,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1954388837
 RectTransform:
   m_ObjectHideFlags: 0
@@ -34778,30 +34796,31 @@ MonoBehaviour:
   txtHataMesaji: {fileID: 1007947251}
   receteListesi:
   - receteNo: Tq0nfY8
-    doktorAdi: "Doktor ismi: Zeynep Sar\u0131"
-    hastaBelirtileri: 'Belirtiler: '
+    doktorAdi: 'Doctor''s name: Dr. Arthur Moss'
+    hastaBelirtileri: 'Symptoms: Dry eyes, burning sensation in the eyes and headache '
     gerekliIlaclar:
     - ilacAdi: ilac3
       ilacGorseli: {fileID: -3952791116972642806, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac1
       ilacGorseli: {fileID: -1909195667483856178, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: hrM7v3
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Marcus Finch'
+    hastaBelirtileri: 'Symptoms: Muscle spasms, muscle stiffness and limited mobility'
     gerekliIlaclar:
     - ilacAdi: ilac2
       ilacGorseli: {fileID: 8812913947513954857, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: h34Il9
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Marcus Finch'
+    hastaBelirtileri: 'Symptoms: Superficial cut, wound contamination and minor bleeding'
     gerekliIlaclar:
     - ilacAdi: ilac5
       ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac4
       ilacGorseli: {fileID: -6745220223112628996, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: pLmc5G
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Victor Crane'
+    hastaBelirtileri: 'Symptoms: Superficial wound, localized infection, redness
+      and fur loss'
     gerekliIlaclar:
     - ilacAdi: ilac7
       ilacGorseli: {fileID: -535802443018051873, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
@@ -34810,24 +34829,25 @@ MonoBehaviour:
     - ilacAdi: ilac5
       ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: MuVWL9t
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Victor Crane'
+    hastaBelirtileri: 'Symptoms: Superficial abrasion, muscle spasms and muscle stiffness'
     gerekliIlaclar:
     - ilacAdi: ilac5
       ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac2
       ilacGorseli: {fileID: 8812913947513954857, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: LuE4vK
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Clara Reed'
+    hastaBelirtileri: 'Symptoms: Superficial abrasion and localized fur loss'
     gerekliIlaclar:
     - ilacAdi: ilac8
       ilacGorseli: {fileID: -6220005186980099516, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
     - ilacAdi: ilac5
       ilacGorseli: {fileID: -7751178619332028730, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
   - receteNo: OAr68vM
-    doktorAdi: 'Doktor ismi:'
-    hastaBelirtileri: 'Belirtiler:'
+    doktorAdi: 'Doctor''s name: Dr. Clara Reed'
+    hastaBelirtileri: 'Symptoms: Contaminated superficial wound, redness and signs
+      of infection'
     gerekliIlaclar:
     - ilacAdi: ilac4
       ilacGorseli: {fileID: -6745220223112628996, guid: c177a58e5dd366946a3a0a0df282d803, type: 3}
@@ -36751,7 +36771,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130la\xE7 4"
+  m_text: Med 4
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

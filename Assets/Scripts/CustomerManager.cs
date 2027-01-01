@@ -830,20 +830,33 @@ public class CustomerManager : MonoBehaviour
         }
     }
 
-    void Update()
+    private GameObject erkenBitir;
+
+    public void MesaiyiKapat()
     {
-        if (!musteriSahnede && Input.GetKeyDown(KeyCode.Space))
-        {
-            if (tutorialManager != null && tutorialManager.tutorialAktif) return;
-            if (timeManager != null && timeManager.gunBitti) return;
-            if (pcPowerController != null && !pcPowerController.AcikMi()) return;
-            SiradakiMusteriyiCagir();
-        }
+        if (erkenBitir != null) erkenBitir.SetActive(false);
+        MasaButonlariniAyarla(false);
+        RafIlaci.SatisModunuKapat();
+    }
+
+    private bool GunTamamlandi()
+    {
+        var liste = AktifGununListesiniGetir();
+        return timeManager != null && timeManager.mesaiBasladi && !timeManager.gunBitti &&
+            !musteriSahnede && liste != null && liste.Count > 0 && aktifMusteriIndex == liste.Count &&
+            (dialogueManager == null || !dialogueManager.DiyalogAcikMi());
+    }
+
+    private void ErkenBitir()
+    {
+        if (!PCPowerController.GirdiKilitli && GunTamamlandi() && gunSonuManager != null)
+            timeManager.MesaiyiBitir(true);
     }
 
     // Gun basinda musteriyi hemen getirmez; PC acilana kadar bekler
     public void YeniGuneHazirlan(int yeniGunNumarasi)
     {
+        if (erkenBitir != null) erkenBitir.SetActive(false);
         aktifGunIndex = Mathf.Max(0, yeniGunNumarasi - 1);
         aktifMusteriIndex = 0;
         aktifTutorialSenaryo = null;
@@ -899,7 +912,7 @@ public class CustomerManager : MonoBehaviour
         List<MusteriSenaryosu> bugununListesi = AktifGununListesiniGetir();
         if (bugununListesi == null || aktifMusteriIndex >= bugununListesi.Count)
         {
-            BildirimGuncelle("Bugunun tum musterileri tamamlandi.");
+            BildirimGuncelle("All customers served.");
             return;
         }
 
@@ -908,13 +921,14 @@ public class CustomerManager : MonoBehaviour
 
     public void MusteriyiCagir()
     {
+        if (timeManager != null && timeManager.gunBitti) return;
         EvraklariTemizle();
         if (soruPaneli != null) soruPaneli.SetActive(false);
         if (btnSoruPaneliKapat != null) btnSoruPaneliKapat.gameObject.SetActive(true);
         if (kimlikKarsilastirmaManager != null) kimlikKarsilastirmaManager.EkraniSifirla();
 
-        RafIlaci.SatisModunuAc();
-        MasaButonlariniAyarla(true);
+        RafIlaci.SatisModunuKapat();
+        MasaButonlariniAyarla(false);
         BildirimGuncelle("");
 
         musteriSahnede = true;
@@ -1040,6 +1054,13 @@ public class CustomerManager : MonoBehaviour
         }
     }
 
+    private bool BelgelerHazir()
+    {
+        var senaryo = AktifSenaryoyuGetir();
+        return senaryo != null && currentID != null &&
+            (senaryo.evrakTipi == MusteriEvrakTipi.SadeceKimlik || currentRecete != null);
+    }
+
     public void DiyalogKapandiBildir()
     {
         if (tutorialManager != null && tutorialManager.tutorialAktif)
@@ -1048,16 +1069,23 @@ public class CustomerManager : MonoBehaviour
             return;
         }
 
-        if (!musteriSahnede) return;
+        if (!musteriSahnede || (timeManager != null && timeManager.gunBitti) || !BelgelerHazir()) return;
+
+        // Ek soru sonrasında satış modunu yeniden açmak seçili ilaçları temizler.
+        if (!RafIlaci.satisModuAktif)
+        {
+            RafIlaci.SatisModunuAc();
+            MasaButonlariniAyarla(true);
+        }
 
         MusteriSenaryosu aktifSenaryo = AktifSenaryoyuGetir();
         if (aktifSenaryo != null && aktifSenaryo.ozelSorular != null && aktifSenaryo.ozelSorular.Count > 0)
         {
-            BildirimGuncelle("Soru sormak icin musteriye tiklayin.");
+            BildirimGuncelle("Click the customer to ask a question.");
         }
         else
         {
-            BildirimGuncelle("Evraklari incele, ilaclari sec ve masadaki Yesil veya Kirmizi tusa bas.");
+            BildirimGuncelle("Check the documents, select the medicine and press green or red.");
         }
     }
 
@@ -1066,6 +1094,7 @@ public class CustomerManager : MonoBehaviour
         if (!musteriSahnede) return;
 
         bool tutorialdaMi = (tutorialManager != null && tutorialManager.tutorialAktif);
+        if (!tutorialdaMi && !RafIlaci.satisModuAktif) return;
         if (tutorialdaMi)
         {
             if (!tutorialManager.BeklenenEylemMi(TutorialBeklenenEylem.MusteriyeTikla)) return;
@@ -1086,7 +1115,7 @@ public class CustomerManager : MonoBehaviour
             }
             else
             {
-                BildirimGuncelle("Bu musteriye sorulacak ozel bir soru yok.");
+                BildirimGuncelle("No questions available.");
             }
             return;
         }
@@ -1166,13 +1195,16 @@ public class CustomerManager : MonoBehaviour
         if (soruPaneli != null) soruPaneli.SetActive(false);
     }
 
-    public void MusteriyiReddetVeGonder()
-    {
-        SatmaSecildi();
-    }
-
     public void SatmaSecildi()
     {
+        if (!RafIlaci.satisModuAktif || !BelgelerHazir()) return;
+        MusteriyiReddetVeGonder();
+    }
+
+    // Diyalogdan yapılan ret, belge teslimi gerektirmez.
+    public void MusteriyiReddetVeGonder()
+    {
+        if (timeManager != null && timeManager.gunBitti) return;
         if (!musteriSahnede) return;
         if (tutorialManager != null && tutorialManager.tutorialAktif) return;
         if (dialogueManager != null && dialogueManager.DiyalogAcikMi()) return;
@@ -1184,11 +1216,11 @@ public class CustomerManager : MonoBehaviour
         {
             if (!aktifSenaryo.satisYapilabilirMi)
             {
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, true, "Supheli/hatali musteri dogru sekilde reddedildi.", 0);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, true, "Correctly refused sale.", 0);
             }
             else
             {
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Gecerli evraklara ragmen musteri geri cevrildi.", 0);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Valid customer turned away.", 0);
             }
         }
 
@@ -1202,6 +1234,7 @@ public class CustomerManager : MonoBehaviour
 
     public void SatButonunaBasildi()
     {
+        if (timeManager != null && timeManager.gunBitti) return;
         if (!musteriSahnede) return;
 
         if (tutorialManager != null && tutorialManager.tutorialAktif)
@@ -1210,7 +1243,7 @@ public class CustomerManager : MonoBehaviour
 
             if (RafIlaci.seciliIlaclar.Count == 0)
             {
-                BildirimGuncelle("Once raftan en az 1 ilac secmelisiniz!");
+                BildirimGuncelle("Select at least 1 medicine first!");
                 return;
             }
 
@@ -1220,11 +1253,12 @@ public class CustomerManager : MonoBehaviour
             return;
         }
 
+        if (!RafIlaci.satisModuAktif || !BelgelerHazir()) return;
         if (dialogueManager != null && dialogueManager.DiyalogAcikMi()) return;
 
         if (RafIlaci.seciliIlaclar.Count == 0)
         {
-            BildirimGuncelle("Once raftan en az 1 ilac secmelisiniz!");
+            BildirimGuncelle("Select at least 1 medicine first!");
             return;
         }
 
@@ -1241,14 +1275,15 @@ public class CustomerManager : MonoBehaviour
 
     private string MusteriAdiniGetir(MusteriSenaryosu senaryo)
     {
-        if (senaryo == null) return "Musteri";
+        if (senaryo == null) return "Customer";
         if (senaryo.kimlikVerisi != null && !string.IsNullOrEmpty(senaryo.kimlikVerisi.adSoyad))
             return senaryo.kimlikVerisi.adSoyad;
-        return !string.IsNullOrEmpty(senaryo.musteriNotu) ? senaryo.musteriNotu : "Musteri";
+        return !string.IsNullOrEmpty(senaryo.musteriNotu) ? senaryo.musteriNotu : "Customer";
     }
 
     private void SatisiDegerlendirVeUygula()
     {
+        if (timeManager != null && timeManager.gunBitti) return;
         if (paraVeIlacManager == null) return;
 
         MusteriSenaryosu aktifSenaryo = AktifSenaryoyuGetir();
@@ -1261,7 +1296,7 @@ public class CustomerManager : MonoBehaviour
         {
             paraVeIlacManager.CezaUygula();
             if (gunSonuManager != null)
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Satis yapilmamasi gereken musteriye ilac verildi.", -ceza);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Sale should have been refused.", -ceza);
             return;
         }
 
@@ -1282,7 +1317,7 @@ public class CustomerManager : MonoBehaviour
             {
                 paraVeIlacManager.CezaUygula();
                 if (gunSonuManager != null)
-                    gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Recetesiz satis icin tanimli ilac bulunamadi.", -ceza);
+                    gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "No OTC medicine listed.", -ceza);
                 return;
             }
         }
@@ -1302,7 +1337,7 @@ public class CustomerManager : MonoBehaviour
             {
                 paraVeIlacManager.CezaUygula();
                 if (gunSonuManager != null)
-                    gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Sistemde kayitli olmayan gecersiz receteye satis yapildi.", -ceza);
+                    gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Invalid prescription accepted.", -ceza);
                 return;
             }
 
@@ -1317,7 +1352,7 @@ public class CustomerManager : MonoBehaviour
         {
             paraVeIlacManager.CezaUygula();
             if (gunSonuManager != null)
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Istenenden eksik veya fazla sayida ilac verildi.", -ceza);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Incorrect quantity.", -ceza);
             return;
         }
 
@@ -1343,13 +1378,13 @@ public class CustomerManager : MonoBehaviour
         {
             paraVeIlacManager.CezaUygula();
             if (gunSonuManager != null)
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Istenen ilac yerine yanlis ilac verildi.", -ceza);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, false, "Wrong medicine.", -ceza);
         }
         else
         {
             paraVeIlacManager.ParaKazan(toplamKazanc);
             if (gunSonuManager != null)
-                gunSonuManager.MusteriSonucuKaydet(musteriAdi, true, "Dogru ilaclar satildi.", toplamKazanc);
+                gunSonuManager.MusteriSonucuKaydet(musteriAdi, true, "Correct medicine.", toplamKazanc);
         }
     }
 
@@ -1374,6 +1409,12 @@ public class CustomerManager : MonoBehaviour
         }
 
         aktifMusteriIndex++;
+        if (GunTamamlandi())
+        {
+            if (erkenBitir == null) erkenBitir = OyunPenceresi.GunSonu(ErkenBitir);
+            erkenBitir.SetActive(true);
+            yield break;
+        }
 
         if (timeManager != null && timeManager.gunBitti)
             yield break;
@@ -1394,6 +1435,8 @@ public class CustomerManager : MonoBehaviour
     {
         if (currentID != null) Destroy(currentID);
         if (currentRecete != null) Destroy(currentRecete);
+        currentID = null;
+        currentRecete = null;
         RafIlaci.MasadakiIlaclariTemizle();
     }
 

@@ -29,9 +29,9 @@ public class TabletIlacBilgileri : MonoBehaviour
         ilacAdiText.text = ilac.ilacAdi;
 
         ilacAciklamaText.text =
-            "Etken Madde: " + ilac.etkenMadde +
-            "\n\nKullaným Amacý: " + ilac.kullanimAmaci +
-            "\n\nYan Etkiler: " + ilac.yanEtkiler +
-            "\n\nReçete Durumu: " + ilac.receteDurumu;
+            "Active ingredient: " + ilac.etkenMadde +
+            "\n\nUses: " + ilac.kullanimAmaci +
+            "\n\nSide effects: " + ilac.yanEtkiler +
+            "\n\nPrescription: " + ilac.receteDurumu;
     }
 }

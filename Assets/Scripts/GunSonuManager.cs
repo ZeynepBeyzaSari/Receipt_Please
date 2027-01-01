@@ -102,7 +102,7 @@ public class GunSonuManager : MonoBehaviour
     {
         GunSonuIslemKaydi kayit = new GunSonuIslemKaydi
         {
-            musteriAdi = string.IsNullOrEmpty(musteriAdi) ? "Bilinmeyen Musteri" : musteriAdi,
+            musteriAdi = string.IsNullOrEmpty(musteriAdi) ? "Unknown customer" : musteriAdi,
             dogruMu = dogruMu,
             detayAciklama = detayAciklama,
             paraEtkisi = paraEtkisi
@@ -111,8 +111,12 @@ public class GunSonuManager : MonoBehaviour
     }
 
     // Masadaki "Gunu Bitir" tusuna baglanacak metot
+    private bool raporAcildi;
+
     public void GunuBitirButonunaBasildi()
     {
+        if (raporAcildi || timeManager == null || !timeManager.gunBitti) return;
+        raporAcildi = true;
         if (timeManager != null && timeManager.gunBittiPanel != null)
             timeManager.gunBittiPanel.SetActive(false);
 
@@ -133,7 +137,7 @@ public class GunSonuManager : MonoBehaviour
 
         int mevcutGun = timeManager != null ? timeManager.mevcutGun : 1;
         if (txtIstatistikBaslik != null)
-            txtIstatistikBaslik.text = mevcutGun + ". GUN RAPORU";
+            txtIstatistikBaslik.text = mevcutGun + " - DAILY REPORT";
 
         int toplamMusteri = gunlukKayitlar.Count;
         int dogruSayisi = 0;
@@ -163,24 +167,24 @@ public class GunSonuManager : MonoBehaviour
         if (txtOzetSayilar != null)
         {
             txtOzetSayilar.text =
-                "Bakilan Musteri: " + toplamMusteri + "\n" +
-                "Dogru Islem: " + dogruSayisi + "\n" +
-                "Hatali Islem: " + yanlisSayisi + "\n" +
-                "Basari Orani: %" + basariYuzdesi;
+                "Customers: " + toplamMusteri + "\n" +
+                "Correct: " + dogruSayisi + "\n" +
+                "Errors: " + yanlisSayisi + "\n" +
+                "Accuracy: " + basariYuzdesi + "%";
         }
 
         if (txtFinansOzet != null)
         {
             txtFinansOzet.text =
-                "Satis Geliri: +" + brutKazanc + " TL\n" +
-                "Kesilen Cezalar: -" + toplamCeza + " TL\n" +
-                "Gunun Net Kari: " + (netKar >= 0 ? "+" : "") + netKar + " TL";
+                "Sales: +" + brutKazanc + " TL\n" +
+                "Penalties: -" + toplamCeza + " TL\n" +
+                "Net profit: " + (netKar >= 0 ? "+" : "") + netKar + " TL";
         }
 
         if (txtHataDetaylari != null)
         {
             if (hataSatirlari.Count == 0)
-                txtHataDetaylari.text = "Tebrikler! Bugun hic hata yapmadiniz.";
+                txtHataDetaylari.text = "Well done! No mistakes today.";
             else
                 txtHataDetaylari.text = string.Join("\n", hataSatirlari);
         }
@@ -199,7 +203,7 @@ public class GunSonuManager : MonoBehaviour
     public void MarketParasiniGuncelle()
     {
         if (txtMarketMevcutPara != null && paraVeIlacManager != null)
-            txtMarketMevcutPara.text = "Bakiye: " + paraVeIlacManager.mevcutPara + " TL";
+            txtMarketMevcutPara.text = "Balance: " + paraVeIlacManager.mevcutPara + " TL";
     }
 
     private void MarketiDoldur()
@@ -234,7 +238,7 @@ public class GunSonuManager : MonoBehaviour
 
         int sonrakiGun = (timeManager != null ? timeManager.mevcutGun : 1) + 1;
         if (txtMailBaslik != null)
-            txtMailBaslik.text = sonrakiGun + ". GUN SABAH POSTASI";
+            txtMailBaslik.text = sonrakiGun + " - MORNING MAIL";
 
         int mailPaketIndex = sonrakiGun - 2; // 2. gun icin Index 0, 3. gun icin Index 1
 
@@ -261,12 +265,12 @@ public class GunSonuManager : MonoBehaviour
             {
                 txtMailIcerikleri.text = formatliMailler.Count > 0
                     ? string.Join("\n\n-----------------------------\n\n", formatliMailler)
-                    : "Yeni mesaj bulunmuyor.";
+                    : "No new messages.";
             }
         }
         else if (txtMailIcerikleri != null)
         {
-            txtMailIcerikleri.text = "Bugun icin yeni bir posta bulunmuyor.";
+            txtMailIcerikleri.text = "No new mail today.";
         }
     }
 
@@ -282,6 +286,8 @@ public class GunSonuManager : MonoBehaviour
     }*/
     private void YeniGuneBaslaTiklandi()
     {
+        if (!raporAcildi) return;
+        raporAcildi = false;
         GunlukVerileriSifirla();
 
         if (gunSonuAnaPanel != null)

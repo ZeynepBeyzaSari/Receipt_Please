@@ -284,13 +284,26 @@ public class SozlesmeManager : MonoBehaviour
     // MainMenu'deki RESTART butonu bu metodu cagirir
     public void YenidenBaslatSozlesmeAc()
     {
-        Time.timeScale = 1f;
-        SaveManager.KaydiSil(); // <-- eczane_save.json dosyasini silen eksik satir!
+        OyunPenceresi.Restart(YeniOyunuBaslat);
+    }
+
+    private void YeniOyunuBaslat()
+    {
+        try
+        {
+            SaveManager.KaydiSil();
+        }
+        catch (System.Exception e) when (e is System.IO.IOException || e is System.UnauthorizedAccessException)
+        {
+            Debug.LogWarning("Kayıt sıfırlanamadı: " + e.Message);
+            OyunPenceresi.SifirlamaHatasi();
+            return;
+        }
 
         PlayerPrefs.DeleteKey(SOZLESME_IMZALANDI_KEY);
         PlayerPrefs.DeleteKey(OYUNCU_ADI_KEY);
         PlayerPrefs.Save();
-
+        Time.timeScale = 1f;
         SozlesmePaneliniGoster();
     }
 

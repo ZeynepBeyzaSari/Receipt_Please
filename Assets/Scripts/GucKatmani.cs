@@ -44,8 +44,8 @@ internal sealed class GucKatmani
         panel.sizeDelta = new Vector2(420, 104);
         var cerceve = Kutu(panel, "Çerçeve", new Color32(243, 185, 100, 255), 4);
         var zemin = Kutu(cerceve, "Zemin", new Color32(49, 66, 66, 255), 3);
-        Yazi(zemin, "OYUN DURDURULDU", 16, 23, new Color32(255, 212, 129, 255));
-        Yazi(zemin, "Devam etmek için güç düğmesine basın.", -17, 17, new Color32(255, 245, 214, 255));
+        Yazi(zemin, "GAME PAUSED", 16, 23, new Color32(255, 212, 129, 255));
+        Yazi(zemin, "Press the power button to resume.", -17, 17, new Color32(255, 245, 214, 255));
         ustKatman = kok.transform;
         Konumlandir();
     }

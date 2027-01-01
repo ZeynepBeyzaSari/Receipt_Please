@@ -329,7 +329,7 @@ public class PCPowerController : MonoBehaviour
     public CanvasGroup[] icEkranGruplari;     // Kilitlenecek ic paneller (TabButtonsPanel, ContentPages)
 
     [Header("Baslangic Ipucu Mesaji")]
-    public string baslangicMesaji = "Mesaiyi baslatmak icin PC guc dugmesine basin.";
+    public string baslangicMesaji = "Press the power button to start.";
     public GameObject ozelIpucuObjesi;        // Opsiyonel: Alt bildirim disinda ayri bir yazi objesi kullanirsan buraya ver
 
     private enum OyunDurumu { WaitingToStart, Playing, Paused }
@@ -341,6 +341,22 @@ public class PCPowerController : MonoBehaviour
     private int sonTiklama = -1;
     private GucKatmani katman;
     public static bool GirdiKilitli { get; private set; }
+
+    private OyunDurumu pencereOncesi;
+    public bool PencereIcinDurdur()
+    {
+        if (donduruldu) return false;
+        pencereOncesi = durum;
+        Dondur(true);
+        durum = OyunDurumu.Paused;
+        return true;
+    }
+
+    public void PenceredenDon()
+    {
+        durum = pencereOncesi;
+        DevamEt();
+    }
 
     private void Dondur(bool bekliyor)
     {

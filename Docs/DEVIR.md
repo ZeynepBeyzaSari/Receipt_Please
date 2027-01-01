@@ -9,6 +9,24 @@ En yeni kayıt üstte. Her kayıt yazıldığı andaki gözlemdir. Güncel durum
 - Doğrulama — yapılan kontrol, sonuç ve denenmeyenler.
 - Devam — açık risk, sonraki somut kontrol veya tamamlandı.
 
+## 2027-01-01 · main · f5f6251 · Restart ile yeni oyun
+
+- SozlesmeManager ve OyunPenceresi içinde Restart onayı güncellendi. YES ilerlemeyi, yedekleri, adı ve imzayı siler ve sözleşmeyi yeniden açar. NO mevcut oyunu korur. Oyun içi Main Menu onaysız ve sıfırlamasız kalır.
+- İzole Unity Play Mode testinde ayrı dosya ve PlayerPrefs anahtarlarıyla onay, iptal, sıfırlama, boş sözleşme ve imzadan sonra ilk güne geçiş doğrulandı. Silme hatası denenmedi.
+
+## 2027-01-01 · main · f5f6251 · Belge teslimi ve diyalogdan ret
+
+- Önceki notta bekleyen satış izni uygulandı. CustomerManager normal müşteride belge teslimi ve diyalog kapanışına kadar rafı, SAT ve SATMA işlemlerini kilitler. Sistem arızası seçeneği belgeler olmadan mevcut ret kaydını kullanır. Sahne ve diyalog verileri bu görevde değişmedi.
+- İzole Play Mode turunda üç günün 14 müşterisinin her iki diyalog yolu, otomatik geçiş, erken bitirme ve bir doğru satış dahil 118 kontrol geçti. Gerçek fareyle ve eğitimle yeniden denenmedi.
+
+## 2027-01-01 · main · f5f6251 · Gün sonu, menü ve İngilizce arayüz
+
+- CustomerManager içindeki aktif Space çağrısı kaldırıldı. Son müşterinin çıkışından sonra isteğe bağlı End Day Early, normal bitişle ortak satış kilidini kullanır. Belgelerden önceki satış kuralı değişmedi.
+- OyunPenceresi.cs ve .meta yeni. Restart ve Main Menu onaylı dönüş yapar. YES kayıt silmez. Save Failed yazma sorununda açılır. CustomerAnimation.cs ve .meta birlikte CustomerAnimasyon adına taşındı. GitHub Desktop içinde iki tarafı da paylaşın.
+- İki aktif sahne, RedReceipt ve arayüz scriptleri birlikte paylaşılmalı. Production Date etiketi değişti. PC kaynak verileri, eğitim, üçüncü gün postası, ilaç ayarları ve -0 TL korunuyor.
+- İzole Unity testinde ikinci gün beş otomatik geliş, son ayrılış, rapor, sonraki gün, normal kapanış, seçim temizliği, kilitli geçici dosyada kayıt koruması, menü ve duraklatma geçti. Yeni UI düğmelerinin raycast testi çizim sonrası geçti. Editor SearchDatabase hatası devam ediyor.
+- Devam için farklı ekran oranlarında görsel kontrol yapın. Belge tesliminde satış açılması henüz onaylanmadı.
+
 ## 2026-12-31 · main · 68ac0db · PC tarihi
 
 - GameScene2 içindeki PC_TarihText, TimeManager.pcTarihText alanına bağlandı. İlk gün 1.02.2089. Masa takvimi, kayıt biçimi ve reçete tarihleri korundu.

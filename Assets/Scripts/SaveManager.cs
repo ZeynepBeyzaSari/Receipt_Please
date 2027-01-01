@@ -199,7 +199,11 @@ public class SaveManager : MonoBehaviour
 
     public void OyunuKaydet()
     {
-        if (timeManager == null || paraVeIlacManager == null) return;
+        if (timeManager == null || paraVeIlacManager == null)
+        {
+            OyunPenceresi.KayitHatasi();
+            return;
+        }
 
         OyunKayitVerisi veri = new OyunKayitVerisi
         {
@@ -226,6 +230,7 @@ public class SaveManager : MonoBehaviour
             if (!Oku(Gecici, out _))
             {
                 Debug.LogWarning("Yeni kayıt doğrulanamadı. Önceki kayıt korundu.");
+                OyunPenceresi.KayitHatasi();
                 return;
             }
             if (File.Exists(KayitDosyaYolu))
@@ -238,6 +243,7 @@ public class SaveManager : MonoBehaviour
         catch (System.Exception e) when (e is IOException || e is System.UnauthorizedAccessException || e is System.NotSupportedException)
         {
             Debug.LogWarning("Oyun kaydedilemedi: " + e.Message);
+            OyunPenceresi.KayitHatasi();
         }
     }
 
@@ -274,8 +280,14 @@ public class SaveManager : MonoBehaviour
 
     public void MainMenuyeDon()
     {
+        MenuyeGit(mainMenuSahneAdi);
+    }
+
+    public static void MenuyeGit(string sahne)
+    {
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         RafIlaci.SatisModunuKapat();
-        SceneManager.LoadScene(mainMenuSahneAdi);
+        SceneManager.LoadScene(sahne);
     }
 }

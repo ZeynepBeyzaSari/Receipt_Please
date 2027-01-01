@@ -405,7 +405,7 @@ public class ParaVeIlacManager : MonoBehaviour
     {
         mevcutPara -= yanlisSatisCezasi;
         ParaArayuzunuGuncelle();
-        BildirimGoster("-" + yanlisSatisCezasi + " (Ceza!)", Color.red);
+        BildirimGoster("-" + yanlisSatisCezasi + " (Penalty!)", Color.red);
     }
 
     private void ParaArayuzunuGuncelle()

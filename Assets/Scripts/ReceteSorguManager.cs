@@ -348,7 +348,7 @@ public class ReceteSorguManager : MonoBehaviour
 
         if (string.IsNullOrEmpty(girilenNo))
         {
-            HataGoster("Lutfen bir recete numarasi girin!");
+            HataGoster("Enter a prescription number!");
             return;
         }
 
@@ -356,8 +356,8 @@ public class ReceteSorguManager : MonoBehaviour
 
         if (bulunanRecete != null)
         {
-            if (txtDrName != null) txtDrName.text = bulunanRecete.doktorAdi;
-            if (txtIllnessName != null) txtIllnessName.text = bulunanRecete.hastaBelirtileri;
+            if (txtDrName != null) txtDrName.text = (bulunanRecete.doktorAdi ?? "").Replace("Doktor ismi:", "Doctor:");
+            if (txtIllnessName != null) txtIllnessName.text = (bulunanRecete.hastaBelirtileri ?? "").Replace("Belirtiler:", "Symptoms:");
 
             // Recetede kac ilac varsa (1 veya 2) o kadar gorsel slotunu ac ve fotografini koy
             if (medicineImages != null && bulunanRecete.gerekliIlaclar != null)
@@ -379,7 +379,7 @@ public class ReceteSorguManager : MonoBehaviour
         }
         else
         {
-            HataGoster("KAYIT BULUNAMADI!\nGecersiz recete numarasi!");
+            HataGoster("NOT FOUND!\nInvalid prescription number!");
         }
     }
 

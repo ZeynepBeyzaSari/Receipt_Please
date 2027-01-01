@@ -43,7 +43,7 @@ public class MarketSatiriUI : MonoBehaviour
         if (paraManager == null) return;
         int stok = paraManager.RafStoguGetir(hedefIlacAdi);
         if (txtMevcutStok != null)
-            txtMevcutStok.text = "Stok: " + stok;
+            txtMevcutStok.text = "Stock: " + stok;
     }
 
     private void SatinAlTiklandi()

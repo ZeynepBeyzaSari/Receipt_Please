@@ -214,14 +214,16 @@ public class TimeManager : MonoBehaviour
         SaatiGuncelle();
 
         if (gecenSure >= toplamSure)
-        {
-            gunBitti = true;
+            MesaiyiBitir(false);
+    }
 
-            if (gunBittiPanel != null)
-            {
-                gunBittiPanel.SetActive(true);
-            }
-        }
+    public void MesaiyiBitir(bool erken)
+    {
+        if (gunBitti || !mesaiBasladi || tutorialAktif) return;
+        gunBitti = true;
+        customerManager.MesaiyiKapat();
+        if (erken) customerManager.gunSonuManager.GunuBitirButonunaBasildi();
+        else if (gunBittiPanel != null) gunBittiPanel.SetActive(true);
     }
 
     // PCPowerController ekrani ilk kez actiginda burayi tetikler

@@ -2498,8 +2498,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6.0385, y: 6.8116}
-  m_SizeDelta: {x: 596.46, y: 414.1792}
+  m_AnchoredPosition: {x: 6.0385, y: 7.4281}
+  m_SizeDelta: {x: 596.46, y: 415.4145}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1198711964
 MonoBehaviour:
@@ -2549,7 +2549,6 @@ MonoBehaviour:
 
     11. QUITTING: Early quit? Repay meals
     & transit.
-
 
 
     Accept all terms? Sign below.
@@ -4189,7 +4188,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "uyar\u0131 metni"
+  m_text: Warning
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
   m_sharedMaterial: {fileID: 1260715531048141648, guid: 9a14a8a1184c5f14fbce3338ea4d7a35, type: 2}
